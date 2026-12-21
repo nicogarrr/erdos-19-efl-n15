@@ -1,0 +1,52 @@
+# Erdős #19: two structural cases on 15 points
+
+Author for the proposed GitHub release: `nicogarrr`.
+
+## Statements
+
+A **linear space** here is a finite point set with lines of size at least two, such that each distinct pair of points lies on exactly one line. A line colouring assigns distinct colours to any two intersecting lines. Call a line **large** if it contains at least three points.
+
+Let S be a linear space on 15 points.
+
+1. If S contains a line L of size 7 that meets no other large line, S admits a line colouring with 15 colours.
+2. If S contains two disjoint lines A and B of size 6, S admits a line colouring with 15 colours. If the three points outside A ∪ B lie on one line, 14 colours suffice. That line may also contain a point of A, a point of B, or both.
+
+There is no extra rank or critical-core hypothesis. The same upper bounds hold for linear hypergraphs with these line configurations (with lines of size at least two): add a 2-line for each uncovered pair, apply the statement, and restrict the colouring. Pair completion adds only 2-lines and therefore preserves both hypotheses. These are partial results for the Erdős–Faber–Lovász conjecture, not a proof for every 15-point space.
+
+## 1. An isolated line of size 7
+
+Put Q = V(S) ∖ L. Pair coverage and isolation imply each line meeting both sides is a pair {a,q}, with a in L and q in Q. Hence the crossing pairs form K(7,8), and the lines entirely in Q form a linear space on 8 points. Let z count the points of Q on no large Q-line. A point counted by z is on exactly seven Q-lines, all pairs. Any other q is on at most six Q-lines: the Q-lines through q partition the other seven points by their non-q parts, and one part has size at least two.
+
+**Case z ≤ 2.** By the established 8-point EFL case, colour the lines of Q using a palette of 8 colours contained in the final palette of 15. For z = 2, give L the colour on the free Q-pair joining the two points counted by z. For z = 1, use the colour of any Q-pair through that point; for z = 0, use any colour. L is disjoint from all lines in Q, so this is proper. For every crossing pair {a,q}, discard the colour of L and the colours already at q. When q is counted by z, the colour of L is already used at q and at most seven colours are discarded. Otherwise, at most six Q colours and the colour of L are discarded. Each list therefore has size at least 8, the maximum degree of K(7,8), so Galvin's bipartite list-edge-colouring theorem finishes the colouring.
+
+**Case z ≥ 3.** The union of the large Q-lines has at most 8 − z ≤ 5 points. Three large lines would have union size at least 3 + 3 + 3 − 3 = 6 since each pair of lines intersects in at most one point. Thus Q has at most two large lines. Along with isolated L, the intersection graph of the large lines is a disjoint union of paths, including isolated vertices. The following elementary interval construction applies.
+
+For a linear space on n points whose large-line intersection graph is a union of paths, label the points by the residues 0 through n − 1 so that each large line is a consecutive interval, consecutive large lines along a path share their endpoint, and different paths use disjoint intervals. To do this, list each path's large lines in order and put their shared point between successive intervals. A middle line's two shared endpoints are distinct: otherwise the two nonconsecutive neighbouring lines would meet. Nonconsecutive lines do not meet, so this places exactly one label per point of each component. Append the other points. Colour a pair {i,j} by i + j modulo n, and a large interval starting at s with r points by 2s + r − 1 modulo n. If a pair at i has that interval's colour, its other endpoint is the reflection 2s + r − 1 − i in the same interval, hence the pair cannot exist as a 2-line. Pairs through one point have distinct colours. Two meeting intervals of lengths r and r′ have colour difference r + r′ − 2 modulo n, which is strictly between 0 and n because their union has r + r′ − 1 points. This proves the interval colouring and completes the isolated-line proof. This branch does not use any large census or the preprint's support bound.
+
+## 2. Two disjoint lines of size 6
+
+Write I = A ∪ B and Z = V(S) ∖ I, with |Z| = 3. Apart from A and B, each line has at most one point of A and at most one point of B. Give A and B two distinct reserved colours and let P be the other 13 colours.
+
+**First stage.** Precolour the lines containing at least two points of Z. There is one if all three points of Z are on a common line; otherwise there are three, one for each pair of Z. In the latter case those three lines intersect pairwise. Give these lines different colours, prioritizing the reserved colours for lines wholly in Z: use up to two reserved colours on those lines, with any third needing an ordinary colour. Give every preline meeting I a distinct ordinary colour. This is a proper partial colouring.
+
+**Three stars.** Process the points z of Z in any order. The z-star consists of the as-yet uncoloured lines through z, each of which meets I in one or two points and contains no other point of Z. Write s for the number of points of I used by prelines through z and t for the number of ordinary colours on those prelines. The star has at most 12 − s lines, since two lines through z have disjoint non-z supports. Delete those t colours from P to obtain P_z. Since the prelines through z have disjoint non-z supports and at most one pure outside preline uses an ordinary colour, s ≥ t − 1. Thus |P_z| = 13 − t ≥ 12 − s. Also t ≤ 2, so |P_z| ≥ 11.
+
+For each line of the z-star, further forbid the colours of earlier coloured lines that meet it. This costs at most four colours of P_z: at each of the line's at most two points in I, each of the other two outside points belongs to a unique line through that inner point. Lines A and B use reserved colours, and prelines through z were already handled. Conversely, a given colour of P_z is forbidden on at most six z-star lines. It appears on at most one line of each earlier star and at most one preline in total. Each of those at most three lines can meet at most two of the current star lines, via its at most two inner points. Consequently any nonempty subset of up to seven star lines sees at least seven allowed colours, and any subset of at least eight star lines sees all of P_z. In both cases the union of allowed lists is at least as large as the subset. Hall's marriage theorem supplies a distinct allowed colour for every line of the star. The colouring stays proper as each star is added.
+
+**Remaining pairs.** The only uncoloured lines are pairs across A and B. They form a bipartite graph of maximum degree at most six. At an endpoint, at most three already-coloured lines meet Z, one per outside point at most, so the lists of ordinary colours on remaining pairs have size at least 13 − 6 = 7. Galvin's theorem finishes.
+
+**14 colours when Z lies on one line.** Use 12 ordinary and two reserved colours. If the sole preline is wholly in Z, use a reserved colour on it, so every star has at most 12 lines and starts with a 12-colour palette. If it meets I, colour it with an ordinary colour, so every star starts with 11 colours and has at most 11 lines. In either case each list still has at least seven colours before Hall, and the bound of six forbidden star lines per colour remains valid. The final lists have at least 12 − 6 = 6 colours, so Galvin again finishes. The proof permits the preline to meet either or both of A and B.
+
+## Sources, credit and scope
+
+- [Erdős Problem #19](https://www.erdosproblems.com/19), for the full statement. [Kang, Kelly, Kühn, Methuku and Osthus, *A proof of the Erdős–Faber–Lovász conjecture*](https://annals.math.princeton.edu/2023/198-2/p02), for all sufficiently large orders, not a numerical cutoff.
+- [Kirchweger, Peitl and Szeider, SAT 2023](https://drops.dagstuhl.de/storage/00lipics/lipics-vol271-sat2023/LIPIcs.SAT.2023.13/LIPIcs.SAT.2023.13.pdf), Theorems 5 and 14, for the established EFL(8) case and context on small orders. No census from this paper is needed by the second proof.
+- [Galvin, *The List Chromatic Index of a Bipartite Multigraph*, Theorem 4.1](https://kostochk.web.illinois.edu/math581/galvin.pdf). [Borodin, Kostochka and Woodall, Theorem 3](https://doi.org/10.1006/jctb.1997.1780) gives the stronger endpoint-dependent form, not needed here.
+- [Araujo-Pardo and Vázquez-Ávila, *A note on the Erdős–Faber–Lovász Conjecture*](https://arxiv.org/html/1605.03374), for the prior arithmetic sum-colouring mechanism used in the interval argument. We make no priority claim for the structural cases.
+- [Varadarajan, Zenodo v2, Theorems 3.6–3.8 and 4.1](https://zenodo.org/records/24989186), for the anchored list-colouring approach and the separate claim for 15-point spaces with a line of length at least 8. The proofs here do not use that preprint's large computations or its separate support bound.
+
+## Check the examples
+
+From the root of this repository run `python3 verify_examples.py`. It checks all 105 point pairs, line uniqueness through a pair, colour ranges, no repeated colour at a point, and the stated structural hypothesis for each of five JSON examples. The examples cover both branches of the isolated-7 proof, the 15-colour disjoint-sixes case, and both pure and mixed 14-colour cases. They are not a census or the basis of either proof.
+
+AI tools assisted research, exposition and checking; the arguments were independently cross-checked. No prize claim or formal proof-assistant certification is made.
