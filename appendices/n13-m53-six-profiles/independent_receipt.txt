@@ -1,0 +1,7 @@
+profile 5,4,4,3,3,3 depths [1, 2, 7, 44, 325, 2726] literally_verified 2726 zero_mask_point_hist {0: 1942, 1: 684, 2: 98, 3: 2} raw_cells_final (28085, 120864) producer_peak 53
+profile 6,4,3,3,3 depths [1, 2, 9, 44, 215] literally_verified 215 zero_mask_point_hist {0: 131, 1: 66, 2: 17, 3: 1} raw_cells_final (971, 2359) producer_peak 53
+profile 5,5,4,3 depths [1, 2, 6, 24] literally_verified 24 zero_mask_point_hist {0: 16, 1: 7, 2: 1} raw_cells_final (38, 97) producer_peak 53
+profile 4,4,4,4,4 depths [1, 2, 5, 11, 18] literally_verified 18 zero_mask_point_hist {0: 10, 1: 5, 2: 2, 3: 1} raw_cells_final (546, 2625) producer_peak 53
+profile 6,5,3 depths [1, 2, 8] literally_verified 8 zero_mask_point_hist {0: 3, 1: 4, 2: 1} raw_cells_final (8, 9) producer_peak 53
+profile 7,4 depths [1, 2] literally_verified 2 zero_mask_point_hist {2: 1, 3: 1} raw_cells_final (2, 2) producer_peak 53
+PASS distinct high-cell generation, all exact prefix keys, all 2993 literals, caps/omissions zero, improper color rejected; producer vertex tests 155155

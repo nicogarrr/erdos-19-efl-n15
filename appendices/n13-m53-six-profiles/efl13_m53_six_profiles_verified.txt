@@ -1,0 +1,7 @@
+profile 5,4,4,3,3,3 depth_counts 1,2,7,44,325,2726 literal 2726 reduced 2726 max_DSAT 53
+profile 6,4,3,3,3 depth_counts 1,2,9,44,215 literal 215 reduced 215 max_DSAT 53
+profile 5,5,4,3 depth_counts 1,2,6,24 literal 24 reduced 24 max_DSAT 53
+profile 4,4,4,4,4 depth_counts 1,2,5,11,18 literal 18 reduced 18 max_DSAT 53
+profile 6,5,3 depth_counts 1,2,8 literal 8 reduced 8 max_DSAT 53
+profile 7,4 depth_counts 1,2 literal 2 reduced 2 max_DSAT 53
+PASS exact per-layer canonical set equality in both generators; colors 2993 reduced 2993 zero omissions; mutation rejected

@@ -50,3 +50,7 @@ For each line of the z-star, further forbid the colours of earlier coloured line
 From the root of this repository run `python3 verify_examples.py`. It checks all 105 point pairs, line uniqueness through a pair, colour ranges, no repeated colour at a point, and the stated structural hypothesis for each of five JSON examples. The examples cover both branches of the isolated-7 proof, the 15-colour disjoint-sixes case, and both pure and mixed 14-colour cases. They are not a census or the basis of either proof.
 
 AI tools assisted research, exposition and checking; the arguments were independently cross-checked. No prize claim or formal proof-assistant certification is made.
+
+## Computational appendix on 13 points
+
+[The eight complement profiles with 53 lines](appendices/n13-m53/README.md) give a separate computational replication, with 385,435 checked colourings. The structural proofs above concern 15 points. The majority profile on 13 points is outside this appendix, so this is not a proof of the full 53-line case.
