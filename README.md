@@ -54,3 +54,7 @@ AI tools assisted research, exposition and checking; the arguments were independ
 ## Computational appendix on 13 points
 
 [The eight complement profiles with 53 lines](appendices/n13-m53/README.md) give a separate computational replication, with 385,435 checked colourings. The structural proofs above concern 15 points. The majority profile on 13 points is outside this appendix, so this is not a proof of the full 53-line case.
+
+## A 15-point precolouring test
+
+[The 82-line star-recolouring fixture](appendices/n15-star-recolouring/README.md) separates local Hall tests from global extension of a fixed precolouring. It gives an exact six-line repair for one fixture, not a new general structural case.
