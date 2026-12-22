@@ -1,0 +1,13 @@
+nivel 0: 1 representante
+nivel 1: 1 representantes (candidatos 286, 0.00s)
+nivel 2: 2 representantes (candidatos 255, 0.00s)
+nivel 3: 5 representantes (candidatos 452, 0.00s)
+nivel 4: 16 representantes (candidatos 1000, 0.00s)
+nivel 5: 54 representantes (candidatos 2808, 0.01s)
+nivel 6: 250 representantes (candidatos 8260, 0.08s)
+nivel 7: 1378 representantes (candidatos 32410, 0.75s)
+nivel 8: 4249 representantes (candidatos 65753, 4.96s)
+final l=8 soporte13: 4249 orbitas
+coloreados 4249/4249, nodos DSATUR totales 389022
+suma etiquetada S13 (orbitas) = 12731553034200
+tiempo total 11.80s
