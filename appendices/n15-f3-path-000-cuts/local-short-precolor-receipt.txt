@@ -1,0 +1,12 @@
+yz meets A: False
+covers accepted precolor shape: 1949
+local patterns: 2003
+no precolor: 54
+no precolor: same-wing crossed block: 54
+yz meets A: True
+covers accepted precolor shape: 329
+local patterns: 361
+no precolor: 32
+no precolor: same-wing crossed block: 6
+no precolor: shared one-diagonal diamond: 20
+no precolor: shared opposite-wing two-diagonal K5: 6
