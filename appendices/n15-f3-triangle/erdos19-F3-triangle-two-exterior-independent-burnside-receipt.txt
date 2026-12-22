@@ -1,0 +1,13 @@
+Exterior marks: 346 full stabilizer order: 7776
+Private triples | zero exterior | one exterior | two exterior
+0 1 10 99
+1 1 17 372
+2 2 57 1677
+3 5 151 4878
+4 8 275 8664
+5 9 302 8247
+6 7 187 4051
+7 4 70 1029
+8 1 14 146
+9 1 7 27
+Totals: 39 1090 29190
