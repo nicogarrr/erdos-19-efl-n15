@@ -1,0 +1,35 @@
+H_e 0: 220
+H_e 1: 238
+H_e 2: 659
+H_e 3: 755
+H_e 4: 537
+H_e 5: 276
+H_e 6: 172
+H_e 7: 13
+discarded placeholders: 1273
+double Hall subsets: 180285
+double fixed dummy: 554
+exterior Hall subsets: 284804
+genuine dummy 0: 901
+genuine dummy 1: 1415
+genuine dummy 3: 554
+intersection Hall subsets: 64884
+long zero lines 0: 10
+long zero lines 1: 121
+long zero lines 2: 576
+long zero lines 3: 1228
+long zero lines 4: 935
+long-line Hall subsets: 74266
+prescriptions per center 0: 1252
+prescriptions per center 1: 931
+prescriptions per center 2: 2157
+prescriptions per center 3: 1204
+prescriptions per center 4: 196
+reserved ξ edges: 2163
+sequential Hall subsets: 242618
+sequential q=3: 1228
+sequential q=4: 935
+spaces: 2870
+ξ at q=3, second degree 6: 1228
+ξ at q=4, second degree 6: 935
+PASS: tau=1 (0,0,1), three active leaves per wing, four early delta colors and y z through f. Directed and seeded checks, not a census.

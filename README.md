@@ -77,5 +77,5 @@ The following packages contain separate claims, proof notes, checks, and manifes
 - [Refinement of the F3 path signature (0,0,2)](appendices/n15-f3-path-refinement/README.md) ([reproduction package](appendices/n15-f3-path-refinement/reproduction.zip)).
 - [W9: complete check through seven smaller long lines](appendices/n15-w9-at-most-seven/README.md).
 - [F3 path: complete signature (0,0,2)](appendices/n15-f3-path-002-complete/README.md).
-- [F3 path: fourteen checked cuts of signature (0,0,1)](appendices/n15-f3-path-001-cuts/README.md).
+- [F3 path: fifteen checked cuts of signature (0,0,1)](appendices/n15-f3-path-001-cuts/README.md).
 - [F3 path: checked cuts of signature (0,0,0)](appendices/n15-f3-path-000-cuts/README.md).
