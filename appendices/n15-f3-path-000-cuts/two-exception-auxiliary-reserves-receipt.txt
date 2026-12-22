@@ -1,0 +1,47 @@
+H_e 1: 133
+H_e 2: 347
+H_e 3: 803
+H_e 4: 908
+H_e 5: 607
+H_e 6: 340
+H_e 7: 58
+H_e 8: 7
+H_e=1 defect protected: 133
+anchor exceptional ordinary slack -1: 357
+anchor exceptional ordinary slack 0: 473
+anchor exceptional ordinary slack 1: 747
+anchor exceptional ordinary slack 2: 1417
+anchor exceptional ordinary slack 3: 1562
+anchor exceptional ordinary slack 4: 1285
+anchor exceptional ordinary slack 5: 404
+exterior Hall subsets: 149371
+global intersection Hall subsets: 312973
+long-line Hall subsets: 38794
+no compatible zero precolor; outside theorem: 1156
+omitted color 1: 5523
+omitted color 2: 722
+omitted color 6: 161
+real dummy count 0: 852
+real dummy count 1: 1281
+real dummy count 2: 1070
+size eight uses factor contributions: 2133
+spaces: 3203
+strict fixture H_e=2, real reserves 1: 1
+strict fixture H_e=4, real reserves 1: 2
+strictly outside zero, one and two long exceptions: 3
+tight exterior degree: 357
+triple Hall subsets: 816765
+yz color 0: 1120
+yz color 3: 682
+yz color 8: 597
+yz precolored with 1: 27
+yz precolored with 2: 536
+yz precolored with 6: 241
+zero long 0: 225
+zero long 1: 461
+zero long 2: 633
+zero long 3: 620
+zero long 4: 536
+zero long 5: 316
+zero long 6: 412
+PASS: tau=0 (0,0,0), two exceptional A lines, including genuine pairs, with H_e>=1. Seeded and directed checks, not a census.
