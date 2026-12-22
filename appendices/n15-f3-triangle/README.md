@@ -117,3 +117,4 @@ V6 is unchanged, and this does not settle Problem #19.
 - [T=6, core 272482, exactly eight exterior long lines](erdos19-F3-triangle-T6-272482-e8.md).
 - [T=6, core 305312, exactly eight exterior long lines](erdos19-F3-triangle-T6-305312-e8.md).
 - [T=6, core 272650, exactly nine exterior long lines](erdos19-F3-triangle-T6-272650-e9.md), with 121,911,480 marked profiles outside the earlier non-J cut. This post-v0.11 delta leaves `e >= 10` open for this core.
+- [T=5, all nine private cores, exactly eight exterior long lines](erdos19-F3-triangle-T5-e8.md), with 1,676,448,414 marked profiles outside the earlier non-J cut. The `T=5` frontier starts at `e >= 9`.

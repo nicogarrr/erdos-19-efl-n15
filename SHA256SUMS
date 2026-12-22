@@ -303,7 +303,7 @@ f4778908b804857f492a1743e8b3af3fb31c5f9ec3028181dde6ab190e7264aa  appendices/n15
 350e814f7c78de38d9ebc87f7fc87bd72502eba2b21632292b7a5ca3bfd30577  appendices/n15-f3-path/SHA256SUMS
 48c1a8064dae8565cca64ee8e7169875ecd81a4537a2b1893985be9d88480361  appendices/n15-f3-path/members.sha256
 670dbdcd5085d712f84cee6afdbbfb60ef746065610d05dfa6c143269d10d854  appendices/n15-f3-path/reproduction.zip
-19fbe7e3a7e6ec3501b9af7406a5ec08fb326a2688aa19b8090bc5dede4adeed  appendices/n15-f3-triangle/README.md
+5ea7212cdbf51ac0fa3d25117c381e3f038d73cbce3643bfaf8e1f92253b5ed4  appendices/n15-f3-triangle/README.md
 dfd1b390f8297c5ff1047c9ed633f61779560d9f8e5157905cb2a31de31cee0f  appendices/n15-f3-triangle/SHA256SUMS
 d8bcf18f9b38fd7388541386d83bc1cb6e902b95b4c99303152f35681b2e8018  appendices/n15-f3-triangle/at-most-three-control.py
 15404814a1b91638350f7e5761e26bf45d7ec223f3d04d463685376c409fa648  appendices/n15-f3-triangle/at-most-three-independent-burnside-receipt.txt
@@ -316,6 +316,8 @@ f97d628b4e2976cc1dc83969e4536e58e0ecf4b5965870981527ce1730fe3e37  appendices/n15
 e35f7787de50b100dcafea994a26187954a9fa5e7b8000835c0d914ea1d0c6a7  appendices/n15-f3-triangle/erdos19-F3-triangle-T5-e6-independent-audit.zip
 24e507459d2807e8654deff2465639db0e53210ae19609af99a7bc68be5717a7  appendices/n15-f3-triangle/erdos19-F3-triangle-T5-e7-audit.zip
 c48a738489f41e930d2a7be10dfa487fdeb117ed164666e393aff208bce62c30  appendices/n15-f3-triangle/erdos19-F3-triangle-T5-e7.md
+eafef3d730116d85af474a19169551a5611fd0e6a4e33b0f06a3085281d59db9  appendices/n15-f3-triangle/erdos19-F3-triangle-T5-e8-audit.zip
+5a84d2a101fc7604001db9c35f9337a4ef520e69cc686029a6d040db0669cfd2  appendices/n15-f3-triangle/erdos19-F3-triangle-T5-e8.md
 272ffc24ebb35d8ad2a5105ad0cd368f834f6469e7484b98ce10310fc59b3b75  appendices/n15-f3-triangle/erdos19-F3-triangle-T6-2656416-high-audit.md
 93fb34c42403b1df807d600414f419003ffe1e3ec42293bd1aa70d8fe5a548dd  appendices/n15-f3-triangle/erdos19-F3-triangle-T6-2656416-high-independent-audit.zip
 8431655f1339bacdf0a5a1db1213c29541a13156ae6f81151e5256baf05c72c2  appendices/n15-f3-triangle/erdos19-F3-triangle-T6-2656528-high-audit.md
