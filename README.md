@@ -79,6 +79,7 @@ The following packages contain separate claims, proof notes, checks, and manifes
 - [F3 path: complete signature (0,0,2)](appendices/n15-f3-path-002-complete/README.md).
 - [F3 path: complete signature (0,0,1), including (3,3)](appendices/n15-f3-path-001-cuts/README.md).
 - [F3 path: complete signature (0,0,0)](appendices/n15-f3-path-000-cuts/README.md).
+- [F2: exactly two disjoint quintets and 18 transversal triples as the only exterior long lines, with the defect-two-centre amendment](appendices/n15-f2-disjoint-m18/README.md).
 - [F2: exactly two disjoint quintets and 19 transversal triples as the only exterior long lines, with the Hall amendment](appendices/n15-f2-disjoint-m19/README.md).
 - [F2: exactly two disjoint quintets and 20 transversal triples as the only exterior long lines](appendices/n15-f2-disjoint-m20/README.md).
 - [F2: exactly two disjoint quintets and 21 transversal triples as the only exterior long lines](appendices/n15-f2-disjoint-m21/README.md).

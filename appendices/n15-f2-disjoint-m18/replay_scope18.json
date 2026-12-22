@@ -1,0 +1,18 @@
+{
+  "coverage": {
+    "(3,3,1) D_x intersects its marked list": 0,
+    "(3,3,1) marked edges 0": 1231,
+    "(3,3,1) marked edges 1": 1166,
+    "(3,3,1) marked edges 2": 637,
+    "(3,3,1) marked edges 3": 191,
+    "(3,3,1) total nonempty D_x": 6,
+    "W (4,3) order 3 then 4": 520,
+    "compatible one-triple replacements": 51752,
+    "omission samples": 53506,
+    "private 4 / (2,2,2,1): original marked hub": 523,
+    "private 4 / (2,2,2,1): original marked singleton": 5059
+  },
+  "distinct_labelled_geometry_count": 105258,
+  "receipt_status": "PASS",
+  "receipt_literal_count": 105258
+}
