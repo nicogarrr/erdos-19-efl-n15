@@ -45,11 +45,13 @@ def run(T,F,stats,flip=False,force=False):
     full={x for x in (xB,xC) if sum(w==x for w,v in H)==4 and s[x]==2}
     choices=[list(zip(BU,V)) for V in permutations(CV[::-1] if flip else CV)]
     dmin=min(sum(e not in fp for e in D) for D in choices)
-    if dmin!=2 or (len(BC&fp)>3 and not q):return
+    he=len(BC&fp);hc=degrees(BC&fp)
+    if dmin!=2 or (he>4 and min(hc[B0],hc[C0])>=2):return
     D=next(D for D in choices if sum(e not in fp for e in D)==dmin)
     owner.update(D);dummy=set(D);genuine_dummies=dummy-fp;G=BC-tp-fp-dummy
     d=len(genuine_dummies);stats['genuine dummy '+str(d)]+=1
-    if len(BC&fp)>3:stats['requires long-zero alternative']+=1
+    if he>3 and not q:stats['new relative to previous d=2 cut']+=1
+    if he>4:stats['requires non-saturated private leaf']+=1
     U={v:{i for i,Q in enumerate(anchors) if v in Q} for v in range(15)}
     def paint(Q,k):
         assert all(k not in U[v] for v in Q), (Q,k,U)
@@ -255,4 +257,4 @@ if __name__=='__main__':
     for i,(T,F) in enumerate(fixtures()):run(T,F,stats,bool(i%2),i==1)
     for k,n in sorted(stats.items()):print(k+':',n)
     assert all(stats[j] for j in ('genuine dummy 2','sequential q=3','sequential q=4','reserved ξ edges','double Hall subsets'))
-    print('PASS: tau=1 (0,0,1), three active leaves per wing, yz through f, min two dummies, with H_e≤3 or a long line at a zero. Directed and seeded checks, not a census.')
+    print('PASS: tau=1 (0,0,1), three active leaves per wing, yz through f, min two dummies, with H_e≤4 or a non-saturated private leaf. Directed and seeded checks, not a census.')

@@ -18,7 +18,6 @@ prescriptions per center 1: 419
 prescriptions per center 2: 499
 prescriptions per center 3: 254
 prescriptions per center 4: 50
-requires long-zero alternative: 10
 reserved ξ edges: 471
 sequential Hall subsets: 54002
 sequential q=3: 304
@@ -26,4 +25,4 @@ sequential q=4: 167
 spaces: 702
 ξ at q=3, second degree 6: 304
 ξ at q=4, second degree 6: 167
-PASS: tau=1 (0,0,1), three active leaves per wing, yz through f, min two dummies, with H_e≤3 or a long line at a zero. Directed and seeded checks, not a census.
+PASS: tau=1 (0,0,1), three active leaves per wing, yz through f, min two dummies, with H_e≤4 or a non-saturated private leaf. Directed and seeded checks, not a census.
