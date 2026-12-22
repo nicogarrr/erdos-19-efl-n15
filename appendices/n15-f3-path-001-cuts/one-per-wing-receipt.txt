@@ -1,0 +1,29 @@
+H_e 2: 56
+H_e 3: 364
+H_e 4: 905
+H_e 5: 847
+H_e 6: 280
+H_e 7: 54
+designated private triples: 2
+designated single-exterior anchor triple: 183
+discarded placeholders: 2284
+double Hall subsets: 383520
+excluded exceptional color: 488
+exterior Hall subsets: 83434
+genuine dummy 0: 163
+genuine dummy 1: 537
+genuine dummy 2: 967
+genuine dummy 3: 839
+intersection Hall subsets: 43612
+long zero lines 0: 503
+long zero lines 1: 500
+long zero lines 2: 500
+long zero lines 3: 502
+long zero lines 4: 501
+postponed f pair: 37
+sequential Hall subsets: 104140
+sequential q=3: 501
+sequential q=4: 501
+spaces: 2506
+three with a two-exterior zero line: 1
+PASS: tau=1 (0,0,1), at most one genuine active pair per wing. Fixtures and seeded examples, not a census.

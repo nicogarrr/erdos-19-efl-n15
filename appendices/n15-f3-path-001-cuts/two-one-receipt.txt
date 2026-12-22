@@ -1,0 +1,33 @@
+H_e 1: 27
+H_e 2: 253
+H_e 3: 842
+H_e 4: 1131
+H_e 5: 626
+H_e 6: 121
+H_e 7: 6
+designated colors: 2
+designated single-exterior anchor triple: 168
+discarded placeholders: 2777
+double Hall subsets: 460020
+excluded exceptional color: 643
+exterior Hall subsets: 100009
+genuine dummy 0: 54
+genuine dummy 1: 479
+genuine dummy 2: 1315
+genuine dummy 3: 1158
+genuine f pairs 3: 3006
+intersection Hall subsets: 51420
+long zero lines 0: 603
+long zero lines 1: 600
+long zero lines 2: 600
+long zero lines 3: 602
+long zero lines 4: 601
+no exterior BC at either active leaf: 185
+ordinary exterior prescriptions: 743
+postponed f pair: 44
+sequential Hall subsets: 120956
+sequential q=3: 601
+sequential q=4: 601
+spaces: 3006
+three with a two-exterior zero line: 1
+PASS: tau=1 (0,0,1), genuine active degrees one and two. Fixtures and seeded examples, not a census.
