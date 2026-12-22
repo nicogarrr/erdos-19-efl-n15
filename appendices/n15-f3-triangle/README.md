@@ -53,4 +53,14 @@ The [proof](erdos19-n15-F3-triangle-seven-private-bands-proof.md), [C++17 verifi
 
 The [proof](erdos19-n15-F3-triangle-seven-2656529-proof.md) and [C++17 verifier](erdos19-n15-F3-triangle-seven-2656529-control.cpp) cover every exterior family for this one core. Six disjoint half-open intervals exhaust all 227 first-layer representatives. The independently replayed interval results agree with every band of the [receipt](erdos19-n15-F3-triangle-seven-2656529-receipt.txt), for 14,805,534 checked colourings with six discarded attempts. The final monolithic PASS line was not independently replayed. All counts also agree with the independent Burnside table above. The `e = 7` through `11` bands account for 13,338,787 of these profiles before removing any overlap with the earlier J-triple cut; this is not a net-new total.
 
-The remaining distinct-intersection triangle cases have at least two exterior long lines outside the J triples, and either `T = 7` with `7 <= e <= 11` on one of the other three private cores (masks 305418, 2656417, 2664705), or `T <= 6` with `e >= 5`. V6 is unchanged, and this does not settle Problem #19.
+## Exactly six private triples and five exterior long lines
+
+The [independent audit](erdos19-F3-triangle-T6-e5-audit.md) and [sealed reproduction package](erdos19-F3-triangle-T6-e5-independent-audit.zip) cover this exact slice across seven private cores. All 14 intervals match, with 5,273 first-layer rows, 7,661,542 literal colourings, and 48 discarded attempts before success. Independent Burnside counting agrees for all seven cores. Of these marked profiles, 127,296 have at most one exterior long line outside the J triples and are already covered. The other 7,534,246 belong to this slice and were outside that earlier cut. These are marked orbit counts, not a global census.
+
+The remaining distinct-intersection triangle cases have at least two exterior long lines outside the J triples, and one of the following:
+
+- `T = 7`, `7 <= e <= 11`, on masks 305418, 2656417, 2664705 as of this edition;
+- `T = 6`, `e >= 6`;
+- `T <= 5`, `e >= 5`.
+
+V6 is unchanged, and this does not settle Problem #19.
