@@ -97,7 +97,7 @@ The [independent audit](erdos19-F3-triangle-Tle4-e5-audit.md) and [reproduction 
 
 The [independent audit](erdos19-F3-triangle-T6-272650-e7-audit.md) and [sealed package](erdos19-F3-triangle-T6-272650-e7-independent-audit.zip) cover exactly `e = 7` on this core. Five windows and 22 disjoint replay intervals cover all 1,319 first-layer rows and check 37,550,129 literal colourings. Burnside agrees on every row. Of these marked profiles, 48,882 lie in the earlier cut with at most one non-J line, so 37,501,247 are outside that cut. This does not check `e >= 8` on 272650.
 
-The remaining distinct-intersection triangle cases have at least two exterior long lines outside the J triples, and one of the following:
+At the earlier e=7 cut, the remaining distinct-intersection triangle cases have at least two exterior long lines outside the J triples, and one of the following:
 
 - `T = 6`, `e >= 7`, on the three remaining cores 267348, 272482 and 305312, or `e >= 8` on core 272650;
 - `T = 5`, `e >= 7`;
@@ -116,3 +116,4 @@ V6 is unchanged, and this does not settle Problem #19.
 
 - [T=6, core 272482, exactly eight exterior long lines](erdos19-F3-triangle-T6-272482-e8.md).
 - [T=6, core 305312, exactly eight exterior long lines](erdos19-F3-triangle-T6-305312-e8.md).
+- [T=6, core 272650, exactly nine exterior long lines](erdos19-F3-triangle-T6-272650-e9.md), with 121,911,480 marked profiles outside the earlier non-J cut. This post-v0.11 delta leaves `e >= 10` open for this core.
