@@ -1,0 +1,13 @@
+{
+  "coverage": {
+    "(3,3,2,1) marked edges excluding witness": 10375,
+    "(3,3,2,1) nonempty D_x": 144,
+    "K5 second reserve protected in first hub": 24,
+    "compatible one-triple replacements": 42005,
+    "fallback to A witness": 12,
+    "omission samples": 42005
+  },
+  "distinct_labelled_geometry_count": 84010,
+  "receipt_status": "PASS",
+  "receipt_literal_count": 84010
+}
