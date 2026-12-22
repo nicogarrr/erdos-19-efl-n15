@@ -1,0 +1,12 @@
+Mark count 1: 11 profiles
+Mark count 2: 118 profiles
+Mark count 3: 1749 profiles
+Mark count 4: 29156 profiles
+0 quadruples: 5760
+1 quadruples: 12322
+2 quadruples: 8520
+3 quadruples: 2336
+4 quadruples: 218
+Four-mark profiles with literal 105-pair check: 29156
+Uncovered profiles: 0
+PASS: 37 fixed reflection templates cover all four-mark profiles.
