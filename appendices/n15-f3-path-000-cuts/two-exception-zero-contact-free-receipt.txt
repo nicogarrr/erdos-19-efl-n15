@@ -1,0 +1,27 @@
+H_e 0: 1490
+anchor exceptional ordinary slack 0: 654
+anchor exceptional ordinary slack 1: 1077
+anchor exceptional ordinary slack 2: 1194
+exterior Hall subsets: 80960
+global intersection Hall subsets: 91854
+long-line Hall subsets: 5068
+no compatible zero precolor; outside theorem: 814
+omitted color 1: 2664
+omitted color 2: 261
+omitted color 6: 55
+size eight uses both reserved dummies: 1490
+spaces: 1490
+strictly outside zero and one exception: 27
+triple Hall subsets: 379950
+yz color 0: 396
+yz color 3: 388
+yz color 8: 404
+yz precolored with 1: 27
+yz precolored with 2: 220
+yz precolored with 6: 55
+zero long 2: 95
+zero long 3: 242
+zero long 4: 331
+zero long 5: 372
+zero long 6: 450
+PASS: tau=0 (0,0,0), two long exceptional A lines with H_e=0. Seeded and directed checks, not a census.
