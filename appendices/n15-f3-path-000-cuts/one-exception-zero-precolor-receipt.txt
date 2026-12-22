@@ -1,0 +1,45 @@
+H_e 1: 133
+H_e 2: 343
+H_e 3: 736
+H_e 4: 793
+H_e 5: 563
+H_e 6: 333
+H_e 7: 59
+H_e 8: 7
+anchor exceptional ordinary slack -1: 175
+anchor exceptional ordinary slack 0: 221
+anchor exceptional ordinary slack 1: 338
+anchor exceptional ordinary slack 2: 615
+anchor exceptional ordinary slack 3: 713
+anchor exceptional ordinary slack 4: 637
+anchor exceptional ordinary slack 5: 230
+exterior Hall subsets: 148867
+factor rescue at size 8: 2967
+global intersection Hall subsets: 292617
+long-line Hall subsets: 38165
+no compatible zero precolor; outside theorem: 1392
+omitted at exceptional center 1: 2647
+omitted at exceptional center 2: 282
+omitted at exceptional center 6: 38
+spaces: 2967
+strictly outside both earlier cuts q=2: 57
+strictly outside both earlier cuts q=3: 198
+strictly outside both earlier cuts q=4: 320
+strictly outside both earlier cuts q=5: 205
+strictly outside both earlier cuts q=6: 163
+tight exterior degree: 357
+triple Hall subsets: 756585
+yz color 0: 959
+yz color 3: 648
+yz color 8: 518
+yz precolored with 1: 44
+yz precolored with 2: 626
+yz precolored with 6: 172
+zero long 0: 225
+zero long 1: 461
+zero long 2: 633
+zero long 3: 642
+zero long 4: 543
+zero long 5: 272
+zero long 6: 191
+PASS: tau=0 (0,0,0), one exceptional A color with H_e≥1. Seeded and directed checks, not a census.
