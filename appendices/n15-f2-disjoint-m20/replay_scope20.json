@@ -1,0 +1,10 @@
+{
+  "coverage": {
+    "(3,2), four shared, forcing outside C, v saw anchor": 76,
+    "(3,2), four shared, forcing outside C, v saw no anchor": 17,
+    "compatible one-triple replacements": 6962,
+    "omission samples": 9486
+  },
+  "distinct_labelled_geometry_count": 16448,
+  "receipt_literal_count": 16448
+}

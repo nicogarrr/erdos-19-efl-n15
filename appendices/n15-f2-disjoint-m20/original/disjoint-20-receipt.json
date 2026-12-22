@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "literal_15_point_controls": 16448,
+  "sampled_defect_signatures_and_marked_variants": 102,
+  "branches": {
+    "W_11111": 2586,
+    "W_2111": 5492,
+    "W_221": 3529,
+    "W_311": 2141,
+    "W_32_shared_0": 151,
+    "W_32_shared_1": 273,
+    "W_32_shared_2": 327,
+    "W_32_shared_3": 198,
+    "W_32_shared_4": 93,
+    "W_41": 449,
+    "W_5": 93,
+    "private_4": 930,
+    "private_5": 186
+  },
+  "scope": "literal controls only, with two Latin arrays and compatible single-triple replacements"
+}
