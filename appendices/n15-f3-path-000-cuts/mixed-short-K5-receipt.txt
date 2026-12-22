@@ -1,0 +1,18 @@
+A row 0 Hall sets: 132363
+A row 1 Hall sets: 132363
+A row 2 Hall sets: 356555
+H_e=0: 257
+H_e=1: 525
+H_e=2: 700
+H_e=3: 416
+H_e=4: 181
+H_e=5: 20
+H_e=6: 2
+exterior Hall sets: 58792
+intersection Hall sets: 210331
+ordinary copy: 590
+protected exterior two-list: 33
+shared size 3: 701
+shared size 4: 1400
+spaces: 2101
+PASS: tau=0 mixed-wing short K5. Directed and seeded checks, not a census.
