@@ -38,3 +38,5 @@ python3 -I check_late_star_counterexample.py
 The producer enumerates compatible triples by masks and uses a recursive exact coefficient calculation. The independent check enumerates partial Latin grids, removes all eligible line-graph vertices in each round, and computes the coefficient by a fixed-order frontier computation. Both must return 39 orbits, 38 greedy cases and coefficient `+3`. Neither script checks the written precolouring argument above or enumerates exterior cases.
 
 The last script is a separate warning: even at `T=e=0`, a legal choice of lines coloured before the last exterior star can leave nine private leaves with only five colours in their union. It verifies the displayed partial colouring and that cut, not failure of the theorem. The chosen precolourings above avoid requiring extension of an arbitrary late-star preparation.
+
+The [separate extension note and certificates](EXTENSION-T4-T6.md) address `T=4,5,6`. The [late-star capsule](late-star-capsule-es.md) records a different proof route and is not required by these bands.
