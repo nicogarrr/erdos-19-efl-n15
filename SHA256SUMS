@@ -9,8 +9,8 @@ fc17b27fdf668d36baa26efa0fc40a7769dd8ac0f10160a8251735c06995607d  appendices/n15
 6eb4ddb20db584e9dd2272920356015a9686716e282c5df66bbf1fc9bfda14ff  appendices/n15-f3-concurrent/SHA256SUMS
 52121d6cccebee8b018c635e49fdf4f15aa4bdb086afdb64632e114141d1faa8  appendices/n15-f3-concurrent/members.sha256
 931ac870baa1e64c7baa40f6eb7c28dcefbaca8f33d8d2cd8b4c5926ebd73768  appendices/n15-f3-concurrent/reproduction.zip
-693e366e8c8a4f57c96765af715b0d8f87eb8936329d93ea7a9383ee6decae21  appendices/n15-f3-path-000-cuts/README.md
-32f3ab569a840a740dccc5264158fe1b2fff52914e7d2657e3e10a0645194bd3  appendices/n15-f3-path-000-cuts/SHA256SUMS
+dcc1690aae3377acd19245dbe0f9dd87c092532823691b3f51bd34ba9072ab9c  appendices/n15-f3-path-000-cuts/README.md
+391fb131c1990c7f91fab0f5c55ffd5f462b79fdc1b05066502095b0c38712ac  appendices/n15-f3-path-000-cuts/SHA256SUMS
 b06c50576fb99149532472a6168151810c4bf909a0c9d0806cb6597a3077fe71  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-control.py
 6dcdd9b6f69b425bba9106c3879cfecb1c7f7de1ef7f6c41f598bd6f13b4fab3  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-proof.md
 763da3ace1f08bb75f84ec871b6d4fbd2aaf1f6974c54cd231037167452f5238  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-receipt.txt
@@ -27,6 +27,9 @@ e09666dfc7d477721c134bb70dfd1347abd0345ce6f940405cb6dbf2b7dadb7b  appendices/n15
 85d012704f918689b625d28f27ca0eea59fa8046134a6bab092faa686eebeef0  appendices/n15-f3-path-000-cuts/three-color-zero-precolor-control.py
 ba05e4938163e7dd55e0e74a93652b02de1b84488363f923cba618c9dc546d36  appendices/n15-f3-path-000-cuts/three-color-zero-precolor-proof.md
 6017067b09897716f5eef25b88f3e2d0f0b7e78081ee9fa16054b02e82651393  appendices/n15-f3-path-000-cuts/three-color-zero-precolor-receipt.txt
+ad2826fd72a3090e2a8804d789685e4823000ea4b6a74e80c218c8d0c6fd2f86  appendices/n15-f3-path-000-cuts/two-exception-positive-contacts-control.py
+ccf1720f54c1f1a15bfa969ff5e1b353dca056642615c101c14cfa3d3e92957e  appendices/n15-f3-path-000-cuts/two-exception-positive-contacts-proof.md
+31cd33ff2dc958e25dbb3e48e247bb6e028249eaeef3fba8bf10bd6b33eb7549  appendices/n15-f3-path-000-cuts/two-exception-positive-contacts-receipt.txt
 91e1924fe5ec649b1099ffc009107900a38a729d4d47c1c1e804adb2c8b32501  appendices/n15-f3-path-000-cuts/two-exception-zero-contact-free-control.py
 9ee0f0e96a2c6167dd6c439455aef1305fb8554f3184e91202116570fe433b51  appendices/n15-f3-path-000-cuts/two-exception-zero-contact-free-proof.md
 c4bc324055de16c6a3973e8f8b50ee0806d0f8da58dbeff13ac24e12f9f009b4  appendices/n15-f3-path-000-cuts/two-exception-zero-contact-free-receipt.txt
