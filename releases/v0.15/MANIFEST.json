@@ -1,0 +1,75 @@
+{
+  "version": "0.15",
+  "date": "2026-12-22",
+  "title": "Erdős Problem #19: Partial Results on 15-Point Line Colouring",
+  "author": "Nicolás Iglesias García",
+  "author_orcid": "0009-0004-0815-436X",
+  "scope": "partial results; not a solution of Erdős Problem #19; a complete public replay of every historical branch is not claimed",
+  "repository": "https://github.com/nicogarrr/erdos-19-efl-n15",
+  "git_tag": "v0.15",
+  "files": [
+    {
+      "path": "Erdos-Problem-19-v0.15.pdf",
+      "bytes": 661467,
+      "sha256": "fe8dc16b9531491fc53172bda504fc2557f21677980b28d14c98565c845a84f1"
+    },
+    {
+      "path": "Erdos-Problem-19-v0.15.tex",
+      "bytes": 308806,
+      "sha256": "f4a46a04ac3a000e25c487b459dcdea12797c2696c67270ced6668abdb54904b"
+    },
+    {
+      "path": "Erdos-Problem-19-v0.15-evidence.zip",
+      "bytes": 4791227,
+      "sha256": "1c7c69f800b188ea680afe4ef4d17aa95f3bcc003581ae2b6515d5ccbfc76bdd"
+    },
+    {
+      "path": "RELEASE-NOTES.md",
+      "bytes": 3900,
+      "sha256": "5258eab8d39ded9359f588c499d309567acc0c3c44a2b35f163e1592906d7374"
+    }
+  ],
+  "claim_index": [
+    {
+      "claim": "(6,5) sextet and quintet",
+      "evidence_scope": "analytic plus finite secant branch",
+      "route": "w5/README.md"
+    },
+    {
+      "claim": "Exactly four quintets, maximum five",
+      "evidence_scope": "written proofs and separate independent controls",
+      "route": "four-quintets/"
+    },
+    {
+      "claim": "Three quintets, exactly one intersection",
+      "evidence_scope": "written proof and separate fixtures",
+      "route": "single-secant/"
+    },
+    {
+      "claim": "Three quintets forming a path",
+      "evidence_scope": "written proof map with constituent sources",
+      "route": "appendices/erdos19-v0.15-appendix-companion.zip"
+    },
+    {
+      "claim": "Two disjoint quintets, no lifted lines, 0–25 transversals",
+      "evidence_scope": "finite and written; 22–25 newly written",
+      "route": "appendices/erdos19-v0.15-appendix-companion.zip"
+    },
+    {
+      "claim": "Pure 21–26 triples; pure pairing for 17–26",
+      "evidence_scope": "direct written proof",
+      "route": "Erdos-Problem-19-v0.15.tex"
+    },
+    {
+      "claim": "Mask 528, triangle T=2/e=7 exact band",
+      "evidence_scope": "historical replay plus bounded fresh smoke; four historical even independent files missing",
+      "route": "mask528/EVEN-HISTORICAL-SUMMARY.md"
+    },
+    {
+      "claim": "117-key historical register bridge",
+      "evidence_scope": "projection and verifier; exact source workbook not bundled",
+      "route": "register/verify-register-bridge.py"
+    }
+  ],
+  "replay_instructions": "Erdos-Problem-19-v0.15-evidence.zip:REPLAY.md"
+}

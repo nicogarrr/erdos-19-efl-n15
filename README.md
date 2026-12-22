@@ -4,6 +4,8 @@ Author and contact: **Nicolás Iglesias García** ([nicoiglesiasgarcia10@gmail.c
 
 ## Paper and related work
 
+- [Version 0.15: manuscript, source, evidence and scope](releases/v0.15/RELEASE-NOTES.md) · [PDF](releases/v0.15/Erdos-Problem-19-v0.15.pdf) · [SHA-256 manifest](releases/v0.15/MANIFEST.json). This is a partial-results release, not a solution of Problem #19.
+
 - [Recorded version 0.11 on Zenodo](https://zenodo.org/records/25528456) · [version DOI](https://doi.org/10.5281/zenodo.25528456) · [all versions](https://doi.org/10.5281/zenodo.25513084).
 - [Erdős Problems: #19](https://www.erdosproblems.com/19) · [Erdős Problem a Day: #19](https://erdosproblemaday.com/problem/19).
 - The [earlier combined report](https://doi.org/10.5281/zenodo.25511479) also discussed #64. The separate [#64 reproducibility repository](https://github.com/nicogarrr/erdos-64-gyarfas) concerns a different problem.
