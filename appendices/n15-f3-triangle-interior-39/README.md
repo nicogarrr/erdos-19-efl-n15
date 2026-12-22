@@ -39,4 +39,4 @@ The producer enumerates compatible triples by masks and uses a recursive exact c
 
 The last script is a separate warning: even at `T=e=0`, a legal choice of lines coloured before the last exterior star can leave nine private leaves with only five colours in their union. It verifies the displayed partial colouring and that cut, not failure of the theorem. The chosen precolourings above avoid requiring extension of an arbitrary late-star preparation.
 
-The [separate extension note and certificates](EXTENSION-T4-T6.md) address `T=4,5,6`. The [late-star capsule](late-star-capsule-es.md) records a different proof route and is not required by these bands.
+The [extended proof and certificates](EXTENSION-T4-T6.md) also cover `T=4,5,6` for every `e`. The separate second reviewer confirmed the corrected first route and supplied a second choice of exterior precolouring for all `T<=6`. The [late-star capsule](late-star-capsule-es.md) records a different proof route and is not required by these bands.

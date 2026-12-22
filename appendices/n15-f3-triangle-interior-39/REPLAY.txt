@@ -6,3 +6,5 @@ PASS: every orbit for 4<=T<=6 is AT-certified with lists 3, or with one any Pasc
 PASS: 12 forbidden anchor cases at a Pasch leaf alone, 12 at a Pasch leaf plus unused private of other allowed group
 PASS: all Pasch plus one triple, 7×24 anchoring restrictions
 PASS: all Pasch plus two triples, 12×24 anchoring restrictions
+PASS interior: 11776 labeled systems; 39 orbits; 38 greedy certificates; empty mask coefficient +3.
+PASS private T<=6: 33 orbits; 29 with 3-lists; 4 with a 4-list in their first triple and 3-lists elsewhere.

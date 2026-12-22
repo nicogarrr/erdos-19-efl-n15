@@ -1,6 +1,6 @@
 # Extension package: four, five and six private triples
 
-This is the checked small-certificate package for extending the two bands in the main appendix. The proof has had a local editorial check and all four scripts below have been replayed; a separate second proof review is pending. The earlier 39-orbit independent review covered the conditional interior step and the bands in the main README, not this later extension. This note does not assert a new full-root closure or replace the receipts for previously checked exterior slices. The separate [late-star note](late-star-capsule-es.md) is a reduction and obstruction record for a different proof route. It is not a premise of this extension.
+The separate reviewer replayed all four extension checks and confirmed this argument after one correction: multi-exterior long lines include those with **at least two** exterior points, even if all three occur on the line. The [corrected full audit proof](f3-T0-through-T6-proof-audit.md) records the first route. A [second proof](f3_T0_T6_proof-es.md) and its [combined verifier](f3_T0_T6_verify.py) avoid recolouring any exterior-interior line in an anchor: two disjoint lines share a reserved non-anchor colour to enlarge the chosen private triple's list. Both routes use the conditional 39-orbit interior method. The separate [late-star note](late-star-capsule-es.md) is not a premise of either proof.
 
 ## Exact claim of this package
 
@@ -30,6 +30,7 @@ python3 -I audit-f3-private-triples-at.py
 python3 -I audit-f3-pasch-anchor.py
 python3 -I audit-f3-pasch-t5-anchor.py
 python3 -I audit-f3-pasch-t6-anchor.py
+python3 -I f3_T0_T6_verify.py
 ```
 
-Keep the recognition of the older computed bands separate from this proof. In particular, this extension does not enumerate the exterior configurations for `T=7,8,9` or independently reproduce their colour witnesses.
+The corrected audit proof and the second proof agree on every exterior count for `T<=6`. The coverage map in the audit proof combines this with the earlier public `T=7,8,9` ranges. Keep the recognition of those older computed bands separate from this new proof. In particular, this extension does not enumerate the exterior configurations for `T=7,8,9` or independently reproduce their colour witnesses.
