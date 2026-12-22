@@ -1,0 +1,4 @@
+PASS: 11776 labeled systems; 39 orbits; 38 greedy certificates; empty mask coefficient +3.
+CONDITIONAL: does not prove simultaneous precoloring of exterior lines and private triples.
+Independent PASS: grids 11776, 39 classes, 38 list eliminations, coefficient +3
+proper prep, 12 late pairs; 9 private leaves with union [0, 9, 12, 13, 14]
