@@ -1,5 +1,5 @@
 222daa8829fa307cdeb0167210281016b0a35c3c9cea22ebdb7b4a1cb85ba8bd  AUTHORSHIP.json
-04c1eebcc262a979f05bc816e4c3c90891ebeb3ef663f2db0ea193983fcce26b  README.md
+1eacc8a7ae31d280ed1e5878bb2c7db5c8ececa6c78f2217f986257ce61a3b8e  README.md
 e9c5c5b355de68d45d8d54414e44c2b4792eb3270fc3f4a55682cca2a8b074f9  appendices/n13-m53-six-profiles/README.md
 f97fcfb8c0214a1c74a876e574089896fa93bb8be29052dbcb7a665ba0d53c53  appendices/n13-m53-six-profiles/SHA256SUMS
 b15d257397e385d10d20971af8157ff6effe44191f2947e13a3d0a2850790f34  appendices/n13-m53/README.md
@@ -9,8 +9,8 @@ fc17b27fdf668d36baa26efa0fc40a7769dd8ac0f10160a8251735c06995607d  appendices/n15
 6eb4ddb20db584e9dd2272920356015a9686716e282c5df66bbf1fc9bfda14ff  appendices/n15-f3-concurrent/SHA256SUMS
 52121d6cccebee8b018c635e49fdf4f15aa4bdb086afdb64632e114141d1faa8  appendices/n15-f3-concurrent/members.sha256
 931ac870baa1e64c7baa40f6eb7c28dcefbaca8f33d8d2cd8b4c5926ebd73768  appendices/n15-f3-concurrent/reproduction.zip
-d2cf0f9305549529f8d829ace3086da06f0d77a1ddc099800c52654dfe61b873  appendices/n15-f3-path-001-cuts/README.md
-8200e7ddf63d24a3da7c8acdc4fc9f0c8cc7633422b6080b2190f1842265499e  appendices/n15-f3-path-001-cuts/SHA256SUMS
+dea941ced6bc62f5c81c6b3f2cb8200c8bc01ea496babb8b8b7858dceb4df061  appendices/n15-f3-path-001-cuts/README.md
+8edac4311b88c11c6e7d54f6c5fcc173282ce679869bbef93befa907a5fb853d  appendices/n15-f3-path-001-cuts/SHA256SUMS
 b6f7ecc9a1fdfdc1495d715b5859609ca48a8036f8b9e0facdb4868715619ef5  appendices/n15-f3-path-001-cuts/erdos19-n15-F3-disjoint-control.py
 23f5d3590a0c327470c37a76f680d11b03f35898bbea99361a550e88b5790bce  appendices/n15-f3-path-001-cuts/one-per-wing-control.py
 dca08262dc14211c8790e58e44e912d132a1c794460d2189f10d0f1764db310c  appendices/n15-f3-path-001-cuts/one-per-wing-proof.md
@@ -36,6 +36,9 @@ b0b47269a7bf6c0725ea3dff53ab51c6f8ffa009df0eacc2c861e8ee46d38a03  appendices/n15
 7f67c49d8ef18fc8ee1c1cbda52b33dbc5b914cde3358a9929dc4aaffafd6ce8  appendices/n15-f3-path-001-cuts/three-two-three-delta-control.py
 8f69c62ec64129bce8f1ae8757bbc9c5a63ee19614b049315af85ce17133d3f1  appendices/n15-f3-path-001-cuts/three-two-three-delta-proof.md
 a74e9832fdfeb18e4adfb2db04e46eb4472cb754b2df6f1f61c154e203258d4d  appendices/n15-f3-path-001-cuts/three-two-three-delta-receipt.txt
+8fba46b5a258d138b0664e263de482cbfb21a07ceb25fd2804882e516a8fb346  appendices/n15-f3-path-001-cuts/three-two-yz-triple-control.py
+2fc3dafb2144d50a8f12d926b5b13d0263b9b16d27c404c21d921548805f5dcd  appendices/n15-f3-path-001-cuts/three-two-yz-triple-proof.md
+ddb3538c46acee424e1b219977b3e0961cb64849d6f189bc1a159417a51d5fd8  appendices/n15-f3-path-001-cuts/three-two-yz-triple-receipt.txt
 8c6c219a3062294d468a936ae0d08d4ea5d69fab45196eca0bf083e03e3c3dd1  appendices/n15-f3-path-001-cuts/two-one-control.py
 25ae7f5c683579bdc48761f08b1393b3621cf548631bc7b3de10874375a19c76  appendices/n15-f3-path-001-cuts/two-one-proof.md
 a552873124018fab391d882e0c2584ac70a46be8078f95dd53d8c7f77d431664  appendices/n15-f3-path-001-cuts/two-one-receipt.txt

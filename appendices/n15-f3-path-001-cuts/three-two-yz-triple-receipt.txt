@@ -1,0 +1,52 @@
+H_e 0: 42
+H_e 1: 264
+H_e 2: 517
+H_e 3: 501
+H_e 4: 242
+H_e 5: 50
+H_e 6: 2
+H_e 7: 2
+designated colors: 1
+designated single-exterior anchor triple: 280
+discarded placeholders: 1425
+double Hall subsets: 255765
+excluded exceptional color: 164
+exterior Hall subsets: 84662
+exterior edge p=2,g=3,D=6: 165
+exterior edge p=2,g=4,D=4: 371
+exterior edge p=3,g=1,D=9: 4
+exterior edge p=3,g=4,D=3: 109
+exterior edge p=4,g=1,D=8: 1
+exterior edge p=4,g=3,D=4: 10
+extra ξ conflict: 83
+fixed δ dummy: 181
+genuine dummy 0: 23
+genuine dummy 1: 309
+genuine dummy 2: 784
+genuine dummy 3: 504
+intersection Hall subsets: 28872
+long zero lines 0: 240
+long zero lines 1: 298
+long zero lines 2: 283
+long zero lines 3: 440
+long zero lines 4: 359
+long-line Hall subsets: 35781
+prescriptions per center 0: 951
+prescriptions per center 1: 1162
+prescriptions per center 2: 862
+prescriptions per center 3: 242
+prescriptions per center 4: 23
+reserved ξ edges: 130
+sequential Hall subsets: 73198
+sequential q=3: 258
+sequential q=4: 359
+spaces: 1620
+three with a two-exterior zero line: 182
+yz triple with intersection: 243
+yz triple with small: 1092
+yz triple with zero: 285
+ξ at q=3, second degree 5: 7
+ξ at q=3, second degree 6: 12
+ξ at q=4, second degree 5: 93
+ξ at q=4, second degree 6: 18
+PASS: tau=1 (0,0,1), active degrees two and three and triple yz. Directed and seeded checks, not a census.
