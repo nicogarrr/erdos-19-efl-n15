@@ -2,6 +2,12 @@
 
 Author and contact: **Nicolás Iglesias García** ([nicoiglesiasgarcia10@gmail.com](mailto:nicoiglesiasgarcia10@gmail.com)). See the [authorship manifest](AUTHORSHIP.json).
 
+## Paper and related work
+
+- [Current paper on Zenodo](https://zenodo.org/records/25521026) · [version DOI](https://doi.org/10.5281/zenodo.25521026) · [all versions](https://doi.org/10.5281/zenodo.25513084).
+- [Erdős Problems: #19](https://www.erdosproblems.com/19) · [Erdős Problem a Day: #19](https://erdosproblemaday.com/problem/19).
+- The [earlier combined report](https://doi.org/10.5281/zenodo.25511479) also discussed #64. The separate [#64 reproducibility repository](https://github.com/nicogarrr/erdos-64-gyarfas) concerns a different problem.
+
 ## Statements
 
 A **linear space** here is a finite point set with lines of size at least two, such that each distinct pair of points lies on exactly one line. A line colouring assigns distinct colours to any two intersecting lines. Call a line **large** if it contains at least three points.
@@ -71,4 +77,4 @@ The following packages contain separate claims, proof notes, checks, and manifes
 - [Refinement of the F3 path signature (0,0,2)](appendices/n15-f3-path-refinement/README.md) ([reproduction package](appendices/n15-f3-path-refinement/reproduction.zip)).
 - [W9: complete check through seven smaller long lines](appendices/n15-w9-at-most-seven/README.md).
 - [F3 path: complete signature (0,0,2)](appendices/n15-f3-path-002-complete/README.md).
-- [F3 path: seven checked cuts of signature (0,0,1)](appendices/n15-f3-path-001-cuts/README.md).
+- [F3 path: nine checked cuts of signature (0,0,1)](appendices/n15-f3-path-001-cuts/README.md).

@@ -1,0 +1,43 @@
+H_e 0: 44
+H_e 1: 236
+H_e 2: 722
+H_e 3: 804
+H_e 4: 367
+H_e 5: 85
+H_e 6: 5
+designated colors: 1
+designated single-exterior anchor triple: 408
+discarded placeholders: 1849
+double Hall subsets: 342975
+excluded exceptional color: 191
+exterior Hall subsets: 93435
+fixed δ dummy: 199
+genuine dummy 0: 14
+genuine dummy 1: 494
+genuine dummy 2: 1147
+genuine dummy 3: 612
+intersection Hall subsets: 37286
+long zero lines 0: 408
+long zero lines 1: 464
+long zero lines 2: 471
+long zero lines 3: 468
+long zero lines 4: 452
+prescriptions per center 0: 1018
+prescriptions per center 1: 1603
+prescriptions per center 2: 1494
+prescriptions per center 3: 379
+prescriptions per center 4: 32
+reserved ξ edges: 57
+sequential Hall subsets: 117508
+sequential q=3: 466
+sequential q=4: 452
+slack triple components: 2352
+spaces: 2263
+three with a two-exterior zero line: 2
+yz size 2: 454
+yz size 4: 1809
+ξ at q=3, second degree 5: 6
+ξ at q=3, second degree 6: 23
+ξ at q=4, second degree 5: 1
+ξ at q=4, second degree 6: 27
+PASS: tau=1 (0,0,1), active degrees two and three with three ordinary f colors. Fixtures and seeded examples, not a census.
