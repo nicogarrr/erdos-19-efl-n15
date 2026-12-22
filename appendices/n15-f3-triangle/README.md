@@ -37,3 +37,9 @@ Across the proofs here the remaining triangle cases have `T <= 7`, `e >= 4`, and
 The [proof](erdos19-n15-F3-triangle-four-exterior-proof.md) and [C++17 verifier](erdos19-n15-F3-triangle-four-exterior-control.cpp) cover precisely four exterior marks, with any private core. The audited exact replay checked 11,328,629 full colourings with 124 second attempts and none without a witness. The verifier checks all 105 pairs and colours incident at each point. The [receipt](erdos19-n15-F3-triangle-four-exterior-receipt.txt) reports the interval replay over all 39 private representatives; there is no independent Burnside count for this slice in this release.
 
 The triangle cases outside the union are now exactly `T <= 7` and `e >= 5` within the stated geometry. V6 and the rest of Problem #19 are unchanged.
+
+## At most one exterior long line other than a J triple
+
+A J triple consists of a quintet intersection, a private point of the opposite quintet, and a point outside all three quintets. The [proof](erdos19-n15-F3-triangle-at-most-one-non-J-proof.md) and [C++17 verifier](erdos19-n15-F3-triangle-at-most-one-non-J-control.cpp) cover at most one exterior long line outside this family, without a cap on private triples or total exterior long lines. They use three compatible partial matchings for the J triples after fixing a private core and the possible exception. The [exact replay](erdos19-n15-F3-triangle-at-most-one-non-J-receipt.txt) validates 64,201 profiles with no exception and 4,123,994 with one, with 54 rejected attempts before verified success. An [independent Burnside calculation](erdos19-F3-triangle-independent-nonJ1-burnside.py) reproduces every one of the 20 cells ([receipt](erdos19-F3-triangle-independent-nonJ1-burnside-receipt.txt)). This checks the domain independently of the colour verifier.
+
+The triangle cases outside the union have `T <= 7`, `e >= 5`, and at least two exterior long lines outside the J triples. V6 is unchanged.
