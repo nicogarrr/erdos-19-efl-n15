@@ -1,0 +1,14 @@
+{
+  "coverage": {
+    "(3,2,1) danger rule tested": 734,
+    "(3,3) restrictions outside C: 1": 189,
+    "(3,3) restrictions outside C: 2": 124,
+    "(3,3) restrictions outside C: 3": 62,
+    "AB prism among original controls": 372,
+    "compatible one-triple replacements": 12562,
+    "nonempty danger set": 4,
+    "omission samples": 13082
+  },
+  "distinct_labelled_geometry_count": 25644,
+  "receipt_literal_count": 25644
+}

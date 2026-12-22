@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "literal_15_point_controls": 25644,
+  "sampled_defect_signatures_and_marked_variants": 211,
+  "branches": {
+    "W_21111": 4913,
+    "W_2211": 6591,
+    "W_222_anchor": 2197,
+    "W_222_protected": 70,
+    "W_3111": 2639,
+    "W_321_shared_0": 91,
+    "W_321_shared_1": 611,
+    "W_321_shared_2": 1377,
+    "W_321_shared_3": 1613,
+    "W_321_shared_4": 734,
+    "W_33_shared_2": 70,
+    "W_33_shared_3": 131,
+    "W_33_shared_4": 189,
+    "W_33_shared_5": 124,
+    "W_33_shared_6": 62,
+    "W_411": 694,
+    "W_42": 293,
+    "W_51": 75,
+    "private_4_W_2": 1601,
+    "private_4_W_22": 993,
+    "private_4_W_3": 328,
+    "private_5_W_2": 248
+  },
+  "scope": "literal controls, with two Latin arrays and compatible single-triple replacements; no assertion of enumeration or completability"
+}
