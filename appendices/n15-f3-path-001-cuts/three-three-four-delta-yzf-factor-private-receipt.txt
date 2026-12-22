@@ -1,0 +1,27 @@
+H_e 2: 4
+H_e 3: 15
+H_e 4: 27
+H_e 5: 28
+H_e 6: 25
+H_e 7: 13
+discarded placeholders: 172
+double Hall subsets: 28560
+exterior Hall subsets: 5287
+genuine dummy 0: 2
+genuine dummy 1: 36
+genuine dummy 2: 70
+genuine dummy 3: 4
+intersection Hall subsets: 2608
+long zero lines 0: 7
+long zero lines 1: 38
+long zero lines 2: 67
+long-line Hall subsets: 3546
+min three without both full: 2
+prescriptions per center 0: 14
+prescriptions per center 1: 30
+prescriptions per center 2: 59
+prescriptions per center 3: 70
+prescriptions per center 4: 51
+saturated min two outside earlier cut: 2
+spaces: 112
+PASS: tau=1 (0,0,1), three active leaves per wing, yz through f, μ factor absent at both private points. Positive cyclic witnesses and seeded checks, not a census.

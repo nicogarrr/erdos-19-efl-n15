@@ -1,4 +1,4 @@
-436f60116bcfbee380c6643e0bf457187fabe359acc750b2b4e4ac7d39c1d280  README.md
+a123757d49ed7cb854333bb522399a0fe04951706130c2e53e5f487b74a7eb61  README.md
 b6f7ecc9a1fdfdc1495d715b5859609ca48a8036f8b9e0facdb4868715619ef5  erdos19-n15-F3-disjoint-control.py
 23f5d3590a0c327470c37a76f680d11b03f35898bbea99361a550e88b5790bce  one-per-wing-control.py
 dca08262dc14211c8790e58e44e912d132a1c794460d2189f10d0f1764db310c  one-per-wing-proof.md
@@ -13,6 +13,9 @@ faeba4fbb467cc21fc8b30a274dd5b81fe00b51b9d3e135c9f1751cfcdd3cc29  three-three-fo
 1bc07d8426d134b5aad37e503a466c4a29b01b1f57f4d1f648e06cb93af99da3  three-three-four-delta-yz-quad-proof.md
 b18a0cce49c7cf0794bfa426d31d0218097ecf111f93b930ff642d887a1a94a7  three-three-four-delta-yz-quad-receipt.txt
 806cfe434694996bc43a3088b7fe8b6919fe47dff522ab55de029faccd8dcb7b  three-three-four-delta-yzf-control.py
+a71c7adcd64381490dfe3f1a1a622f1afe495777f9b821f841bed49f1f977686  three-three-four-delta-yzf-factor-private-control.py
+d2bda1da3531200a64f6a7002d2196485fad2e4f5e642e1db8f742163356e0a5  three-three-four-delta-yzf-factor-private-proof.md
+1459ae503fec644d4a3d2e3c18c2e4c656ece8aa41d4da880ea3e87dc957e809  three-three-four-delta-yzf-factor-private-receipt.txt
 cbc5e9fc0596a68fe7cf5076d1d3d036980d60a5ef5f7252a95d7a756c76df38  three-three-four-delta-yzf-proof.md
 5382101e95c0e59046792a980353f3a33779c19cf1fdaab993d668dd84c7c40a  three-three-four-delta-yzf-receipt.txt
 40f5e1835b030119f23f8fc91e10b94ff29d730d29a4ad00a676e7c8ce0ea78e  three-three-four-delta-yzf-two-dummies-control.py
