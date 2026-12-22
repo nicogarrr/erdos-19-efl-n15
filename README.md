@@ -67,3 +67,4 @@ The following packages contain separate claims, proof notes, checks, and manifes
 - [Exactly three concurrent quintets](appendices/n15-f3-concurrent/README.md) ([reproduction package](appendices/n15-f3-concurrent/reproduction.zip)).
 - [Three quintets forming a path](appendices/n15-f3-path/README.md) ([reproduction package](appendices/n15-f3-path/reproduction.zip)).
 - [Unique sextet with at most six other long lines](appendices/n15-w9-at-most-six/README.md) ([reproduction package](appendices/n15-w9-at-most-six/reproduction.zip)).
+- [Unique sextet with exactly seven smaller long lines, at least four quadruples](appendices/n15-w9-seven-qge4/README.md) ([reproduction package](appendices/n15-w9-seven-qge4/reproduction.zip)).
