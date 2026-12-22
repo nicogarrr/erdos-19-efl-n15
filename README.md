@@ -87,3 +87,7 @@ The following packages contain separate claims, proof notes, checks, and manifes
 - [F2: exactly two disjoint quintets and 20 transversal triples as the only exterior long lines](appendices/n15-f2-disjoint-m20/README.md).
 - [F2: exactly two disjoint quintets and 21 transversal triples as the only exterior long lines](appendices/n15-f2-disjoint-m21/README.md).
 - [F3 triangle: exterior and private-core cuts, including seven private triples with five, six or at least twelve exterior long lines](appendices/n15-f3-triangle/README.md).
+
+## Fixed v31 order-15 register
+
+[Canonical files and exclusion checks](appendices/n15-register-v31/README.md): 2,167 input keys, 76 audited promotions, 76 separate impossibility exclusions, and 2,015 residual arithmetic keys.
