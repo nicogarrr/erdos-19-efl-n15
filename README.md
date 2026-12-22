@@ -4,7 +4,7 @@ Author and contact: **Nicolás Iglesias García** ([nicoiglesiasgarcia10@gmail.c
 
 ## Paper and related work
 
-- [Current paper on Zenodo](https://zenodo.org/records/25521026) · [version DOI](https://doi.org/10.5281/zenodo.25521026) · [all versions](https://doi.org/10.5281/zenodo.25513084).
+- [Current paper on Zenodo (v0.7)](https://zenodo.org/records/25522740) · [version DOI](https://doi.org/10.5281/zenodo.25522740) · [all versions](https://doi.org/10.5281/zenodo.25513084).
 - [Erdős Problems: #19](https://www.erdosproblems.com/19) · [Erdős Problem a Day: #19](https://erdosproblemaday.com/problem/19).
 - The [earlier combined report](https://doi.org/10.5281/zenodo.25511479) also discussed #64. The separate [#64 reproducibility repository](https://github.com/nicogarrr/erdos-64-gyarfas) concerns a different problem.
 
