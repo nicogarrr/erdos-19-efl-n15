@@ -1,0 +1,34 @@
+H_e 1: 128
+H_e 2: 267
+H_e 3: 512
+H_e 4: 468
+H_e 5: 370
+H_e 6: 230
+H_e 7: 46
+H_e 8: 3
+exterior Hall subsets: 127402
+factor rescue at size 8: 2024
+global intersection Hall subsets: 190808
+long-line Hall subsets: 31881
+no compatible zero precolor; outside theorem: 2335
+spaces: 2024
+strictly outside three-color precolor q=2: 58
+strictly outside three-color precolor q=3: 127
+strictly outside three-color precolor q=4: 90
+strictly outside three-color precolor q=5: 33
+strictly outside three-color precolor q=6: 13
+tight exterior degree: 327
+triple Hall subsets: 516120
+yz color 0: 789
+yz color 3: 334
+yz color 8: 219
+yz precolored with 1: 317
+yz precolored with 2: 365
+zero long 0: 225
+zero long 1: 461
+zero long 2: 576
+zero long 3: 444
+zero long 4: 223
+zero long 5: 67
+zero long 6: 28
+PASS: tau=0 (0,0,0), split-spare A precoloring with H_e≥1. Seeded and directed checks, not a census.

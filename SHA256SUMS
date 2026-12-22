@@ -9,12 +9,15 @@ fc17b27fdf668d36baa26efa0fc40a7769dd8ac0f10160a8251735c06995607d  appendices/n15
 6eb4ddb20db584e9dd2272920356015a9686716e282c5df66bbf1fc9bfda14ff  appendices/n15-f3-concurrent/SHA256SUMS
 52121d6cccebee8b018c635e49fdf4f15aa4bdb086afdb64632e114141d1faa8  appendices/n15-f3-concurrent/members.sha256
 931ac870baa1e64c7baa40f6eb7c28dcefbaca8f33d8d2cd8b4c5926ebd73768  appendices/n15-f3-concurrent/reproduction.zip
-23ae70223fae3519cda5c264bf9d812a608f5b63d1547ee7a0cbb3b1b0c534f0  appendices/n15-f3-path-000-cuts/README.md
-3d4824410c43d5e61935b700dd12ca8c32fcda27cbf593a91f2603e155b18ac7  appendices/n15-f3-path-000-cuts/SHA256SUMS
+ff3de3fefcc9d532dc6d1a662455beae224b1e40694342293239fcea47f8efc7  appendices/n15-f3-path-000-cuts/README.md
+59eee584f59399cfbe82a9bdb92115c4a30902c6175bfa4f7f307a0ddfa5600c  appendices/n15-f3-path-000-cuts/SHA256SUMS
 b06c50576fb99149532472a6168151810c4bf909a0c9d0806cb6597a3077fe71  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-control.py
 6dcdd9b6f69b425bba9106c3879cfecb1c7f7de1ef7f6c41f598bd6f13b4fab3  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-proof.md
 763da3ace1f08bb75f84ec871b6d4fbd2aaf1f6974c54cd231037167452f5238  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-receipt.txt
 b6f7ecc9a1fdfdc1495d715b5859609ca48a8036f8b9e0facdb4868715619ef5  appendices/n15-f3-path-000-cuts/erdos19-n15-F3-disjoint-control.py
+e09666dfc7d477721c134bb70dfd1347abd0345ce6f940405cb6dbf2b7dadb7b  appendices/n15-f3-path-000-cuts/split-spare-zero-precolor-control.py
+7f532a1d4b99ccb89dde038e5ae11a20e4c943d85d052610b40552bfb13c4b31  appendices/n15-f3-path-000-cuts/split-spare-zero-precolor-proof.md
+2604385c0eafddcc2aa1fb9d5fa0a13d236e26ae8da45566a71d69ab506ad244  appendices/n15-f3-path-000-cuts/split-spare-zero-precolor-receipt.txt
 85d012704f918689b625d28f27ca0eea59fa8046134a6bab092faa686eebeef0  appendices/n15-f3-path-000-cuts/three-color-zero-precolor-control.py
 ba05e4938163e7dd55e0e74a93652b02de1b84488363f923cba618c9dc546d36  appendices/n15-f3-path-000-cuts/three-color-zero-precolor-proof.md
 6017067b09897716f5eef25b88f3e2d0f0b7e78081ee9fa16054b02e82651393  appendices/n15-f3-path-000-cuts/three-color-zero-precolor-receipt.txt
