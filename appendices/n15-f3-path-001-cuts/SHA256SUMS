@@ -1,4 +1,4 @@
-98f8a7e7391ec47c2e2f7c080e6d0100745c937f514c963d64ea6dc992ca40cc  README.md
+774491db391956a2673f8f2d9eb171d25646bfe80b4e416bf024a4ec86b62076  README.md
 b6f7ecc9a1fdfdc1495d715b5859609ca48a8036f8b9e0facdb4868715619ef5  erdos19-n15-F3-disjoint-control.py
 23f5d3590a0c327470c37a76f680d11b03f35898bbea99361a550e88b5790bce  one-per-wing-control.py
 dca08262dc14211c8790e58e44e912d132a1c794460d2189f10d0f1764db310c  one-per-wing-proof.md
@@ -21,6 +21,9 @@ cbc5e9fc0596a68fe7cf5076d1d3d036980d60a5ef5f7252a95d7a756c76df38  three-three-fo
 40f5e1835b030119f23f8fc91e10b94ff29d730d29a4ad00a676e7c8ce0ea78e  three-three-four-delta-yzf-two-dummies-control.py
 5815957a3864aa7df74d65adcc525b4fe052184032494688f3ad55f844558875  three-three-four-delta-yzf-two-dummies-proof.md
 cecb9f2873dc88f90981d17220c93507cacb2ad2aa470563a3b5d9ba96197f8d  three-three-four-delta-yzf-two-dummies-receipt.txt
+9327950c546044e5e2e15e163c29c742cfcbe254fea5d1e7c1e2552de1ba9a9f  three-three-one-late-factor-copy-control.py
+45684c960ecedaea1e4b4b152553d7eb720e0920d8436fe23fffdefcf31dd545  three-three-one-late-factor-copy-proof.md
+0fedee4698bbcfd1765ed0684c3d175b07b4c6d66a5c88d643aa800cad6678c2  three-three-one-late-factor-copy-receipt.txt
 2468681d2228493390a0a23a2d0a4a7bcccbf4f892b395e1be22b8953bdb43cb  three-three-two-late-control.py
 60212ce24e8946c9206e8ba72cae9d422cd6bf89636913dd557a53c0c4f45d0c  three-three-two-late-factor-copy-control.py
 884e2fd448d74401fba8d6a3d3b37f4a812829deae3a7cd81f9beeb7d9756e1b  three-three-two-late-factor-copy-proof.md

@@ -1,0 +1,52 @@
+H_e 0: 8
+H_e 1: 46
+H_e 2: 127
+H_e 3: 165
+H_e 4: 82
+H_e 5: 14
+H_e 6: 3
+designated colors: 1
+designated single-exterior anchor triple: 108
+discarded placeholders: 230
+double Hall subsets: 34935
+excluded exceptional color: 32
+exterior Hall subsets: 23801
+exterior edge p=2,g=3,D=6: 8
+exterior edge p=2,g=4,D=4: 22
+exterior edge p=3,g=4,D=3: 7
+exterior edge p=4,g=1,D=8: 1
+exterior edge p=4,g=3,D=4: 2
+extra ξ conflict: 42
+fixed δ dummy: 45
+genuine dummy 0: 3
+genuine dummy 1: 112
+genuine dummy 2: 211
+genuine dummy 3: 119
+intersection Hall subsets: 7698
+late missing 1: 356
+late missing 2: 89
+long zero lines 1: 63
+long zero lines 2: 72
+long zero lines 3: 77
+long zero lines 4: 233
+long-line Hall subsets: 9007
+prescriptions per center 0: 411
+prescriptions per center 1: 300
+prescriptions per center 2: 141
+prescriptions per center 3: 33
+prescriptions per center 4: 5
+reserved ξ edges: 55
+sequential Hall subsets: 33800
+sequential q=3: 75
+sequential q=4: 233
+spaces: 445
+three with a two-exterior zero line: 2
+yz size 2: 124
+yz size 3: 145
+yz size 4: 176
+λ needed in late list: 155
+ξ at q=3, second degree 5: 5
+ξ at q=3, second degree 6: 1
+ξ at q=4, second degree 5: 43
+ξ at q=4, second degree 6: 6
+PASS: tau=1 (0,0,1), active degrees three and three, two genuine exterior f pairs, one late C leaf. Directed and seeded checks, not a census.

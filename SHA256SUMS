@@ -1,5 +1,5 @@
 222daa8829fa307cdeb0167210281016b0a35c3c9cea22ebdb7b4a1cb85ba8bd  AUTHORSHIP.json
-09d58f7da9f1411cd843f7d448895d03eb1e874ff0d3000b86f5f053684f7fba  README.md
+8e7cfc09a237dfea17b05ee6dae7a21e70c6ddf3522652a313e89dca5ca93629  README.md
 e9c5c5b355de68d45d8d54414e44c2b4792eb3270fc3f4a55682cca2a8b074f9  appendices/n13-m53-six-profiles/README.md
 f97fcfb8c0214a1c74a876e574089896fa93bb8be29052dbcb7a665ba0d53c53  appendices/n13-m53-six-profiles/SHA256SUMS
 b15d257397e385d10d20971af8157ff6effe44191f2947e13a3d0a2850790f34  appendices/n13-m53/README.md
@@ -33,8 +33,8 @@ ccf1720f54c1f1a15bfa969ff5e1b353dca056642615c101c14cfa3d3e92957e  appendices/n15
 91e1924fe5ec649b1099ffc009107900a38a729d4d47c1c1e804adb2c8b32501  appendices/n15-f3-path-000-cuts/two-exception-zero-contact-free-control.py
 9ee0f0e96a2c6167dd6c439455aef1305fb8554f3184e91202116570fe433b51  appendices/n15-f3-path-000-cuts/two-exception-zero-contact-free-proof.md
 c4bc324055de16c6a3973e8f8b50ee0806d0f8da58dbeff13ac24e12f9f009b4  appendices/n15-f3-path-000-cuts/two-exception-zero-contact-free-receipt.txt
-98f8a7e7391ec47c2e2f7c080e6d0100745c937f514c963d64ea6dc992ca40cc  appendices/n15-f3-path-001-cuts/README.md
-4dd8ac0a2792dabb20262d1bed1f730568741efc435b4f918da6562a921a88fb  appendices/n15-f3-path-001-cuts/SHA256SUMS
+774491db391956a2673f8f2d9eb171d25646bfe80b4e416bf024a4ec86b62076  appendices/n15-f3-path-001-cuts/README.md
+30b85a3685bc4e6c1beee258b584d512423078c1a8c96f3b15f453dbf62e1198  appendices/n15-f3-path-001-cuts/SHA256SUMS
 b6f7ecc9a1fdfdc1495d715b5859609ca48a8036f8b9e0facdb4868715619ef5  appendices/n15-f3-path-001-cuts/erdos19-n15-F3-disjoint-control.py
 23f5d3590a0c327470c37a76f680d11b03f35898bbea99361a550e88b5790bce  appendices/n15-f3-path-001-cuts/one-per-wing-control.py
 dca08262dc14211c8790e58e44e912d132a1c794460d2189f10d0f1764db310c  appendices/n15-f3-path-001-cuts/one-per-wing-proof.md
@@ -57,6 +57,9 @@ cbc5e9fc0596a68fe7cf5076d1d3d036980d60a5ef5f7252a95d7a756c76df38  appendices/n15
 40f5e1835b030119f23f8fc91e10b94ff29d730d29a4ad00a676e7c8ce0ea78e  appendices/n15-f3-path-001-cuts/three-three-four-delta-yzf-two-dummies-control.py
 5815957a3864aa7df74d65adcc525b4fe052184032494688f3ad55f844558875  appendices/n15-f3-path-001-cuts/three-three-four-delta-yzf-two-dummies-proof.md
 cecb9f2873dc88f90981d17220c93507cacb2ad2aa470563a3b5d9ba96197f8d  appendices/n15-f3-path-001-cuts/three-three-four-delta-yzf-two-dummies-receipt.txt
+9327950c546044e5e2e15e163c29c742cfcbe254fea5d1e7c1e2552de1ba9a9f  appendices/n15-f3-path-001-cuts/three-three-one-late-factor-copy-control.py
+45684c960ecedaea1e4b4b152553d7eb720e0920d8436fe23fffdefcf31dd545  appendices/n15-f3-path-001-cuts/three-three-one-late-factor-copy-proof.md
+0fedee4698bbcfd1765ed0684c3d175b07b4c6d66a5c88d643aa800cad6678c2  appendices/n15-f3-path-001-cuts/three-three-one-late-factor-copy-receipt.txt
 2468681d2228493390a0a23a2d0a4a7bcccbf4f892b395e1be22b8953bdb43cb  appendices/n15-f3-path-001-cuts/three-three-two-late-control.py
 60212ce24e8946c9206e8ba72cae9d422cd6bf89636913dd557a53c0c4f45d0c  appendices/n15-f3-path-001-cuts/three-three-two-late-factor-copy-control.py
 884e2fd448d74401fba8d6a3d3b37f4a812829deae3a7cd81f9beeb7d9756e1b  appendices/n15-f3-path-001-cuts/three-three-two-late-factor-copy-proof.md
