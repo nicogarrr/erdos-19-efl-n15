@@ -1,4 +1,4 @@
-27a950ba165d8eb240c462de5b17ff03a460ae497c118d2cb1924827df3961eb  README.md
+afb306d21c696481cb1e07abbdaecc3258733785a387f401178c0c10994c0d3f  README.md
 d8bcf18f9b38fd7388541386d83bc1cb6e902b95b4c99303152f35681b2e8018  at-most-three-control.py
 15404814a1b91638350f7e5761e26bf45d7ec223f3d04d463685376c409fa648  at-most-three-independent-burnside-receipt.txt
 1a3a100c997f1c98abaf19c1d6bf1f86f44f931d753fec3d6db3d87232730ec5  at-most-three-independent-burnside.py
@@ -14,6 +14,9 @@ e22696469926d75b4b43348adbcfe3bb749db8f4ec0cb4e65504c67873d18805  erdos19-F3-tri
 b2729a5e328652f93933b62676ee89da4e8ba813aa844593be12ec3b36d5e5c3  erdos19-n15-F3-triangle-at-most-two-exterior-proof.md
 a6a97badb9d7235323beac27be6c9d1d27139be22c329999d6799c595711cf2f  erdos19-n15-F3-triangle-at-most-two-exterior-receipt.txt
 b8c9b0bf6540bb3b190c03487755117b681ad813d4e4462503eefaaa0256ec2d  erdos19-n15-F3-triangle-at-most-two-exterior-witness.tsv
+055ed4d740eef193c1c4de34fb201a505e98087d9259ad1b298a124624ce5b36  erdos19-n15-F3-triangle-eight-nine-private-control.cpp
+341116d35e8ca205253dd41bb17516d23be7c7e90aaa133717e9791f0802a73a  erdos19-n15-F3-triangle-eight-nine-private-proof.md
+e85387292a72f3c6c23bc62720f43d8d20dd7cb4ee2dad9b85cde5dec0aef54e  erdos19-n15-F3-triangle-eight-nine-private-receipt.txt
 940c54f95a74d709d65535d6f4b360fe24b4e51a04ad6dc52a7bb55fa49dae45  erdos19-n15-F3-triangle-four-control.cpp
 41067cf0e8f1071abdccb1eacc86f6fa9a1886166dff740fd08583362b763f7e  erdos19-n15-F3-triangle-four-proof.md
 5af70c95773591043c0fd0214dced3e0b797e8667c1cd1985e07202a0b8579c6  erdos19-n15-F3-triangle-four-receipt.txt

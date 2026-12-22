@@ -79,4 +79,4 @@ The following packages contain separate claims, proof notes, checks, and manifes
 - [F3 path: complete signature (0,0,2)](appendices/n15-f3-path-002-complete/README.md).
 - [F3 path: complete signature (0,0,1), including (3,3)](appendices/n15-f3-path-001-cuts/README.md).
 - [F3 path: complete signature (0,0,0)](appendices/n15-f3-path-000-cuts/README.md).
-- [F3 triangle: at most four additional long lines or at most three exterior long lines](appendices/n15-f3-triangle/README.md).
+- [F3 triangle: at most four additional long lines, at most three exterior long lines, or at least eight private triples](appendices/n15-f3-triangle/README.md).

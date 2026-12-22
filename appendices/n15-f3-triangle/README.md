@@ -25,3 +25,9 @@ The [independent joint Burnside calculation](erdos19-F3-triangle-two-exterior-in
 The [proof](erdos19-n15-F3-triangle-three-exterior-proof.md) and [C++17 verifier](erdos19-n15-F3-triangle-three-exterior-control.cpp) extend the exterior bound to three. The verifier checks all 105 pairs and all incident colours in a literal colouring for each of 684,481 representatives. The deterministic construction needed a second attempt for 26 of them and left none without a witness. The [run receipt](erdos19-n15-F3-triangle-three-exterior-receipt.txt) preserves the exact results. The [independent Burnside calculation](erdos19-F3-triangle-three-exterior-independent-burnside.py) matches the domain counts for every private triple count ([receipt](erdos19-F3-triangle-three-exterior-independent-burnside-receipt.txt)); it does not certify the colourings.
 
 The union of these cuts is now `e <= 3` or `T + e <= 4`. The remaining triangle cases have both `e >= 4` and `T + e >= 5`; in particular `e = 4, T = 0` is already covered. V6 is unchanged.
+
+## Eight or nine private triples, with any exterior family
+
+The [proof](erdos19-n15-F3-triangle-eight-nine-private-proof.md) and [C++17 verifier](erdos19-n15-F3-triangle-eight-nine-private-control.cpp) cover both private cores at sizes eight and nine, with no separate cap on exterior long lines. The verifier classifies and checks 1,834,288 and 21,578 profiles respectively. All have literal 15-colour witnesses; just one needed a second construction attempt. The [receipt](erdos19-n15-F3-triangle-eight-nine-private-receipt.txt) gives the subtotals by exterior line count, with the overlaps at `e <= 3` agreeing with the preceding Burnside counts.
+
+Across the proofs here the remaining triangle cases have `T <= 7`, `e >= 4`, and `T + e >= 5`. V6 is unchanged.
