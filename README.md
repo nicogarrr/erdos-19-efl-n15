@@ -87,7 +87,7 @@ The following packages contain separate claims, proof notes, checks, and manifes
 - [F2: exactly two disjoint quintets and 18 transversal triples as the only exterior long lines, with the defect-two-centre amendment](appendices/n15-f2-disjoint-m18/README.md).
 - [F2: exactly two disjoint quintets and 19 transversal triples as the only exterior long lines, with the Hall amendment](appendices/n15-f2-disjoint-m19/README.md).
 - [F2: exactly two disjoint quintets and 20 transversal triples as the only exterior long lines](appendices/n15-f2-disjoint-m20/README.md).
-- [F2: exactly two disjoint quintets and 21 transversal triples as the only exterior long lines](appendices/n15-f2-disjoint-m21/README.md).
+- [F2: exactly two disjoint quintets and 21 transversal triples as the only exterior long lines](appendices/n15-f2-disjoint-m21/README.md). The [Erdős Problem a Day review update of 22 December 2026](https://erdosproblemaday.com/submission/x4pka7) reports verification of this exact case by the written argument and by the reviewer's separate exhaustive check of 268,956 configurations. The overall submission remains PARTIAL; the update does not link the reviewer's code or receipts.
 - [F3 triangle: exterior and private-core cuts, including seven private triples with five, six or at least twelve exterior long lines](appendices/n15-f3-triangle/README.md).
 
 ## Fixed v31 order-15 register
