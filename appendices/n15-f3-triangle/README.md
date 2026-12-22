@@ -115,3 +115,4 @@ V6 is unchanged, and this does not settle Problem #19.
 - [F3 triangle, T=6, core 272650, exactly eight exterior long lines](erdos19-F3-triangle-T6-272650-e8.md).
 
 - [T=6, core 272482, exactly eight exterior long lines](erdos19-F3-triangle-T6-272482-e8.md).
+- [T=6, core 305312, exactly eight exterior long lines](erdos19-F3-triangle-T6-305312-e8.md).
