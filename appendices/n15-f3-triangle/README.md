@@ -85,10 +85,14 @@ The [independent audit](erdos19-F3-triangle-T6-43169-high-audit.md) and [sealed 
 
 The [independent audit](erdos19-F3-triangle-T6-2656528-high-audit.md) and [sealed package](erdos19-F3-triangle-T6-2656528-high-independent-audit.zip) cover `e >= 7` on this core. The 39 disjoint replay intervals cover all 301 first-layer rows, with 121,556,579 checked colourings and 19 discarded attempts. Separate count and independent Burnside replays agree. Of these, 12,818 are in the earlier cut with at most one exterior non-J line, leaving 121,543,761 outside that cut. Together with `e <= 6`, this completes core 2656528 only.
 
+## Exactly five private triples and six exterior long lines
+
+The [independent audit](erdos19-F3-triangle-T5-e6-audit.md) and [sealed reproduction package](erdos19-F3-triangle-T5-e6-independent-audit.zip) cover all nine private cores in this band. All 381 replay intervals match, with 10,427 first-layer rows, 155,844,504 checked colourings, and 327 discarded attempts before success. Independent Burnside counting agrees on all nine cores. Of these marked profiles, 382,631 are already in the earlier cut with at most one exterior non-J line, leaving 155,461,873 outside that cut. This covers `e = 6`; it does not cover `e >= 7` at `T = 5`.
+
 The remaining distinct-intersection triangle cases have at least two exterior long lines outside the J triples, and one of the following:
 
 - `T = 6`, `e >= 7`, on the four cores other than 2656416, 43169 and 2656528;
-- `T = 5`, `e >= 6`;
+- `T = 5`, `e >= 7`;
 - `T <= 4`, `e >= 5`.
 
 V6 is unchanged, and this does not settle Problem #19.
