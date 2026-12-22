@@ -1,0 +1,18 @@
+A quadruples 5: 3185
+A quadruples 6: 3120
+A row Hall subsets: 385757
+H_e 5: 1410
+H_e 6: 3264
+H_e 7: 1449
+H_e 8: 182
+intersection Hall subsets: 136510
+last bonus only via alpha or exterior compression: 684
+ordinary exterior Hall subsets: 46292
+six A lines form K6: 1
+spaces: 6305
+special row degree 5: 1589
+special row degree 6: 1596
+yz color 0: 2110
+yz color 12: 536
+yz color 3: 3659
+PASS: tau=0 (0,0,0), at least five one-exterior quadruples meeting A. Directed and seeded controls, not a census.

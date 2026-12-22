@@ -9,12 +9,15 @@ fc17b27fdf668d36baa26efa0fc40a7769dd8ac0f10160a8251735c06995607d  appendices/n15
 6eb4ddb20db584e9dd2272920356015a9686716e282c5df66bbf1fc9bfda14ff  appendices/n15-f3-concurrent/SHA256SUMS
 52121d6cccebee8b018c635e49fdf4f15aa4bdb086afdb64632e114141d1faa8  appendices/n15-f3-concurrent/members.sha256
 931ac870baa1e64c7baa40f6eb7c28dcefbaca8f33d8d2cd8b4c5926ebd73768  appendices/n15-f3-concurrent/reproduction.zip
-548e22f09e41ea11547c913d247c6c9138dc089b163a130c8eb6cbe44a874600  appendices/n15-f3-path-000-cuts/README.md
-a4bf52e8c76bb6da05416ddac806300e934d43e2871f2880400679ee79951fe4  appendices/n15-f3-path-000-cuts/SHA256SUMS
+d2856121eaec3acfbed346b9d2de3893d60623a56ccd11ea07c99cc370e478e5  appendices/n15-f3-path-000-cuts/README.md
+98b3ca32883db7f1acf2e6a078ffc04470197d91c56b2fa565f1c093569b3021  appendices/n15-f3-path-000-cuts/SHA256SUMS
 b06c50576fb99149532472a6168151810c4bf909a0c9d0806cb6597a3077fe71  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-control.py
 6dcdd9b6f69b425bba9106c3879cfecb1c7f7de1ef7f6c41f598bd6f13b4fab3  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-proof.md
 763da3ace1f08bb75f84ec871b6d4fbd2aaf1f6974c54cd231037167452f5238  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-receipt.txt
 b6f7ecc9a1fdfdc1495d715b5859609ca48a8036f8b9e0facdb4868715619ef5  appendices/n15-f3-path-000-cuts/erdos19-n15-F3-disjoint-control.py
+2299fb82a626ba1d4e2cba40ffb00a94dbd8fb9439ea78043a5f05c1a2132876  appendices/n15-f3-path-000-cuts/five-A-quadruples-control.py
+194c9195bc274c9ccc7a0435232fc024c1f31032b4ade3a9cb5de85a7032bb9d  appendices/n15-f3-path-000-cuts/five-A-quadruples-proof.md
+ae0f8dcddba5572c2f212d331ee66350ebd9c04f652d1a25a67a040c800d75aa  appendices/n15-f3-path-000-cuts/five-A-quadruples-receipt.txt
 956aff79ff874d1a0836eb0a94f4eacd89e2f73de38dadcbb2e159ea2d4a20da  appendices/n15-f3-path-000-cuts/one-exception-zero-contact-free-control.py
 60723d1143b845cde4c0c5bb1e29b8b8bc5b457781c7aa3dec636a950701a3cf  appendices/n15-f3-path-000-cuts/one-exception-zero-contact-free-proof.md
 741daf4b0daf7b1388f60d15685705930e7802471d09f250379722f478d1d649  appendices/n15-f3-path-000-cuts/one-exception-zero-contact-free-receipt.txt
