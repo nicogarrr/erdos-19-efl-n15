@@ -65,9 +65,13 @@ The [independent audit](erdos19-F3-triangle-T6-e5-audit.md) and [sealed reproduc
 
 The [four-core reconciliation](t7-band-union/README.md) covers all four private masks in each band `7 <= e <= 11`. It links the individual audits, compares all 20 cells against Burnside, and accounts for 88,707,560 checked colourings, 73,037 overlaps with the earlier J cut, and 88,634,523 marked profiles outside that cut. Together with the earlier exterior bands this completes `T = 7`; the reconciliation itself adds no claim in the other bands.
 
+## Exactly six private triples and six exterior long lines
+
+The [independent audit](erdos19-F3-triangle-T6-e6-audit.md) and [sealed reproduction package](erdos19-F3-triangle-T6-e6-independent-audit.zip) cover exactly this slice across seven private cores. With assertions enabled, all 20 intervals match all 5,273 first-layer rows, with 39,658,788 literal colourings and 104 discarded attempts before success. Independent Burnside counting agrees for all seven cores. Of these marked profiles, 200,824 belong to the earlier cut allowing at most one exterior non-J line, leaving 39,457,964 with at least two non-J lines. This slice is disjoint from `e = 5`; it does not certify `e >= 7`, `T <= 5`, V6 or the full conjecture.
+
 The remaining distinct-intersection triangle cases have at least two exterior long lines outside the J triples, and one of the following:
 
-- `T = 6`, `e >= 6`;
+- `T = 6`, `e >= 7`;
 - `T <= 5`, `e >= 5`.
 
 V6 is unchanged, and this does not settle Problem #19.
