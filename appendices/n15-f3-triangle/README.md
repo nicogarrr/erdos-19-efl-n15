@@ -61,9 +61,12 @@ A [separate verified package](t7-305418/README.md) covers this core in the previ
 
 The [independent audit](erdos19-F3-triangle-T6-e5-audit.md) and [sealed reproduction package](erdos19-F3-triangle-T6-e5-independent-audit.zip) cover this exact slice across seven private cores. All 14 intervals match, with 5,273 first-layer rows, 7,661,542 literal colourings, and 48 discarded attempts before success. Independent Burnside counting agrees for all seven cores. Of these marked profiles, 127,296 have at most one exterior long line outside the J triples and are already covered. The other 7,534,246 belong to this slice and were outside that earlier cut. These are marked orbit counts, not a global census.
 
+## Seven private triples: exterior bands seven through eleven
+
+The [four-core reconciliation](t7-band-union/README.md) covers all four private masks in each band `7 <= e <= 11`. It links the individual audits, compares all 20 cells against Burnside, and accounts for 88,707,560 checked colourings, 73,037 overlaps with the earlier J cut, and 88,634,523 marked profiles outside that cut. Together with the earlier exterior bands this completes `T = 7`; the reconciliation itself adds no claim in the other bands.
+
 The remaining distinct-intersection triangle cases have at least two exterior long lines outside the J triples, and one of the following:
 
-- `T = 7`, `7 <= e <= 11`, on masks 305418, 2656417, 2664705 as of this edition;
 - `T = 6`, `e >= 6`;
 - `T <= 5`, `e >= 5`.
 
