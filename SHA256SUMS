@@ -303,13 +303,15 @@ f4778908b804857f492a1743e8b3af3fb31c5f9ec3028181dde6ab190e7264aa  appendices/n15
 350e814f7c78de38d9ebc87f7fc87bd72502eba2b21632292b7a5ca3bfd30577  appendices/n15-f3-path/SHA256SUMS
 48c1a8064dae8565cca64ee8e7169875ecd81a4537a2b1893985be9d88480361  appendices/n15-f3-path/members.sha256
 670dbdcd5085d712f84cee6afdbbfb60ef746065610d05dfa6c143269d10d854  appendices/n15-f3-path/reproduction.zip
-5ea7212cdbf51ac0fa3d25117c381e3f038d73cbce3643bfaf8e1f92253b5ed4  appendices/n15-f3-triangle/README.md
+83276e0840b017658225ffb59bcf7d4d342983354ef7bc820030153dcab4ecc6  appendices/n15-f3-triangle/README.md
 dfd1b390f8297c5ff1047c9ed633f61779560d9f8e5157905cb2a31de31cee0f  appendices/n15-f3-triangle/SHA256SUMS
 d8bcf18f9b38fd7388541386d83bc1cb6e902b95b4c99303152f35681b2e8018  appendices/n15-f3-triangle/at-most-three-control.py
 15404814a1b91638350f7e5761e26bf45d7ec223f3d04d463685376c409fa648  appendices/n15-f3-triangle/at-most-three-independent-burnside-receipt.txt
 1a3a100c997f1c98abaf19c1d6bf1f86f44f931d753fec3d6db3d87232730ec5  appendices/n15-f3-triangle/at-most-three-independent-burnside.py
 300c101ebbb939e2229cbde0f82ec71339f01afc2e688d5f1a9b2f429a782767  appendices/n15-f3-triangle/at-most-three-proof.md
 37482d3db4f959ad9275ffd8165d39baf51aae27619616d692bb5f7edabdd6e5  appendices/n15-f3-triangle/at-most-three-receipt.txt
+ac98d5b5ab5f2c7771d1fe0aab28303e5d82c22ecba351faf4a4e99b5c92b2f8  appendices/n15-f3-triangle/erdos19-F3-triangle-T5-344336-e9-audit.zip
+ed84c0034ab99937ffa347b14c3141cb78dc43fca7080194cc12f147e8b124a9  appendices/n15-f3-triangle/erdos19-F3-triangle-T5-344336-e9.md
 6dfcc10cca77841e7d8a0f5301ec92fee31d6bc9b4120df31f17da7f65cc8f3a  appendices/n15-f3-triangle/erdos19-F3-triangle-T5-e5-audit.md
 943089087e9f1c5538da6ea0328dd09da17233fc831663f650c575af90f23bfe  appendices/n15-f3-triangle/erdos19-F3-triangle-T5-e5-independent-audit.zip
 f97d628b4e2976cc1dc83969e4536e58e0ecf4b5965870981527ce1730fe3e37  appendices/n15-f3-triangle/erdos19-F3-triangle-T5-e6-audit.md
