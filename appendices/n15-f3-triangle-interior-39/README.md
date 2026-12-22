@@ -1,10 +1,26 @@
-# Three-quintet triangle: at most three private triples, or no exterior long lines
+# Three-quintet triangle: full proof and private-core certificates
 
-## Statement and limits
+## Full triangle result
+
+Every 15-point finite linear space with exactly three quintets, no larger line and three distinct pairwise quintet intersections admits a proper 15-line colouring. This is the distinct-intersection triangle root only, not the general 15-point problem.
+
+* **Proof without an exterior census.** Combine the [reserved-colour proof for T ≤ 6](f3_T0_T6_proof-es.md), the [T = 7, 8, 9 addendum](f3_T7_T9_addendum.md), and the [elementary list-colouring lemmas](f3_multipartite_elementary.md). The last note replaces the appeals to Ohba and Kierstead in the addendum. Hall, the Combinatorial Nullstellensatz and finite checks on the 39 private-core orbits suffice. Both notes passed a separate line-by-line review. The [combined verifier](f3_all_T_verify.py) checks the private-core reductions and the interior; the [independent control](audit-f3-high-private-independent.py) reproduces the six high-T orbits and their finite reductions. Neither is an exterior-profile census.
+* **Proof by union.** The two reviewed preparations for T ≤ 6 combine with the [pinned T = 7, 8, 9 bands](https://github.com/nicogarrr/erdos-19-efl-n15/blob/2bd3b2daecd94c48e8cfc5a68ade39a990bd42b3/appendices/n15-f3-triangle/README.md). This route uses the earlier exterior-profile computations. It shares ingredients with the proof without an exterior census.
+* **Regression, not proof.** The [constructive stress test](f3_constructive_stress.py) checks 3,900 full colourings, 100 generated instances per private-core orbit, including one forced three-exterior quadruple per orbit. The samples do not establish coverage and are not needed for either proof.
+
+```sh
+python3 -I f3_all_T_verify.py
+python3 -I audit-f3-high-private-independent.py
+PYTHONDONTWRITEBYTECODE=1 python3 f3_constructive_stress.py
+```
+
+Use normal Python with assertions enabled (no `-O`). The stress script imports its sibling verifier.
+
+## Earlier bands: statement and limits
 
 Let a 15-point finite linear space have exactly three quintets (five-point lines), no longer line, and three distinct pairwise intersections among those quintets. Let `T` count the private transversal triples, with one private point from each quintet. Let `e` count the triples and quadruples that meet the three points outside the union of the quintets, including lines wholly outside and the triples through an intersection and a compatible private point. In either of the bands `T <= 3` with any admissible `e`, or `e = 0` with any admissible `T`, the space admits a proper line colouring with at most 15 colours.
 
-The proof below chooses a precolouring. The independent finite check certifies the **interior** once its precolouring hypothesis holds. The numbers 11,776 and 39 count private systems and their orbits, not exterior configurations or unmarked linear spaces. The proof does not settle the whole triangle root or Erdős Problem #19. This argument does not credit `T >= 4, e >= 1`; any previously proved slices there keep their separate scopes. Overlap with earlier slices is not added to their counts.
+The proof below chooses a precolouring. The independent finite check certifies the **interior** once its precolouring hypothesis holds. The numbers 11,776 and 39 count private systems and their orbits, not exterior configurations or unmarked linear spaces. This earlier two-band proof alone does not settle the whole triangle root or Erdős Problem #19. This argument does not credit `T >= 4, e >= 1`; any previously proved slices there keep their separate scopes. Overlap with earlier slices is not added to their counts.
 
 ## Geometry
 
