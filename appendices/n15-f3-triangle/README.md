@@ -19,3 +19,9 @@ A [third proof](erdos19-n15-F3-triangle-at-most-two-exterior-proof.md) covers ev
 Write `T` for the number of private triples and `e` for the number of exterior long lines. This cut and the preceding two cover the union of `e <= 2` and `T + e <= 4`; their overlap is not counted twice as new coverage. Configurations not covered by these cuts have `e >= 3` and `T + e >= 5`. Nothing here changes V6.
 
 The [independent joint Burnside calculation](erdos19-F3-triangle-two-exterior-independent-burnside.py) averages fixed compatible configurations over the full stabilizer. It does not use the colouring table or canonical representatives. Its [receipt](erdos19-F3-triangle-two-exterior-independent-burnside-receipt.txt) matches all 30 cells indexed by private triples and exterior marks; the literal colouring checker remains separate.
+
+## Exactly three exterior long lines, with any private core
+
+The [proof](erdos19-n15-F3-triangle-three-exterior-proof.md) and [C++17 verifier](erdos19-n15-F3-triangle-three-exterior-control.cpp) extend the exterior bound to three. The verifier checks all 105 pairs and all incident colours in a literal colouring for each of 684,481 representatives. The deterministic construction needed a second attempt for 26 of them and left none without a witness. The [run receipt](erdos19-n15-F3-triangle-three-exterior-receipt.txt) preserves the exact results. The [independent Burnside calculation](erdos19-F3-triangle-three-exterior-independent-burnside.py) matches the domain counts for every private triple count ([receipt](erdos19-F3-triangle-three-exterior-independent-burnside-receipt.txt)); it does not certify the colourings.
+
+The union of these cuts is now `e <= 3` or `T + e <= 4`. The remaining triangle cases have both `e >= 4` and `T + e >= 5`; in particular `e = 4, T = 0` is already covered. V6 is unchanged.
