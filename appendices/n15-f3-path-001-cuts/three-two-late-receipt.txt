@@ -1,0 +1,42 @@
+H_e 0: 26
+H_e 1: 200
+H_e 2: 665
+H_e 3: 777
+H_e 4: 358
+H_e 5: 57
+H_e 6: 1
+designated colors: 3
+designated single-exterior anchor triple: 284
+discarded placeholders: 2139
+double Hall subsets: 193545
+excluded exceptional color: 611
+exterior Hall subsets: 93730
+genuine dummy 0: 3
+genuine dummy 1: 85
+genuine dummy 2: 710
+genuine dummy 3: 1286
+intersection Hall subsets: 34644
+late missing 1: 990
+late missing 2: 1094
+late u+s 1: 981
+late u+s 2: 926
+late u+s 3: 177
+long zero lines 1: 83
+long zero lines 2: 399
+long zero lines 3: 613
+long zero lines 4: 989
+ordinary exterior prescriptions: 1080
+prescriptions per center 0: 2171
+prescriptions per center 1: 1687
+prescriptions per center 2: 300
+prescriptions per center 3: 10
+sequential Hall subsets: 140486
+sequential q=3: 336
+sequential q=4: 989
+slack triple components: 2145
+spaces: 2084
+three with a two-exterior zero line: 277
+yz size 2: 734
+yz size 3: 1
+yz size 4: 1349
+PASS: tau=1 (0,0,1), active degrees two and three with a high-margin late leaf. Fixtures and seeded examples, not a census.
