@@ -1,0 +1,32 @@
+{
+  "fixtures": 1306,
+  "compatible moves": 1299,
+  "stats": {
+    "(3, 3) shared 2": 589,
+    "(3, 3) shared 3": 2325,
+    "(3, 3) shared 4": 3069,
+    "(3, 3) shared 5": 2015,
+    "(3, 3) shared 6": 403,
+    "(3, 5) shared 6": 31,
+    "W shape (2, 2, 2, 1, 1)": 21793,
+    "W shape (2, 2, 2, 2)": 7099,
+    "W shape (3, 2, 1, 1, 1)": 12462,
+    "W shape (3, 2, 2, 1)": 24242,
+    "W shape (3, 3, 1, 1)": 4216,
+    "W shape (3, 3, 2)": 4185,
+    "W shape (4, 1, 1, 1, 1)": 837,
+    "W shape (4, 2, 1, 1)": 2449,
+    "W shape (4, 2, 2)": 1984,
+    "W shape (4, 3, 1)": 1085,
+    "W shape (4, 4)": 93,
+    "W shape (5, 1, 1, 1)": 124,
+    "W shape (5, 2, 1)": 155,
+    "W shape (5, 3)": 31,
+    "alpha and D_x on same edge": 31,
+    "kernel rounds": 428767,
+    "literal controls": 80755,
+    "nine-leaf protected checks": 310,
+    "pair owners": 8479275,
+    "two protected A leaves": 31
+  }
+}

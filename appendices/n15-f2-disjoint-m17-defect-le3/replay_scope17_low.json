@@ -1,0 +1,13 @@
+{
+  "coverage": {
+    "(5,3) two protected leaves": 31,
+    "compatible one-triple replacements": 40292,
+    "nonempty D_x": 28,
+    "omission samples": 40486,
+    "reservation and D_x selection on same edge": 50,
+    "witnesses chosen": 165969
+  },
+  "distinct_labelled_geometry_count": 80778,
+  "receipt_status": "PASS",
+  "receipt_literal_count": 80778
+}

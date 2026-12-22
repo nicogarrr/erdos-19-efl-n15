@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "literal_15_point_controls": 80778,
+  "sampled_defect_signatures_and_marked_variants": 1306,
+  "torsos": 31,
+  "branches": {
+    "W_22211": 23130,
+    "W_2222": 6954,
+    "W_32111": 12862,
+    "W_3221": 22980,
+    "W_3311_shared_2": 264,
+    "W_3311_shared_3": 1032,
+    "W_3311_shared_4": 1659,
+    "W_3311_shared_5": 1076,
+    "W_3311_shared_6": 298,
+    "W_332_shared_2": 322,
+    "W_332_shared_3": 1088,
+    "W_332_shared_4": 1293,
+    "W_332_shared_5": 750,
+    "W_332_shared_6": 155,
+    "W_41111": 1022,
+    "W_4211": 2886,
+    "W_422": 1641,
+    "W_431": 945,
+    "W_44": 93,
+    "W_5111": 132,
+    "W_521": 165,
+    "W_53_shared_6": 31
+  },
+  "scope": "private defects <=3, literal controls only, two Latin sources and one compatible replacement, not a census"
+}
