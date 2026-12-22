@@ -31,3 +31,9 @@ The union of these cuts is now `e <= 3` or `T + e <= 4`. The remaining triangle 
 The [proof](erdos19-n15-F3-triangle-eight-nine-private-proof.md) and [C++17 verifier](erdos19-n15-F3-triangle-eight-nine-private-control.cpp) cover both private cores at sizes eight and nine, with no separate cap on exterior long lines. The verifier classifies and checks 1,834,288 and 21,578 profiles respectively. All have literal 15-colour witnesses; just one needed a second construction attempt. The [receipt](erdos19-n15-F3-triangle-eight-nine-private-receipt.txt) gives the subtotals by exterior line count, with the overlaps at `e <= 3` agreeing with the preceding Burnside counts.
 
 Across the proofs here the remaining triangle cases have `T <= 7`, `e >= 4`, and `T + e >= 5`. V6 is unchanged.
+
+## Exactly four exterior long lines, with any private core
+
+The [proof](erdos19-n15-F3-triangle-four-exterior-proof.md) and [C++17 verifier](erdos19-n15-F3-triangle-four-exterior-control.cpp) cover precisely four exterior marks, with any private core. The audited exact replay checked 11,328,629 full colourings with 124 second attempts and none without a witness. The verifier checks all 105 pairs and colours incident at each point. The [receipt](erdos19-n15-F3-triangle-four-exterior-receipt.txt) reports the interval replay over all 39 private representatives; there is no independent Burnside count for this slice in this release.
+
+The triangle cases outside the union are now exactly `T <= 7` and `e >= 5` within the stated geometry. V6 and the rest of Problem #19 are unchanged.
