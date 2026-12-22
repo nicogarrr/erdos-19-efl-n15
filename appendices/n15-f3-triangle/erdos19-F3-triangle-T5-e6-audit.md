@@ -1,5 +1,7 @@
 # Acta de auditoría independiente: triángulo F3, T=5, e=6
 
+Autor del resultado: **Nicolás Iglesias García** ([contacto](mailto:nicoiglesiasgarcia10@gmail.com)).
+
 **FAV, prueba asistida por ordenador.** 22 de diciembre de 2026.
 
 ## Alcance
