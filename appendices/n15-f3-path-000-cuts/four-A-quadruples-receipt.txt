@@ -1,0 +1,28 @@
+A row Hall subsets: 903137
+A shared False: 5201
+A shared True: 1300
+H_e 4: 2425
+H_e 5: 2731
+H_e 6: 1178
+H_e 7: 161
+H_e 8: 6
+chosen factor has no genuine edge: 14
+first degree 5: 1050
+first degree 6: 3123
+first degree 7: 1678
+first degree 8: 650
+global intersection Hall subsets: 805771
+no four-color anchor precolor: 5795
+ordinary exterior Hall subsets: 90774
+ordinary short needed: 631
+regular rows 1: 4173
+regular rows 2: 2328
+second degree 4: 2328
+second degree 5: 3136
+second degree 6: 1037
+spaces: 6501
+yz branch already prescribed: 1382
+yz branch factor at intersection: 2124
+yz branch genuine: 1734
+yz branch ordinary non-BC: 1261
+PASS: tau=0 (0,0,0), exactly four one-exterior quadruples through A. Directed and seeded controls, not a census.
