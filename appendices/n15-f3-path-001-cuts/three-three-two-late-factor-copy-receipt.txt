@@ -1,0 +1,45 @@
+H_e 0: 11
+H_e 1: 63
+H_e 2: 194
+H_e 3: 220
+H_e 4: 160
+H_e 5: 54
+H_e 6: 10
+designated colors: 3
+designated single-exterior anchor triple: 115
+discarded placeholders: 679
+double Hall subsets: 59670
+excluded exceptional color: 191
+exterior Hall subsets: 41721
+f exterior lines 2: 712
+genuine dummy 0: 3
+genuine dummy 1: 40
+genuine dummy 2: 252
+genuine dummy 3: 417
+intersection Hall subsets: 11412
+late missing ordered (1, 1): 420
+late missing ordered (1, 2): 148
+late missing ordered (2, 1): 117
+late missing ordered (2, 2): 27
+long zero lines 2: 52
+long zero lines 3: 279
+long zero lines 4: 381
+ordinary exterior prescriptions: 344
+prescriptions per center 0: 916
+prescriptions per center 1: 472
+prescriptions per center 2: 36
+second late uses extra λ margin: 289
+second u+s 1: 306
+second u+s 2: 368
+second u+s 3: 38
+sequential Hall subsets: 48612
+sequential q=3: 97
+sequential q=4: 381
+slack triple components: 746
+spaces: 712
+strictly outside old cut, both second choices have u+s always one: 16
+three with a two-exterior zero line: 182
+yz size 2: 527
+yz size 3: 1
+yz size 4: 184
+PASS: tau=1 (0,0,1), active degrees three and three and a missing zero in both wings, fz colored λ. Directed and seeded checks, not a census.
