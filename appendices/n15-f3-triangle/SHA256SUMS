@@ -1,4 +1,4 @@
-100f8cfc714b68ef63d34db538e0c58d80d6cbabed4b5b8a1d72783569d9c265  README.md
+1fdbc0c5f46ea80fca67ac521277141d60ec02739f94fe67e76824e045078f40  README.md
 d8bcf18f9b38fd7388541386d83bc1cb6e902b95b4c99303152f35681b2e8018  at-most-three-control.py
 15404814a1b91638350f7e5761e26bf45d7ec223f3d04d463685376c409fa648  at-most-three-independent-burnside-receipt.txt
 1a3a100c997f1c98abaf19c1d6bf1f86f44f931d753fec3d6db3d87232730ec5  at-most-three-independent-burnside.py
@@ -8,10 +8,20 @@ d8bcf18f9b38fd7388541386d83bc1cb6e902b95b4c99303152f35681b2e8018  at-most-three-
 943089087e9f1c5538da6ea0328dd09da17233fc831663f650c575af90f23bfe  erdos19-F3-triangle-T5-e5-independent-audit.zip
 f97d628b4e2976cc1dc83969e4536e58e0ecf4b5965870981527ce1730fe3e37  erdos19-F3-triangle-T5-e6-audit.md
 e35f7787de50b100dcafea994a26187954a9fa5e7b8000835c0d914ea1d0c6a7  erdos19-F3-triangle-T5-e6-independent-audit.zip
+24e507459d2807e8654deff2465639db0e53210ae19609af99a7bc68be5717a7  erdos19-F3-triangle-T5-e7-audit.zip
+c48a738489f41e930d2a7be10dfa487fdeb117ed164666e393aff208bce62c30  erdos19-F3-triangle-T5-e7.md
 272ffc24ebb35d8ad2a5105ad0cd368f834f6469e7484b98ce10310fc59b3b75  erdos19-F3-triangle-T6-2656416-high-audit.md
 93fb34c42403b1df807d600414f419003ffe1e3ec42293bd1aa70d8fe5a548dd  erdos19-F3-triangle-T6-2656416-high-independent-audit.zip
+f5e27dcb70171857bc1868c4b4115e60ff44df343dd157f437cf68fd1a64c071  erdos19-F3-triangle-T6-267348-high-audit.zip
+f1e17519b06d07bc442f6f97f101384b7feedfaafb9db9d98e5c160f4fd10c75  erdos19-F3-triangle-T6-267348-high.md
+5ff1422a666bda29cf955a94cab14ed1b36bf0886d47be45a7a73216b17c5bb2  erdos19-F3-triangle-T6-272482-e7-audit.zip
+ad0eef39eae525fbfc5bc49acc63e08b9f90f01b23a98d20499b339024007c1f  erdos19-F3-triangle-T6-272482-e7.md
 ecbcf32728634afd678bd08ec39a8a1c1032c7a3d1c2511d43731a83d1a3a3a1  erdos19-F3-triangle-T6-272650-e7-audit.md
 5cabb87afbf9cced5add727de47174941124925f6b7a7c90543b67d2d7b3c8f3  erdos19-F3-triangle-T6-272650-e7-independent-audit.zip
+0b395f19e84cbd909fc1cd8bedf3467da0023719c64a29db26c5b974b091e1e9  erdos19-F3-triangle-T6-272650-e8-audit.zip
+f4ab321c4e7a1d07fb0d9a023a969fdb8645c9263cd7bbd7b55c8ecafc3c431e  erdos19-F3-triangle-T6-272650-e8.md
+ffa0632269f77bca5cd798e3315b6b75eb1975821c6df2f6c2bcb873e7ff23e5  erdos19-F3-triangle-T6-305312-e7-audit.zip
+49b5693b4199d55569d7deb167ced9e40c4f4f6c786b99bc10343ef24a71f422  erdos19-F3-triangle-T6-305312-e7.md
 a617a66df634106ccc2d1c867dbdea40838a939dc863b3c1cf2dba3b0f96b1c8  erdos19-F3-triangle-T6-43169-high-audit.md
 2dc3fa68fc4d4e11e81b66a1148f54abfd9caa1e1ab7248bbb702d2a8418a99e  erdos19-F3-triangle-T6-43169-high-independent-audit.zip
 eae26d69706c0c2742b3eac1528af6dd7d3eb17cb90288c5f057a06c1f2d4c36  erdos19-F3-triangle-T6-e5-audit.md
@@ -22,6 +32,8 @@ fc4e9e8db91c2f87aef797033ea08d241006b2d8b32422fa15d452c9a4c9d500  erdos19-F3-tri
 42b4728adb10043024c1e3b8abb621a5335242afd094d3c56f6c8bd45d1fe1ea  erdos19-F3-triangle-T7-independent-burnside.py
 4de24ffc5fc1d5cd0cf252eb5e9ce65443225aae39b285ac8065e996de18fae0  erdos19-F3-triangle-Tle4-e5-audit.md
 173c60692fa29751354d1d283c808781fef7484b981e5622379741a32349b01b  erdos19-F3-triangle-Tle4-e5-independent-audit.zip
+4cd89abf451b70affa18b11eacdadf3435979d902a27761b311ec9ddbcc42503  erdos19-F3-triangle-Tle4-e6-audit.zip
+f20d89fb93fe0dc48504b2b636429bb8c8521930a4cfe58039c31604c5ffb581  erdos19-F3-triangle-Tle4-e6.md
 2e751ce59e690f6d45485ef9551f867926aa91fdf5601f5a4255e842714e9e2d  erdos19-F3-triangle-dense-independent-burnside-receipt.txt
 a59fd423fa1d7edeecdc7daaec4143be3d91c1373d3d6ee4e8da35c29b8dfccb  erdos19-F3-triangle-dense-independent-burnside.py
 4a0937ba6e5f351db6620d28d1cb2eae8287c629ef626b35133937645b2d884e  erdos19-F3-triangle-four-independent-burnside-receipt.txt

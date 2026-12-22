@@ -104,3 +104,12 @@ The remaining distinct-intersection triangle cases have at least two exterior lo
 - `T <= 4`, `e >= 6`.
 
 V6 is unchanged, and this does not settle Problem #19.
+
+## Further independently checked bands
+
+- [F3 triangle, T=6, core 272482, exactly seven exterior long lines](erdos19-F3-triangle-T6-272482-e7.md).
+- [F3 triangle, T=6, core 267348, all exterior bands from seven](erdos19-F3-triangle-T6-267348-high.md).
+- [F3 triangle, T=6, core 305312, exactly seven exterior long lines](erdos19-F3-triangle-T6-305312-e7.md).
+- [F3 triangle, T=5, exactly seven exterior long lines](erdos19-F3-triangle-T5-e7.md).
+- [F3 triangle, at most four private triples, exactly six exterior long lines](erdos19-F3-triangle-Tle4-e6.md).
+- [F3 triangle, T=6, core 272650, exactly eight exterior long lines](erdos19-F3-triangle-T6-272650-e8.md).
