@@ -1,0 +1,26 @@
+H_e 1: 65
+H_e 2: 273
+H_e 3: 143
+H_e 4: 24
+designated colors: 1
+excluded exceptional color: 34
+exterior Hall subsets: 18420
+fixed δ dummy: 37
+genuine dummy 1: 83
+genuine dummy 2: 313
+genuine dummy 3: 109
+intersection Hall subsets: 8706
+long zero lines 4: 505
+prescriptions per center 0: 702
+prescriptions per center 1: 278
+prescriptions per center 2: 30
+quadruple yz with intersection: 163
+reserved ξ edges: 505
+sequential Hall subsets: 31310
+slack triple components: 505
+spaces: 505
+yz size 2: 226
+yz size 4: 279
+ξ at q=4, second degree 5: 505
+ξ distinct from first opposite-center triple: 505
+PASS: tau=1 (0,0,1), active degrees two and three, q=4 extra ξ conflict. Directed and seeded checks, not a census.

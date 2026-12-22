@@ -1,4 +1,4 @@
-d6b77e3788f16c4f9ff5577c4af2c0ad16785991ee8008044daff14540ec9e8b  README.md
+d2cf0f9305549529f8d829ace3086da06f0d77a1ddc099800c52654dfe61b873  README.md
 b6f7ecc9a1fdfdc1495d715b5859609ca48a8036f8b9e0facdb4868715619ef5  erdos19-n15-F3-disjoint-control.py
 23f5d3590a0c327470c37a76f680d11b03f35898bbea99361a550e88b5790bce  one-per-wing-control.py
 dca08262dc14211c8790e58e44e912d132a1c794460d2189f10d0f1764db310c  one-per-wing-proof.md
@@ -18,6 +18,9 @@ ce5f6be6b40e809ced4d586493e0829969c97b662dc60f6aa6d1a0de67596265  three-three-tw
 83263e3c54166bc1e9e1b749861f96964ad09dd088997737a1055d2abb3d1eda  three-two-late-shared-beta-control.py
 e031e83774606ac0abcddce71576e90743bc126dfbd120d947e5b26bb07c7625  three-two-late-shared-beta-proof.md
 42b1d81e94403199e8ad94771e5fc807ce1d10216eab1ec138a6a596b2b6569f  three-two-late-shared-beta-receipt.txt
+dd2945a218ee796de4936e25d537938b0244034cc068eef1ce9522bdace830ce  three-two-q4-xi-precolored-control.py
+ccc9444ab0e105c58b36618a8ba199c4e73b9c549c4caf3edf95050b61775c3c  three-two-q4-xi-precolored-proof.md
+b0b47269a7bf6c0725ea3dff53ab51c6f8ffa009df0eacc2c861e8ee46d38a03  three-two-q4-xi-precolored-receipt.txt
 7f67c49d8ef18fc8ee1c1cbda52b33dbc5b914cde3358a9929dc4aaffafd6ce8  three-two-three-delta-control.py
 8f69c62ec64129bce8f1ae8757bbc9c5a63ee19614b049315af85ce17133d3f1  three-two-three-delta-proof.md
 a74e9832fdfeb18e4adfb2db04e46eb4472cb754b2df6f1f61c154e203258d4d  three-two-three-delta-receipt.txt
