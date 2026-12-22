@@ -78,3 +78,4 @@ The following packages contain separate claims, proof notes, checks, and manifes
 - [W9: complete check through seven smaller long lines](appendices/n15-w9-at-most-seven/README.md).
 - [F3 path: complete signature (0,0,2)](appendices/n15-f3-path-002-complete/README.md).
 - [F3 path: thirteen checked cuts of signature (0,0,1)](appendices/n15-f3-path-001-cuts/README.md).
+- [F3 path: first checked cut of signature (0,0,0)](appendices/n15-f3-path-000-cuts/README.md).

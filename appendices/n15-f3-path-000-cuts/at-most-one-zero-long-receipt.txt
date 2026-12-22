@@ -1,0 +1,22 @@
+H_e 0: 82
+H_e 1: 221
+H_e 2: 266
+H_e 3: 615
+H_e 4: 441
+H_e 5: 336
+H_e 6: 280
+H_e 7: 59
+H_e 8: 8
+exterior Hall subsets: 252016
+global intersection Hall subsets: 240188
+long-line Hall subsets: 42733
+spaces: 2308
+tight exterior degree: 846
+triple Hall subsets: 588540
+yz color 0: 923
+yz color 3: 461
+yz color 7: 462
+yz δ: 462
+zero long 0: 1385
+zero long 1: 923
+PASS: tau=0 (0,0,0), at most one long central-private exterior line. Seeded and directed checks, not a census.
