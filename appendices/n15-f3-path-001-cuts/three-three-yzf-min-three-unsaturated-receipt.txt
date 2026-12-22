@@ -1,0 +1,31 @@
+H_e 0: 77
+H_e 1: 283
+H_e 2: 362
+H_e 3: 230
+discarded placeholders: 989
+double Hall subsets: 173400
+exceptional leaf has five exclusions: 14
+exterior Hall subsets: 98800
+full intersection count 0: 319
+full intersection count 1: 633
+genuine dummy 3: 952
+intersection Hall subsets: 18392
+long zero lines 0: 35
+long zero lines 1: 301
+long zero lines 2: 344
+long zero lines 3: 218
+long zero lines 4: 54
+long-line Hall subsets: 8926
+prescriptions per center 0: 162
+prescriptions per center 1: 594
+prescriptions per center 2: 823
+prescriptions per center 3: 325
+reserved ξ edges: 272
+sequential Hall subsets: 32544
+sequential q=3: 218
+sequential q=4: 54
+spaces: 952
+yz size 3: 952
+ξ at q=3, second degree 6: 218
+ξ at q=4, second degree 6: 54
+PASS: tau=1 (0,0,1), all six active leaves complete, shared exterior triple yzf, min d=3, no more than one full intersection and a private leaf not saturated. Directed and seeded checks, not a census.
