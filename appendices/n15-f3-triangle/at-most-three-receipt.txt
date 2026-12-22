@@ -1,0 +1,5 @@
+0 additional long lines: 1 profiles, direct colouring checks: 1 by sizes: [((), 1)]
+1 additional long lines: 11 profiles, direct colouring checks: 11 by sizes: [((3,), 6), ((4,), 5)]
+2 additional long lines: 118 profiles, direct colouring checks: 118 by sizes: [((3, 3), 48), ((3, 4), 54), ((4, 4), 16)]
+3 additional long lines: 1749 profiles, direct colouring checks: 1749 by sizes: [((3, 3, 3), 496), ((3, 3, 4), 800), ((3, 4, 4), 381), ((4, 4, 4), 72)]
+PASS: nine anchor templates, all locally marked profiles with at most three additional long lines.
