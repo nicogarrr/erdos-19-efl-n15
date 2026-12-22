@@ -79,4 +79,4 @@ The following packages contain separate claims, proof notes, checks, and manifes
 - [F3 path: complete signature (0,0,2)](appendices/n15-f3-path-002-complete/README.md).
 - [F3 path: complete signature (0,0,1), including (3,3)](appendices/n15-f3-path-001-cuts/README.md).
 - [F3 path: complete signature (0,0,0)](appendices/n15-f3-path-000-cuts/README.md).
-- [F3 triangle: up to four exterior long lines, at least eight private triples, or at most one exterior line outside the J triples](appendices/n15-f3-triangle/README.md).
+- [F3 triangle: exterior and private-core cuts, including seven private triples with five, six or at least twelve exterior long lines](appendices/n15-f3-triangle/README.md).

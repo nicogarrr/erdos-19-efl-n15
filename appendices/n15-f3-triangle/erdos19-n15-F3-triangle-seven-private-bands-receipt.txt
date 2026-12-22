@@ -1,0 +1,42 @@
+Tau 7, mask 305418, stabilizer 24; M/P candidates 94/24; M representatives 565
+M/P compatible representative families 64813
+5 453426 1
+6 1882453 4
+12 967293 0
+13 176683 0
+14 19235 0
+15 1137 0
+16 28 0
+profiles 3500255 retries 5
+Tau 7, mask 2656417, stabilizer 72; M/P candidates 94/24; M representatives 233
+M/P compatible representative families 32686
+5 172090 3
+6 734107 0
+12 556963 0
+13 115112 0
+14 15005 0
+15 1245 0
+16 73 0
+17 4 0
+18 1 0
+profiles 1594600 retries 3
+Tau 7, mask 2656529, stabilizer 72; M/P candidates 94/18; M representatives 227
+M/P compatible representative families 30411
+5 139357 0
+6 595772 2
+12 567095 0
+13 123273 0
+14 16654 0
+15 1300 0
+16 46 0
+profiles 1443497 retries 2
+Tau 7, mask 2664705, stabilizer 36; M/P candidates 94/18; M representatives 389
+M/P compatible representative families 59395
+5 276901 3
+6 1188409 3
+12 1132906 0
+13 246094 0
+14 33173 0
+15 2581 0
+16 90 0
+profiles 2880154 retries 6

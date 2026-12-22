@@ -1,5 +1,5 @@
 222daa8829fa307cdeb0167210281016b0a35c3c9cea22ebdb7b4a1cb85ba8bd  AUTHORSHIP.json
-d867b7c79dc6641a67382a83cc64833670d67de4fdad6fc69b1ca84034bb02b7  README.md
+12a45bddc05843f211fc01139a0e472992f41fbaed4c4ebabf6fc79f263efdcb  README.md
 e9c5c5b355de68d45d8d54414e44c2b4792eb3270fc3f4a55682cca2a8b074f9  appendices/n13-m53-six-profiles/README.md
 f97fcfb8c0214a1c74a876e574089896fa93bb8be29052dbcb7a665ba0d53c53  appendices/n13-m53-six-profiles/SHA256SUMS
 b15d257397e385d10d20971af8157ff6effe44191f2947e13a3d0a2850790f34  appendices/n13-m53/README.md
@@ -154,13 +154,15 @@ f4778908b804857f492a1743e8b3af3fb31c5f9ec3028181dde6ab190e7264aa  appendices/n15
 350e814f7c78de38d9ebc87f7fc87bd72502eba2b21632292b7a5ca3bfd30577  appendices/n15-f3-path/SHA256SUMS
 48c1a8064dae8565cca64ee8e7169875ecd81a4537a2b1893985be9d88480361  appendices/n15-f3-path/members.sha256
 670dbdcd5085d712f84cee6afdbbfb60ef746065610d05dfa6c143269d10d854  appendices/n15-f3-path/reproduction.zip
-d83dbe8b58db613b502c02fec232fbb11f63c2a0b12accbbc3cf8dfa9f17e838  appendices/n15-f3-triangle/README.md
-7653388a52a743c1874db9d7615cd9372b19091aa7290a512819aa4240e08fdf  appendices/n15-f3-triangle/SHA256SUMS
+02760c25418b85dfba5d87c21c7b498400d87e1a5a23dd5e0df343b0931601ef  appendices/n15-f3-triangle/README.md
+2467f91be4cff02f0193bb5b76b11f5b9d1346cc9a5572b490eea8b4ce1069af  appendices/n15-f3-triangle/SHA256SUMS
 d8bcf18f9b38fd7388541386d83bc1cb6e902b95b4c99303152f35681b2e8018  appendices/n15-f3-triangle/at-most-three-control.py
 15404814a1b91638350f7e5761e26bf45d7ec223f3d04d463685376c409fa648  appendices/n15-f3-triangle/at-most-three-independent-burnside-receipt.txt
 1a3a100c997f1c98abaf19c1d6bf1f86f44f931d753fec3d6db3d87232730ec5  appendices/n15-f3-triangle/at-most-three-independent-burnside.py
 300c101ebbb939e2229cbde0f82ec71339f01afc2e688d5f1a9b2f429a782767  appendices/n15-f3-triangle/at-most-three-proof.md
 37482d3db4f959ad9275ffd8165d39baf51aae27619616d692bb5f7edabdd6e5  appendices/n15-f3-triangle/at-most-three-receipt.txt
+2081df482ccc0f1943db51f20e71f0cbc94b017ffdaef1332fcc3c663f5ec91e  appendices/n15-f3-triangle/erdos19-F3-triangle-T7-independent-burnside-receipt.txt
+42b4728adb10043024c1e3b8abb621a5335242afd094d3c56f6c8bd45d1fe1ea  appendices/n15-f3-triangle/erdos19-F3-triangle-T7-independent-burnside.py
 2e751ce59e690f6d45485ef9551f867926aa91fdf5601f5a4255e842714e9e2d  appendices/n15-f3-triangle/erdos19-F3-triangle-dense-independent-burnside-receipt.txt
 a59fd423fa1d7edeecdc7daaec4143be3d91c1373d3d6ee4e8da35c29b8dfccb  appendices/n15-f3-triangle/erdos19-F3-triangle-dense-independent-burnside.py
 4a0937ba6e5f351db6620d28d1cb2eae8287c629ef626b35133937645b2d884e  appendices/n15-f3-triangle/erdos19-F3-triangle-four-independent-burnside-receipt.txt
@@ -189,6 +191,9 @@ e85387292a72f3c6c23bc62720f43d8d20dd7cb4ee2dad9b85cde5dec0aef54e  appendices/n15
 2dee0e64f8c96db118ab40b32705d4684b30af512b00790940322aba6c22ae1c  appendices/n15-f3-triangle/erdos19-n15-F3-triangle-four-exterior-receipt.txt
 41067cf0e8f1071abdccb1eacc86f6fa9a1886166dff740fd08583362b763f7e  appendices/n15-f3-triangle/erdos19-n15-F3-triangle-four-proof.md
 5af70c95773591043c0fd0214dced3e0b797e8667c1cd1985e07202a0b8579c6  appendices/n15-f3-triangle/erdos19-n15-F3-triangle-four-receipt.txt
+5fafe35145b9a2fe9b29f2e7d2a266cf0931a0a778ad027a42f953e88cde438f  appendices/n15-f3-triangle/erdos19-n15-F3-triangle-seven-private-bands-control.cpp
+d6a50a3137cfd22c5c0d18a1ba8a5b1412656d5ee1c66131087d6a0a802637eb  appendices/n15-f3-triangle/erdos19-n15-F3-triangle-seven-private-bands-proof.md
+877a745e7ef95521ddf703c66d28c07739cb5583cadb8a7cf14cdbeb542bdb97  appendices/n15-f3-triangle/erdos19-n15-F3-triangle-seven-private-bands-receipt.txt
 a94de083325217f7b8f47d52b4a00d1c61298bb0983e021161c01b7b3ebef71d  appendices/n15-f3-triangle/erdos19-n15-F3-triangle-three-exterior-control.cpp
 1c364c6b54374de82d0ef9839973f4751a0947ef1e7cbe4ef3039e41c2dfcfb9  appendices/n15-f3-triangle/erdos19-n15-F3-triangle-three-exterior-proof.md
 843b716060c7dc11379a8f8675ea349eb48294ae7fea9f96ee00769dbbc459bf  appendices/n15-f3-triangle/erdos19-n15-F3-triangle-three-exterior-receipt.txt

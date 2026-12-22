@@ -42,4 +42,11 @@ The triangle cases outside the union are now exactly `T <= 7` and `e >= 5` withi
 
 A J triple consists of a quintet intersection, a private point of the opposite quintet, and a point outside all three quintets. The [proof](erdos19-n15-F3-triangle-at-most-one-non-J-proof.md) and [C++17 verifier](erdos19-n15-F3-triangle-at-most-one-non-J-control.cpp) cover at most one exterior long line outside this family, without a cap on private triples or total exterior long lines. They use three compatible partial matchings for the J triples after fixing a private core and the possible exception. The [exact replay](erdos19-n15-F3-triangle-at-most-one-non-J-receipt.txt) validates 64,201 profiles with no exception and 4,123,994 with one, with 54 rejected attempts before verified success. An [independent Burnside calculation](erdos19-F3-triangle-independent-nonJ1-burnside.py) reproduces every one of the 20 cells ([receipt](erdos19-F3-triangle-independent-nonJ1-burnside-receipt.txt)). This checks the domain independently of the colour verifier.
 
-The triangle cases outside the union have `T <= 7`, `e >= 5`, and at least two exterior long lines outside the J triples. V6 is unchanged.
+Before the next cut, the triangle cases outside the union have `T <= 7`, `e >= 5`, and at least two exterior long lines outside the J triples.
+
+
+## Exactly seven private triples, with five, six or at least twelve exterior long lines
+
+The [proof](erdos19-n15-F3-triangle-seven-private-bands-proof.md), [C++17 verifier](erdos19-n15-F3-triangle-seven-private-bands-control.cpp) and [exact receipt](erdos19-n15-F3-triangle-seven-private-bands-receipt.txt) cover `T = 7` with `e = 5`, `e = 6`, or `e >= 12`. The four private core representatives give 9,418,506 checked colourings and 16 rejected attempts before success. Each colouring is checked against all 105 pairs and all incidences. The [independent Burnside counter](erdos19-F3-triangle-T7-independent-burnside.py) and [receipt](erdos19-F3-triangle-T7-independent-burnside-receipt.txt) count all exterior bands at `T = 7`, and agree in every band and private core that has a colour check here. A count by itself is not a colouring result.
+
+The remaining distinct-intersection triangle cases have at least two exterior long lines outside the J triples, and either `T = 7` with `7 <= e <= 11`, or `T <= 6` with `e >= 5`. Counts from overlapping cuts are not added. V6 and Problem #19 as a whole remain open outside the stated results.
