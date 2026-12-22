@@ -9,11 +9,14 @@ fc17b27fdf668d36baa26efa0fc40a7769dd8ac0f10160a8251735c06995607d  appendices/n15
 6eb4ddb20db584e9dd2272920356015a9686716e282c5df66bbf1fc9bfda14ff  appendices/n15-f3-concurrent/SHA256SUMS
 52121d6cccebee8b018c635e49fdf4f15aa4bdb086afdb64632e114141d1faa8  appendices/n15-f3-concurrent/members.sha256
 931ac870baa1e64c7baa40f6eb7c28dcefbaca8f33d8d2cd8b4c5926ebd73768  appendices/n15-f3-concurrent/reproduction.zip
-d2b9d43f487f148551c2d6ec1f63ac86af91013b3396c02941a392350441af91  appendices/n15-f3-path-000-cuts/README.md
-6bc33dbb72facc1b3a2cfd7409646dd2531e4357b2c26759373eb2127bbbb442  appendices/n15-f3-path-000-cuts/SHA256SUMS
+fd938fdc60c9e8d5677f18b18f052b722face9b2fe79bf42d516952697335793  appendices/n15-f3-path-000-cuts/README.md
+e16644310a8f6c98bb5607f7c2a60e7b890f581429438cb09bfb0755c02a5074  appendices/n15-f3-path-000-cuts/SHA256SUMS
 b06c50576fb99149532472a6168151810c4bf909a0c9d0806cb6597a3077fe71  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-control.py
 6dcdd9b6f69b425bba9106c3879cfecb1c7f7de1ef7f6c41f598bd6f13b4fab3  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-proof.md
 763da3ace1f08bb75f84ec871b6d4fbd2aaf1f6974c54cd231037167452f5238  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-receipt.txt
+b03b2b48a6bc61cf13cf997ff119a7750a51168adb31d5bd863bc00fb13499e3  appendices/n15-f3-path-000-cuts/crossed-short-block-control.py
+b4ad909fc69290e6b025a34fa1fe6dcc19db0ca9b5ee076dc2ad4d0753b034f6  appendices/n15-f3-path-000-cuts/crossed-short-block-proof.md
+978e2049b3f5a1163001a2f626196080d9c6362a60403048a601ae18475dc8d3  appendices/n15-f3-path-000-cuts/crossed-short-block-receipt.txt
 b6f7ecc9a1fdfdc1495d715b5859609ca48a8036f8b9e0facdb4868715619ef5  appendices/n15-f3-path-000-cuts/erdos19-n15-F3-disjoint-control.py
 2299fb82a626ba1d4e2cba40ffb00a94dbd8fb9439ea78043a5f05c1a2132876  appendices/n15-f3-path-000-cuts/five-A-quadruples-control.py
 194c9195bc274c9ccc7a0435232fc024c1f31032b4ade3a9cb5de85a7032bb9d  appendices/n15-f3-path-000-cuts/five-A-quadruples-proof.md

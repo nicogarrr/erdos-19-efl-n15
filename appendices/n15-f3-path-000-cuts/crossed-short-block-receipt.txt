@@ -1,0 +1,19 @@
+case 1 H_e=0: 310
+case 1 H_e=1: 824
+case 1 H_e=2: 852
+case 1 H_e=3: 356
+case 1 H_e=4: 59
+case 1 flow Hall sets: 612255
+case 1 shared A: 600
+case 2 H_e=0: 135
+case 2 H_e=1: 312
+case 2 H_e=2: 156
+case 2 first row Hall sets: 37989
+case 2 flow Hall sets: 37989
+case 2 y C Hall sets: 7797
+case 2 z C Hall sets: 5301
+intersection Hall sets: 306884
+long exterior Hall sets: 13461
+small exterior Hall sets: 59884
+spaces: 3004
+PASS: tau=0 with no central one-exterior quad and a crossed same-wing short block, all shared-line cases. Directed and seeded checks, not a census.
