@@ -1,0 +1,14 @@
+{
+  "coverage": {
+    "alternative Latin orders": 248,
+    "cyclic omission samples": 10168,
+    "hubs shared 1 avoidance checked": 624,
+    "hubs shared 2 avoidance checked": 768,
+    "hubs shared 3 avoidance checked": 496,
+    "initial four-shared SDR worked": 248,
+    "one-triple replacements": 6200,
+    "opposite anchor reserved": 496
+  },
+  "distinct_labelled_geometry_count": 16399,
+  "receipt_literal_count": 16616
+}

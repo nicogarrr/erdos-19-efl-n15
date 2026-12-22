@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "literal_15_point_controls": 16616,
+  "sampled_initial_defect_signatures": 41,
+  "branches": {
+    "W_hubs_2_2_shared_0": 314,
+    "W_hubs_2_2_shared_1": 624,
+    "W_hubs_2_2_shared_2": 768,
+    "W_hubs_2_2_shared_3": 496,
+    "W_hubs_2_2_shared_4": 248,
+    "W_max_1": 5021,
+    "W_max_2": 6871,
+    "W_max_3": 1530,
+    "W_max_4": 248,
+    "private_hub_4": 496
+  },
+  "scope": "literal controls only, including compatible single-triple replacements"
+}

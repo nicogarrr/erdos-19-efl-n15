@@ -1,0 +1,30 @@
+{
+  "candidates": 214,
+  "compatible_moves": 560,
+  "cyclic_defect_signatures": 41,
+  "stats": {
+    "complete checked": 23994,
+    "no hub": 7595,
+    "pair owners checked": 2519370,
+    "private defect four torso ()": 6,
+    "private defect four torso (3, 3)": 90,
+    "private defect four torso (3,)": 60,
+    "private defect four torso (4,)": 30,
+    "single W hub defect 2": 12865,
+    "single W hub defect 3": 1085,
+    "single W hub defect 4": 93,
+    "two hubs shared 0": 279,
+    "two hubs shared 1": 620,
+    "two hubs shared 2": 806,
+    "two hubs shared 3": 434,
+    "two hubs shared 4": 31
+  },
+  "targeted_list_fixture": {
+    "two hubs shared 4": 2,
+    "four shared SDR changed": 2,
+    "SDR changed by swap": 1,
+    "SDR changed by replacement": 1,
+    "two hubs shared 1": 1,
+    "avoidance color actually in U": 1
+  }
+}
