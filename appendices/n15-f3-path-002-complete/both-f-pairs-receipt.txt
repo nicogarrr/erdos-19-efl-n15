@@ -1,0 +1,35 @@
+H_e 0: 11
+H_e 1: 97
+H_e 2: 417
+H_e 3: 960
+H_e 4: 1077
+H_e 5: 597
+H_e 6: 137
+H_e 7: 11
+designated colors: 2
+designated single-exterior anchor triple: 131
+discarded placeholders: 3198
+double Hall subsets: 506175
+excluded exceptional color: 789
+exterior Hall subsets: 307966
+genuine dummy 0: 194
+genuine dummy 1: 1165
+genuine dummy 2: 1948
+intersection Hall subsets: 52118
+long zero lines 0: 565
+long zero lines 1: 759
+long zero lines 2: 660
+long zero lines 3: 662
+long zero lines 4: 661
+ordinary exterior prescriptions: 1431
+prescriptions at z 0: 629
+prescriptions at z 1: 1147
+prescriptions at z 2: 1131
+prescriptions at z 3: 362
+prescriptions at z 4: 38
+sequential Hall subsets: 122972
+sequential q=3: 661
+sequential q=4: 661
+spaces: 3307
+three with a two-exterior zero line: 1
+PASS: tau=2 (0,0,2), both wings double, both exterior f pairs genuine. Fixtures and seeded examples, not a census.

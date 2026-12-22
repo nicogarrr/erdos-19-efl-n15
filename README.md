@@ -69,3 +69,5 @@ The following packages contain separate claims, proof notes, checks, and manifes
 - [Unique sextet with at most six other long lines](appendices/n15-w9-at-most-six/README.md) ([reproduction package](appendices/n15-w9-at-most-six/reproduction.zip)).
 - [Unique sextet with exactly seven smaller long lines, at least four quadruples](appendices/n15-w9-seven-qge4/README.md) ([reproduction package](appendices/n15-w9-seven-qge4/reproduction.zip)).
 - [Refinement of the F3 path signature (0,0,2)](appendices/n15-f3-path-refinement/README.md) ([reproduction package](appendices/n15-f3-path-refinement/reproduction.zip)).
+- [W9: complete check through seven smaller long lines](appendices/n15-w9-at-most-seven/README.md).
+- [F3 path: complete signature (0,0,2)](appendices/n15-f3-path-002-complete/README.md).

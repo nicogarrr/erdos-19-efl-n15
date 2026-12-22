@@ -1,0 +1,11 @@
+{
+  "columns": ["Q","T","orbits","augmentation_proposals","lines","pair_owners","numbered_labelled_mass"],
+  "strata": [
+    [2,5,754345,7322193,53558495,79206225,18068349898368000],
+    [3,4,711847,5016780,48405596,74743935,13025589183129600]
+  ],
+  "orbits":1466192,
+  "line_assignments":101964091,
+  "pair_owners":153950160,
+  "numbered_labelled_mass":31093939081497600
+}
