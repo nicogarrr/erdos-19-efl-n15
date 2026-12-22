@@ -1,0 +1,30 @@
+H_e 0: 54
+H_e 1: 123
+H_e 2: 236
+H_e 3: 442
+H_e 4: 355
+H_e 5: 309
+H_e 6: 194
+H_e 7: 40
+H_e 8: 3
+exterior Hall subsets: 140802
+global intersection Hall subsets: 169092
+long-line Hall subsets: 29143
+no compatible zero precolor; outside theorem: 2655
+spaces: 1756
+tight exterior degree: 408
+triple Hall subsets: 447780
+yz color 0: 756
+yz color 3: 232
+yz color 7: 127
+yz precolored with 1: 284
+yz precolored with 2: 303
+yz precolored with 6: 54
+zero long 0: 250
+zero long 1: 477
+zero long 2: 524
+zero long 3: 320
+zero long 4: 133
+zero long 5: 36
+zero long 6: 16
+PASS: tau=0 (0,0,0), exterior A lines precolorable in β,γ,δ. Seeded and directed checks, not a census.

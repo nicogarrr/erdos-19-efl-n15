@@ -1,5 +1,5 @@
 222daa8829fa307cdeb0167210281016b0a35c3c9cea22ebdb7b4a1cb85ba8bd  AUTHORSHIP.json
-6a28dfc68e06f49af701910439b02190825a19ead5e0d74e686a91e3a20ae9f8  README.md
+08b4202eab99762565ddf82a765b016175b47e8ff2a6c49a078a2b0bc6484d6e  README.md
 e9c5c5b355de68d45d8d54414e44c2b4792eb3270fc3f4a55682cca2a8b074f9  appendices/n13-m53-six-profiles/README.md
 f97fcfb8c0214a1c74a876e574089896fa93bb8be29052dbcb7a665ba0d53c53  appendices/n13-m53-six-profiles/SHA256SUMS
 b15d257397e385d10d20971af8157ff6effe44191f2947e13a3d0a2850790f34  appendices/n13-m53/README.md
@@ -9,12 +9,15 @@ fc17b27fdf668d36baa26efa0fc40a7769dd8ac0f10160a8251735c06995607d  appendices/n15
 6eb4ddb20db584e9dd2272920356015a9686716e282c5df66bbf1fc9bfda14ff  appendices/n15-f3-concurrent/SHA256SUMS
 52121d6cccebee8b018c635e49fdf4f15aa4bdb086afdb64632e114141d1faa8  appendices/n15-f3-concurrent/members.sha256
 931ac870baa1e64c7baa40f6eb7c28dcefbaca8f33d8d2cd8b4c5926ebd73768  appendices/n15-f3-concurrent/reproduction.zip
-f9217317a2af5c0731baf1d86292be15269e642c6fabca8a7d33be0b71a3e743  appendices/n15-f3-path-000-cuts/README.md
-41642857a86577578791f251824ba1ee36371072d411c1cc54264613d28b6fe9  appendices/n15-f3-path-000-cuts/SHA256SUMS
+23ae70223fae3519cda5c264bf9d812a608f5b63d1547ee7a0cbb3b1b0c534f0  appendices/n15-f3-path-000-cuts/README.md
+3d4824410c43d5e61935b700dd12ca8c32fcda27cbf593a91f2603e155b18ac7  appendices/n15-f3-path-000-cuts/SHA256SUMS
 b06c50576fb99149532472a6168151810c4bf909a0c9d0806cb6597a3077fe71  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-control.py
 6dcdd9b6f69b425bba9106c3879cfecb1c7f7de1ef7f6c41f598bd6f13b4fab3  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-proof.md
 763da3ace1f08bb75f84ec871b6d4fbd2aaf1f6974c54cd231037167452f5238  appendices/n15-f3-path-000-cuts/at-most-one-zero-long-receipt.txt
 b6f7ecc9a1fdfdc1495d715b5859609ca48a8036f8b9e0facdb4868715619ef5  appendices/n15-f3-path-000-cuts/erdos19-n15-F3-disjoint-control.py
+85d012704f918689b625d28f27ca0eea59fa8046134a6bab092faa686eebeef0  appendices/n15-f3-path-000-cuts/three-color-zero-precolor-control.py
+ba05e4938163e7dd55e0e74a93652b02de1b84488363f923cba618c9dc546d36  appendices/n15-f3-path-000-cuts/three-color-zero-precolor-proof.md
+6017067b09897716f5eef25b88f3e2d0f0b7e78081ee9fa16054b02e82651393  appendices/n15-f3-path-000-cuts/three-color-zero-precolor-receipt.txt
 b5b51bb22145e3dd14f1f6ad66e9f21f9d80fbf4ddb731bbd2b0ae96629a5aed  appendices/n15-f3-path-001-cuts/README.md
 18d474c5cf591f0375aa9d9985bc6b7bde0d63242c8ec99a2e60be5664a79cde  appendices/n15-f3-path-001-cuts/SHA256SUMS
 b6f7ecc9a1fdfdc1495d715b5859609ca48a8036f8b9e0facdb4868715619ef5  appendices/n15-f3-path-001-cuts/erdos19-n15-F3-disjoint-control.py
