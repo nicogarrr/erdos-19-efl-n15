@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "literal_15_point_controls": 29184,
+  "sampled_defect_signatures": 518,
+  "sampled_and_explicit_lift_instances_before_torso": 2076,
+  "explicit_fixture_torso_runs": [
+    [
+      21,
+      [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      16
+    ],
+    [
+      21,
+      [
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      16
+    ],
+    [
+      21,
+      [
+        3,
+        1,
+        0,
+        0,
+        0
+      ],
+      16
+    ],
+    [
+      22,
+      [
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      16
+    ]
+  ],
+  "branches": {
+    "m20_p1_w2_liftD11_outerD003": 512,
+    "m20_p1_w2_liftD11_outerD003_pre6": 384,
+    "m20_p1_w2_liftD11_outerD003_pre7": 128,
+    "m20_p1_w2_liftD11_outerD012": 2560,
+    "m20_p1_w2_liftD11_outerD111": 2560,
+    "m20_p1_w2_liftD11_outerD111_double_gamma": 128,
+    "m20_p1_w2_liftD12_outerD002": 2176,
+    "m20_p1_w2_liftD12_outerD011": 2560,
+    "m20_p1_w2_liftD13_outerD001": 1536,
+    "m20_p1_w2_liftD14_outerD000_pre5": 256,
+    "m20_p1_w2_liftD22_outerD001": 2176,
+    "m20_p1_w2_liftD23_outerD000": 768,
+    "m20_p1_w3_liftD111_outerD02": 192,
+    "m20_p1_w3_liftD111_outerD11": 320,
+    "m20_p1_w3_liftD112_outerD01": 288,
+    "m20_p1_w3_liftD113_outerD00": 128,
+    "m20_p1_w3_liftD122_outerD00": 224,
+    "m20_p2_w2_liftD11_outerD003": 192,
+    "m20_p2_w2_liftD11_outerD003_pre7": 64,
+    "m20_p2_w2_liftD11_outerD012": 960,
+    "m20_p2_w2_liftD11_outerD111": 960,
+    "m20_p2_w2_liftD12_outerD002": 832,
+    "m20_p2_w2_liftD12_outerD011": 960,
+    "m20_p2_w2_liftD13_outerD001": 576,
+    "m20_p2_w2_liftD14_outerD000": 64,
+    "m20_p2_w2_liftD22_outerD001": 832,
+    "m20_p2_w2_liftD23_outerD000": 256,
+    "m21_p1_w2_liftD11_outerD002": 768,
+    "m21_p1_w2_liftD11_outerD011": 1280,
+    "m21_p1_w2_liftD12_outerD001": 1152,
+    "m21_p1_w2_liftD13_outerD000": 256,
+    "m21_p1_w2_liftD22_outerD000": 768,
+    "m21_p1_w3_liftD111_outerD01": 96,
+    "m21_p1_w3_liftD112_outerD00": 64,
+    "m21_p2_w2_liftD11_outerD002": 208,
+    "m21_p2_w2_liftD11_outerD011": 336,
+    "m21_p2_w2_liftD12_outerD001": 384,
+    "m21_p2_w2_liftD13_outerD000": 80,
+    "m21_p2_w2_liftD22_outerD000": 256,
+    "m22_p1_w2_liftD11_outerD001": 384,
+    "m22_p1_w2_liftD12_outerD000": 256,
+    "m22_p1_w3_liftD111_outerD00": 32,
+    "m22_p2_w2_liftD11_outerD001": 80,
+    "m22_p2_w2_liftD12_outerD000": 64,
+    "m23_p1_w2_liftD11_outerD000": 128
+  },
+  "scope": "literal controls, selected deletions and compatible replacements from two Latin sources plus explicit reconstruction; not a census"
+}

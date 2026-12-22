@@ -91,3 +91,5 @@ The following packages contain separate claims, proof notes, checks, and manifes
 ## Fixed v31 order-15 register
 
 [Canonical files and exclusion checks](appendices/n15-register-v31/README.md): 2,167 input keys, 76 audited promotions, 76 separate impossibility exclusions, and 2,015 residual arithmetic keys.
+
+[Additional analytic F2 bands](appendices/n15-f2-disjoint-analytic/README.md): the high-defect m=16 no-lift case and the separate one-lift m=18–23 case.
