@@ -1,0 +1,15 @@
+{
+  "coverage": {
+    "D5 opposite triangle": 2635,
+    "D5 opposite triangle and alpha reserved at a hub": 1569,
+    "compatible one-triple replacements": 24087,
+    "direct 4x4 colorings": 31,
+    "directed 4x4-source samples": 8742,
+    "gamma long contains a defect-zero W": 358,
+    "gamma reserved": 5744,
+    "omission samples": 24273
+  },
+  "distinct_labelled_geometry_count": 57102,
+  "receipt_status": "PASS",
+  "receipt_literal_count": 57102
+}

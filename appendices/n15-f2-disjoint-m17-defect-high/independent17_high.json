@@ -1,0 +1,15 @@
+{
+  "initial fixtures": 345,
+  "compatible replacement fixtures": 343,
+  "stats": {
+    "AB four-index colorings": 19964,
+    "AB four-index kernel steps": 103037,
+    "complete controls": 21328,
+    "direct 4x4 coloring with nine colors": 62,
+    "gamma reservations": 1214,
+    "gamma with one full W": 102,
+    "last free W hub a list exactly three": 181,
+    "opposite triangle with D5": 124,
+    "pairs": 2239440
+  }
+}
