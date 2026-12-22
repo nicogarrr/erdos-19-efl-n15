@@ -1,4 +1,4 @@
-e5ae05a06486bbb1fdaaea6664d320110af754a2b12762c29572340e682a78a3  README.md
+d6b77e3788f16c4f9ff5577c4af2c0ad16785991ee8008044daff14540ec9e8b  README.md
 b6f7ecc9a1fdfdc1495d715b5859609ca48a8036f8b9e0facdb4868715619ef5  erdos19-n15-F3-disjoint-control.py
 23f5d3590a0c327470c37a76f680d11b03f35898bbea99361a550e88b5790bce  one-per-wing-control.py
 dca08262dc14211c8790e58e44e912d132a1c794460d2189f10d0f1764db310c  one-per-wing-proof.md
@@ -9,6 +9,9 @@ be38cd717dc7778f93d77155cfeb3f495f6210258578e2c3b278c1f0af7834a3  three-one-late
 2d4c9a50952b80b0c502d18b628205b5674e512dbec724d28c1aa0d5833df21c  three-one-no-late-control.py
 7f54ad869cdf40ef7a43d28e3d6ac5c18cffcef176637101ed4868e830e07cbe  three-one-no-late-proof.md
 97630815b9e44a08a25230c1fc524328a93f53fe47a6a7b554d0672c9aee1420  three-one-no-late-receipt.txt
+2468681d2228493390a0a23a2d0a4a7bcccbf4f892b395e1be22b8953bdb43cb  three-three-two-late-control.py
+34a6c84bf92446bcff0dca7544c40146c2b60e503641e1dfaf0791f24fefdf77  three-three-two-late-proof.md
+ce5f6be6b40e809ced4d586493e0829969c97b662dc60f6aa6d1a0de67596265  three-three-two-late-receipt.txt
 094b0e24e898b18d54c393f5308d9eef7a71f90f2bd26839cfe779cd30c7e64b  three-two-late-control.py
 237be0fdfd1ffcff6378c8b2c4f9aacf94741cd2dc6dd0516571fcec951b2a9c  three-two-late-proof.md
 349f19b710a655798fd93acbcb7f1174aabfbac3bb05005b41e162c7d63d19ee  three-two-late-receipt.txt

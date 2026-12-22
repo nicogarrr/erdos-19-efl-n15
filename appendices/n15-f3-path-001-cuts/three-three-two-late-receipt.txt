@@ -1,0 +1,46 @@
+H_e 0: 18
+H_e 1: 122
+H_e 2: 379
+H_e 3: 588
+H_e 4: 397
+H_e 5: 111
+H_e 6: 7
+H_e 7: 1
+designated colors: 4
+designated single-exterior anchor triple: 303
+discarded placeholders: 1019
+double Hall subsets: 105825
+excluded exceptional color: 444
+exterior Hall subsets: 87926
+f exterior lines 1: 1126
+f exterior lines 2: 497
+f in yz, both one missing and u+s always one: 90
+genuine dummy 0: 9
+genuine dummy 1: 122
+genuine dummy 2: 539
+genuine dummy 3: 953
+intersection Hall subsets: 26270
+late missing ordered (1, 1): 1256
+late missing ordered (1, 2): 245
+late missing ordered (2, 1): 97
+late missing ordered (2, 2): 25
+long zero lines 2: 262
+long zero lines 3: 432
+long zero lines 4: 929
+ordinary exterior prescriptions: 793
+prescriptions per center 0: 1827
+prescriptions per center 1: 1242
+prescriptions per center 2: 177
+second u+s 1: 634
+second u+s 2: 902
+second u+s 3: 87
+sequential Hall subsets: 129840
+sequential q=3: 279
+sequential q=4: 929
+slack triple components: 1681
+spaces: 1623
+three with a two-exterior zero line: 153
+yz size 2: 342
+yz size 3: 1127
+yz size 4: 154
+PASS: tau=1 (0,0,1), active degrees three and three with two opposite-wing late leaves. Positive cyclic witnesses and seeded examples, not a census.
