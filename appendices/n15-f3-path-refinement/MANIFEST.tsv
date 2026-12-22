@@ -1,0 +1,14 @@
+path	bytes	sha256
+README.md	1197	3375e4fbd9b6c975794b33338d8fe210bdef781bf4beb8b7cd89e0f6014fead3
+erdos19-n15-F3-disjoint-control.py	8243	b6f7ecc9a1fdfdc1495d715b5859609ca48a8036f8b9e0facdb4868715619ef5
+erdos19-n15-F3-path-tau2-002-factor-witness-strict-control.py	13257	d0c866a99645f7c8953e7473ca83e9fabf8c50ab862f1e8e1fe3ec5a6f929822
+erdos19-n15-F3-path-tau2-002-factor-witness-strict-expected.txt	790	60110871aa810ad7aa4eb16dfe206f60dc4c3e810d56b82683ffa9ed828c8e02
+erdos19-n15-F3-path-tau2-002-late-double-wing-strict-control.py	12349	207c513acdebad395e277aeea44acccea90f8ebada1229499055fdba2066d2ce
+erdos19-n15-F3-path-tau2-002-late-double-wing-strict-expected.txt	774	9e5b96c50a1d943dfbed8b55de4a600c1b4211eb2d64dc5e106d0df23414dfb0
+erdos19-n15-F3-path-tau2-002-one-per-wing-strict-control.py	12008	527837d4a0c5219b934acf25b1bdb3577b64214e53cc281c3f282b3c0fd1ae60
+erdos19-n15-F3-path-tau2-002-one-per-wing-strict-expected.txt	740	ba59f5a1647db865e22b84b7bcf27070bb531dec63a2c0e414c42b8dad780c0d
+erdos19-n15-F3-path-tau2-002-ordinary-witness-control.py	12830	b65410b8bd4480c7c4b8fa9522246169b2c8df6c4f77475e6cb5553be4050f85
+erdos19-n15-F3-path-tau2-002-ordinary-witness-proof.md	21797	6f2552d911d0378d51e9a6d225c91295a7ab139f61aaca614d2fd2d386393bfd
+erdos19-n15-F3-path-tau2-002-ordinary-witness-receipt.txt	888	416b9b66a682bad49f7066d529dc2cd3baab573ea3daa9cd0a0e1a893fa7ba7e
+erdos19-n15-F3-path-tau3-003-strict-control.py	11858	f2904352a4ce81b3cafe624558de35cf9af8cd134d272464e0cd71233c65c109
+erdos19-n15-F3-path-tau3-003-strict-expected.txt	698	7c6da18d145ee33efa1f7eb44efc3965203b0c817081845c14c8d5e94907ff66
