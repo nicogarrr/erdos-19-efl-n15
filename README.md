@@ -1,4 +1,4 @@
-# Erdős #19: two structural cases on 15 points
+# Erdős Problem #19: Partial Results on 15-Point Line Colouring
 
 Author and contact: **Nicolás Iglesias García** ([nicoiglesiasgarcia10@gmail.com](mailto:nicoiglesiasgarcia10@gmail.com)). See the [authorship manifest](AUTHORSHIP.json).
 
