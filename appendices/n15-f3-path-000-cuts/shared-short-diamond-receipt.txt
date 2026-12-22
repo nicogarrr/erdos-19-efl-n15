@@ -1,0 +1,25 @@
+A row 0 Hall sets: 340830
+A row 1 Hall sets: 456286
+A row 2 Hall sets: 687070
+exterior positive Hall sets: 108326
+exterior zero y Hall sets: 25110
+exterior zero z Hall sets: 25110
+extra beta pair: 233
+intersection Hall sets: 494494
+normalized atlas q=B: 4
+normalized atlas q=C: 8
+normalized atlas q=pair: 8
+optional copy: 2337
+q=B H_e=0: 341
+q=B H_e=1: 882
+q=B H_e=2: 579
+q=C H_e=0: 236
+q=C H_e=1: 616
+q=C H_e=2: 715
+q=C H_e=3: 237
+q=pair H_e=0: 233
+q=pair H_e=1: 572
+q=pair H_e=2: 718
+q=pair H_e=3: 281
+spaces: 5410
+PASS: tau=0 shared one-diagonal diamond, three normalized possibilities for zk. Directed and seeded checks, not a census.

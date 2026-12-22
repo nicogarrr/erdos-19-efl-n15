@@ -71,11 +71,11 @@ The following packages contain separate claims, proof notes, checks, and manifes
 
 - [Intersecting sextet and quintet](appendices/n15-w5-secant/README.md) ([reproduction package](appendices/n15-w5-secant/reproduction.zip)).
 - [Exactly three concurrent quintets](appendices/n15-f3-concurrent/README.md) ([reproduction package](appendices/n15-f3-concurrent/reproduction.zip)).
-- [Three quintets forming a path](appendices/n15-f3-path/README.md) ([reproduction package](appendices/n15-f3-path/reproduction.zip)).
+- [Three quintets forming a path: complete distinct-secant F3 root](appendices/n15-f3-path/README.md) ([reproduction package](appendices/n15-f3-path/reproduction.zip)).
 - [Unique sextet with at most six other long lines](appendices/n15-w9-at-most-six/README.md) ([reproduction package](appendices/n15-w9-at-most-six/reproduction.zip)).
 - [Unique sextet with exactly seven smaller long lines, at least four quadruples](appendices/n15-w9-seven-qge4/README.md) ([reproduction package](appendices/n15-w9-seven-qge4/reproduction.zip)).
 - [Refinement of the F3 path signature (0,0,2)](appendices/n15-f3-path-refinement/README.md) ([reproduction package](appendices/n15-f3-path-refinement/reproduction.zip)).
 - [W9: complete check through seven smaller long lines](appendices/n15-w9-at-most-seven/README.md).
 - [F3 path: complete signature (0,0,2)](appendices/n15-f3-path-002-complete/README.md).
 - [F3 path: complete signature (0,0,1), including (3,3)](appendices/n15-f3-path-001-cuts/README.md).
-- [F3 path: checked cuts of signature (0,0,0)](appendices/n15-f3-path-000-cuts/README.md).
+- [F3 path: complete signature (0,0,0)](appendices/n15-f3-path-000-cuts/README.md).
