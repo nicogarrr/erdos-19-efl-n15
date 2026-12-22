@@ -1,0 +1,5 @@
+legal marks: 373 full stabilizer order: 7776
+0 marks: 1 orbits; [((), 1)]
+1 marks: 11 orbits; [((3,), 6), ((4,), 5)]
+2 marks: 118 orbits; [((3, 3), 48), ((3, 4), 54), ((4, 4), 16)]
+3 marks: 1749 orbits; [((3, 3, 3), 496), ((3, 3, 4), 800), ((3, 4, 4), 381), ((4, 4, 4), 72)]
