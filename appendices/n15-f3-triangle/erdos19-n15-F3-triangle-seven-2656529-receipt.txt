@@ -1,0 +1,21 @@
+Tau 7, mask 2656529, stabilizer 72; M/P candidates 94/18; M representatives 227
+M/P compatible representative families 30411
+0 1 0
+1 13 0
+2 153 0
+3 2093 0
+4 20990 2
+5 139357 0
+6 595772 3
+7 1668112 1
+8 3095146 0
+9 3814834 0
+10 3107537 0
+11 1653158 0
+12 567095 0
+13 123273 0
+14 16654 0
+15 1300 0
+16 46 0
+profiles 14805534 retries 6
+PASS: every exterior family on private mask 2656529 has a checked colouring.
