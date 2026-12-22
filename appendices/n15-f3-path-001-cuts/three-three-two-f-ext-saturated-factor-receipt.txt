@@ -1,0 +1,35 @@
+H_e 4: 283
+H_e 5: 306
+H_e 6: 198
+H_e 7: 13
+completion case 0: 8
+completion case 1: 140
+completion case 2: 369
+completion case 3: 283
+double Hall subsets: 204000
+exterior Hall subsets: 12354
+full 0: 132
+full 1: 356
+full 2: 312
+genuine dummy 0: 8
+genuine dummy 1: 140
+genuine dummy 2: 369
+genuine dummy 3: 283
+intersection Hall subsets: 20036
+long zero lines 0: 640
+long zero lines 1: 160
+long-line Hall subsets: 9372
+outside older union dmin 2, full 0: 72
+outside older union dmin 2, full 1: 189
+outside older union dmin 3, full 0: 60
+outside older union dmin 3, full 1: 78
+prescriptions per center 1: 26
+prescriptions per center 2: 368
+prescriptions per center 3: 746
+prescriptions per center 4: 460
+spaces: 800
+yz size 2: 320
+yz size 3: 320
+yz size 4: 160
+zero on yz: 160
+PASS: tau=1 (0,0,1), three active leaves per wing, two genuine exterior f pairs, both private leaves saturated. Directed and seeded checks, not a census.
