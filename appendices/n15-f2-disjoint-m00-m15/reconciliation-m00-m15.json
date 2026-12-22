@@ -1,0 +1,142 @@
+{
+  "status": "verified",
+  "m_values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "cross_m_disjointness": "exact m is the number of external ABW triples",
+  "counts_by_m": [
+    {
+      "m": 0,
+      "low_profiles": 0,
+      "high_profiles": 31,
+      "profiles": 31,
+      "pair_owners": 3255
+    },
+    {
+      "m": 1,
+      "low_profiles": 0,
+      "high_profiles": 31,
+      "profiles": 31,
+      "pair_owners": 3255
+    },
+    {
+      "m": 2,
+      "low_profiles": 0,
+      "high_profiles": 124,
+      "profiles": 124,
+      "pair_owners": 13020
+    },
+    {
+      "m": 3,
+      "low_profiles": 0,
+      "high_profiles": 341,
+      "profiles": 341,
+      "pair_owners": 35805
+    },
+    {
+      "m": 4,
+      "low_profiles": 0,
+      "high_profiles": 1612,
+      "profiles": 1612,
+      "pair_owners": 169260
+    },
+    {
+      "m": 5,
+      "low_profiles": 0,
+      "high_profiles": 6851,
+      "profiles": 6851,
+      "pair_owners": 719355
+    },
+    {
+      "m": 6,
+      "low_profiles": 0,
+      "high_profiles": 35898,
+      "profiles": 35898,
+      "pair_owners": 3769290
+    },
+    {
+      "m": 7,
+      "low_profiles": 0,
+      "high_profiles": 195610,
+      "profiles": 195610,
+      "pair_owners": 20539050
+    },
+    {
+      "m": 8,
+      "low_profiles": 0,
+      "high_profiles": 1032083,
+      "profiles": 1032083,
+      "pair_owners": 108368715
+    },
+    {
+      "m": 9,
+      "low_profiles": 0,
+      "high_profiles": 4679884,
+      "profiles": 4679884,
+      "pair_owners": 491387820
+    },
+    {
+      "m": 10,
+      "low_profiles": 43307,
+      "high_profiles": 17139528,
+      "profiles": 17182835,
+      "pair_owners": 1804197675
+    },
+    {
+      "m": 11,
+      "low_profiles": 1436013,
+      "high_profiles": 47994479,
+      "profiles": 49430492,
+      "pair_owners": 5190201660
+    },
+    {
+      "m": 12,
+      "low_profiles": 13159066,
+      "high_profiles": 96564225,
+      "profiles": 109723291,
+      "pair_owners": 11520945555
+    },
+    {
+      "m": 13,
+      "low_profiles": 53066017,
+      "high_profiles": 133486527,
+      "profiles": 186552544,
+      "pair_owners": 19588017120
+    },
+    {
+      "m": 14,
+      "low_profiles": 117043538,
+      "high_profiles": 123899808,
+      "profiles": 240943346,
+      "pair_owners": 25299051330
+    },
+    {
+      "m": 15,
+      "low_profiles": 157930368,
+      "high_profiles": 76683429,
+      "profiles": 234613797,
+      "pair_owners": 24634448685
+    }
+  ],
+  "total": {
+    "low_profiles": 342678309,
+    "high_profiles": 501720461,
+    "profiles": 844398770,
+    "pair_owners": 88661870850
+  }
+}
