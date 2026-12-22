@@ -1,0 +1,9 @@
+305418: independent C++17 replay of all 16 exact intervals, byte-matched stdout, zero exit and empty stderr.
+565 M rows matched independent Burnside bands and planning-only incidence row counts.
+Total M/P families 64813
+7	5002513	4
+8	8623821	3
+9	9674700	0
+10	7033174	0
+11	3279383	0
+Total 33613591	7

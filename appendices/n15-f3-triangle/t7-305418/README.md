@@ -1,0 +1,7 @@
+# Erdős Problem #19: F3 triangle core 305418, seven to eleven exterior lines
+
+This result applies to linear spaces on 15 points with exactly three quintets, no larger line and three distinct pairwise quintet intersections. There are seven private triples and their anchor-preserving canonical mask is 305418. The new replay covers exactly seven through eleven exterior long lines on this core. Other cores are outside this package.
+
+The [producer package](producer.zip) preserves the exact C++17 runner, sixteen disjoint half-open intervals, the marked-incidence proof and the original receipts. A fresh independent compilation with assertions replayed all sixteen intervals. Each output matches byte for byte, with exit zero and empty stderr. The intervals exhaust the first-layer indices [0,565); the 565 per-index rows and 64,813 two-layer families give 33,613,591 complete literal colour checks, with seven discarded attempts. The [audit summary](independent-replay-summary.txt) reports all five bands, which agree with the independently computed Burnside orbit counts.
+
+The [separate domain count](overlap-domain.zip) shows that 31,890 of the marked profiles already satisfy the earlier cut allowing at most one exterior line outside the J triples. The complement is 33,581,701 profiles. These are marked orbit counts, not an order-15 census or a count of distinct unmarked linear spaces. No claim is made about V6 or the full conjecture.
