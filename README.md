@@ -58,3 +58,12 @@ AI tools assisted research, exposition and checking; the arguments were independ
 ## A 15-point precolouring test
 
 [The 82-line star-recolouring fixture](appendices/n15-star-recolouring/README.md) separates local Hall tests from global extension of a fixed precolouring. It gives an exact six-line repair for one fixture, not a new general structural case.
+
+## New verified order-15 partial results
+
+The following packages contain separate claims, proof notes, checks, and manifests. A scoped exclusion or case does not close the problem.
+
+- [Intersecting sextet and quintet](appendices/n15-w5-secant/README.md) ([reproduction package](appendices/n15-w5-secant/reproduction.zip)).
+- [Exactly three concurrent quintets](appendices/n15-f3-concurrent/README.md) ([reproduction package](appendices/n15-f3-concurrent/reproduction.zip)).
+- [Three quintets forming a path](appendices/n15-f3-path/README.md) ([reproduction package](appendices/n15-f3-path/reproduction.zip)).
+- [Unique sextet with at most six other long lines](appendices/n15-w9-at-most-six/README.md) ([reproduction package](appendices/n15-w9-at-most-six/reproduction.zip)).

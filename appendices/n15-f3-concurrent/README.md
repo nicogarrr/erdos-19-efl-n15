@@ -1,0 +1,4 @@
+# Erdős #19: exactly three concurrent quintets
+The order-15 case with exactly three quintets through one common point admits a proper 15-line-colouring. Reserve a colour for the line through the two points outside the three quintets. This package does not claim the triangle case or a general F3 closure.
+
+Check `SHA256SUMS`, extract `producer-replay.zip` separately and use its `replay.sh` and SHA-256 manifest. The external `proof.pdf` and the internal PDF have the same extracted text but are distinct rendered files. The independent certificate check verifies the given templates directly; regeneration of the original template search is not a premise. It checks 2,148 core identifiers, 201,088 templates and 9,230,589,055 compatible pairs of marks. The last count is not a count of spaces up to isomorphism.

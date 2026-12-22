@@ -1,0 +1,15 @@
+path	bytes	sha256
+README.md	1924	c639f458753938f4395881d696a4396c93ebe691dbe7f366127e0e80bdf81f5d
+extensions/erdos19-n15-F3-path-tau2-002-factor-witness-control.py	13084	cedd4ab64d326f5923bb4b8a21890594f42c86029c7a371fa9b7dd043a09b134
+extensions/erdos19-n15-F3-path-tau2-002-factor-witness-proof.md	21642	99af1cfabba432618d1a9db1edcbf01aae770a19287a0efbfecaa1990c02f3c9
+extensions/erdos19-n15-F3-path-tau2-002-factor-witness-receipt.txt	790	60110871aa810ad7aa4eb16dfe206f60dc4c3e810d56b82683ffa9ed828c8e02
+extensions/erdos19-n15-F3-path-tau2-002-late-double-wing-control.py	12176	99e577bf76b9b89eed0794e5e8a634b9fe02c0b8c6403420b02392c60557a152
+extensions/erdos19-n15-F3-path-tau2-002-late-double-wing-proof.md	19176	ae0e1f4f770f95cc6f3becbbadd6c648c720ea1ba56b47cdca39464db74bd1c7
+extensions/erdos19-n15-F3-path-tau2-002-late-double-wing-receipt.txt	774	9e5b96c50a1d943dfbed8b55de4a600c1b4211eb2d64dc5e106d0df23414dfb0
+extensions/erdos19-n15-F3-path-tau2-002-one-per-wing-control.py	11835	adf66b33063b14f9e25812b2b7ec34d95468a46a8ecbcf6cdc6301304f4efb9e
+extensions/erdos19-n15-F3-path-tau2-002-one-per-wing-proof.md	18512	02361b0ea3eb04aab67589d6c68500ec05ec034deee609640745cc44055898e5
+extensions/erdos19-n15-F3-path-tau2-002-one-per-wing-receipt.txt	740	ba59f5a1647db865e22b84b7bcf27070bb531dec63a2c0e414c42b8dad780c0d
+extensions/erdos19-n15-F3-path-tau2-011-final-residue-control.py	10744	d9e8a4d95f98c3d532a8dbc952db9055e82eca6cee93e7fe91bcb1227d36f38d
+extensions/erdos19-n15-F3-path-tau2-011-final-residue-proof.md	13068	bcc301578e7d170af35a7352e70490d63f1335513f92b86d6f05df3179740842
+extensions/erdos19-n15-F3-path-tau2-011-final-residue-receipt.txt	522	360b302f862887bdcbe79313777325afccbfe40f567b7a99d3f6dcdd379677d5
+producer-replay.zip	201795	f2ffbd8fdb83059b9525cdb52015aae59cf77c80826482cde91656151aa8c121

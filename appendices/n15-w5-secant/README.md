@@ -1,0 +1,6 @@
+# Erdős #19: intersecting sextet and quintet
+Every 15-point finite linear space containing intersecting lines of sizes 6 and 5 has a proper 15-line-colouring. There is no restriction on the other lines. This is not the disjoint-anchor case and does not settle all spaces of order 15.
+
+Check `SHA256SUMS`, then extract `producer-replay.zip` into its own directory and run `bash replay.sh generate` there. See its `LEEME.md` for dependencies and expected outputs. This route regenerates all 918 logical members and checks the manifest, including 915 fragments. The separately packaged original certificate ZIP was not received or compared. `proof.pdf` is the external rendering, not the byte-identical copy of the PDF inside the producer replay. `totals.csv` is byte-identical to the one in the replay.
+
+The independent check recovered 914,969 core orbit keys and validated 10,200,710 auxiliary colourings (960,365 / 5,542,762 / 2,038,678 / 1,658,905 for 0/1/2/3 transfers). The independent source `audit/torso-domain-and-colours.cpp` takes `roots`, `plans`, and the directory containing `witness` and `proof/`; its recorded output is `audit/full-colours.txt`. Auxiliary cases are not geometric classes of the complete space.
