@@ -1,4 +1,4 @@
-dea941ced6bc62f5c81c6b3f2cb8200c8bc01ea496babb8b8b7858dceb4df061  README.md
+b5b51bb22145e3dd14f1f6ad66e9f21f9d80fbf4ddb731bbd2b0ae96629a5aed  README.md
 b6f7ecc9a1fdfdc1495d715b5859609ca48a8036f8b9e0facdb4868715619ef5  erdos19-n15-F3-disjoint-control.py
 23f5d3590a0c327470c37a76f680d11b03f35898bbea99361a550e88b5790bce  one-per-wing-control.py
 dca08262dc14211c8790e58e44e912d132a1c794460d2189f10d0f1764db310c  one-per-wing-proof.md
@@ -9,6 +9,9 @@ be38cd717dc7778f93d77155cfeb3f495f6210258578e2c3b278c1f0af7834a3  three-one-late
 2d4c9a50952b80b0c502d18b628205b5674e512dbec724d28c1aa0d5833df21c  three-one-no-late-control.py
 7f54ad869cdf40ef7a43d28e3d6ac5c18cffcef176637101ed4868e830e07cbe  three-one-no-late-proof.md
 97630815b9e44a08a25230c1fc524328a93f53fe47a6a7b554d0672c9aee1420  three-one-no-late-receipt.txt
+faeba4fbb467cc21fc8b30a274dd5b81fe00b51b9d3e135c9f1751cfcdd3cc29  three-three-four-delta-yz-quad-control.py
+1bc07d8426d134b5aad37e503a466c4a29b01b1f57f4d1f648e06cb93af99da3  three-three-four-delta-yz-quad-proof.md
+b18a0cce49c7cf0794bfa426d31d0218097ecf111f93b930ff642d887a1a94a7  three-three-four-delta-yz-quad-receipt.txt
 2468681d2228493390a0a23a2d0a4a7bcccbf4f892b395e1be22b8953bdb43cb  three-three-two-late-control.py
 34a6c84bf92446bcff0dca7544c40146c2b60e503641e1dfaf0791f24fefdf77  three-three-two-late-proof.md
 ce5f6be6b40e809ced4d586493e0829969c97b662dc60f6aa6d1a0de67596265  three-three-two-late-receipt.txt
