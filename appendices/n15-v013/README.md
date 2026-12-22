@@ -1,0 +1,13 @@
+# Order-15 line colouring: version 0.13 evidence
+
+These results do not settle the general 15-point case. Each scope is separate. Start with Section I of the manuscript. `proofs/` holds the written sextet and disjoint-quintet arguments; `finite/` holds exact computational cases. The intersecting-sextet proof is an alternative argument for a family already covered by the manuscript. Do not count numerical checks as written proofs or external peer review.
+
+## Check and replay
+
+1. Run `sha256sum -c SHA256SUMS` from this directory. Unpack one ZIP into its own directory. Check its internal manifest and read its local instructions before compiling. Keep the archived receipts unchanged; write replay outputs to a separate location. Compile from source with the indicated C++ version and assertions enabled. The included archives do not require trusting a bundled executable.
+2. For F1 m77, run the packaged witness checker independently of the colouring search. Compare the regenerated canonical signature domain to the packaged domain and require each orbit exactly once. The literal witnesses cover 3,242 and 2,350 orbits for the two exact keys respectively.
+3. For 5393/e9, 272482/e9 and 272650/e10, the packaged READMEs distinguish the receipt verifier from a fresh colour replay. Use the listed half-open bounds, source, seed and assertions. For 5393, use only the guarded halves of M24 and M314, not the whole exceptional rows.
+4. For 522/T3/e7, use `README-COMPLETE.md`. It separates sealed count preflights, colour receipts and pilot receipts. The producer package contains 50 leaves; the independent audit verdicts reconcile them once. For 344336/T5/e10 use `LEEME.md` and `src/run.py --check-all` for the receipt check. The pilot and nine subsequent windows are disjoint; the aggregate reconciles them without a new replay.
+5. For 272482/T6/e10, the complete producer package is separate from its independent pilot, W02–W10 and W11–W18 audit packages. Rebuild and use the pinned 18-window plan, not an extended pilot. For 272650/T6/e11, the enclosing audit has two independent pieces: fresh [0,1) and W01–W11 [1,1319). The fresh M0 inner archive has been repacked to omit binaries and unrelated local path logs; its sources and numerical receipts are unchanged. `check-m0.py` checks those receipts. The historical M0 does not count.
+
+All seven triangle results refer to the exact specified core and exact exterior band, with at least two exterior non-J lines. The published 344336/e9 and exact T4/e7 audits are cited as prior evidence, not uploaded again. The scoped 13/17 accounting is not a claim about all e7 groups or a percentage of order 15. The fixed arithmetic register is unchanged.

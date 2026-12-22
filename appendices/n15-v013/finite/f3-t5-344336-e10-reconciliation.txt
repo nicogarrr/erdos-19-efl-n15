@@ -1,0 +1,2 @@
+872534 42666623 0 16 42666607 1
+M[0,234): 884712 M/P; 46686089 brutos; noJ_0 0; noJ_1 52; 46686037 testigos; 1 intentos descartados.

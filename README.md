@@ -4,9 +4,11 @@ Author and contact: **Nicolás Iglesias García** ([nicoiglesiasgarcia10@gmail.c
 
 ## Paper and related work
 
-- [Current paper on Zenodo (v0.11)](https://zenodo.org/records/25528456) · [version DOI](https://doi.org/10.5281/zenodo.25528456) · [all versions](https://doi.org/10.5281/zenodo.25513084).
+- [Recorded version 0.11 on Zenodo](https://zenodo.org/records/25528456) · [version DOI](https://doi.org/10.5281/zenodo.25528456) · [all versions](https://doi.org/10.5281/zenodo.25513084).
 - [Erdős Problems: #19](https://www.erdosproblems.com/19) · [Erdős Problem a Day: #19](https://erdosproblemaday.com/problem/19).
 - The [earlier combined report](https://doi.org/10.5281/zenodo.25511479) also discussed #64. The separate [#64 reproducibility repository](https://github.com/nicogarrr/erdos-64-gyarfas) concerns a different problem.
+
+- [Version 0.13 manuscript source and exact evidence appendix](appendices/n15-v013/README.md). The 15-point case remains open.
 
 ## Statements
 
