@@ -81,9 +81,13 @@ The [independent audit](erdos19-F3-triangle-T5-e5-audit.md) and [sealed reproduc
 
 The [independent audit](erdos19-F3-triangle-T6-43169-high-audit.md) and [sealed package](erdos19-F3-triangle-T6-43169-high-independent-audit.zip) cover this core for `e >= 7`. The 24 disjoint replay intervals cover all 311 first-layer rows, with 61,615,357 literal colourings and eight discarded attempts. The separate domain count and independent Burnside count with stabilizer order 72 agree in every band; the domains of bands 17 through 19 are empty. The remainder after excluding the 13,582 marked profiles already in the earlier cut with at most one non-J line is 61,601,775. Together with previous exterior bands this completes only core 43169. Core 2656416 has its own separate result above.
 
+## Six private triples: the high bands on core 2656528
+
+The [independent audit](erdos19-F3-triangle-T6-2656528-high-audit.md) and [sealed package](erdos19-F3-triangle-T6-2656528-high-independent-audit.zip) cover `e >= 7` on this core. The 39 disjoint replay intervals cover all 301 first-layer rows, with 121,556,579 checked colourings and 19 discarded attempts. Separate count and independent Burnside replays agree. Of these, 12,818 are in the earlier cut with at most one exterior non-J line, leaving 121,543,761 outside that cut. Together with `e <= 6`, this completes core 2656528 only.
+
 The remaining distinct-intersection triangle cases have at least two exterior long lines outside the J triples, and one of the following:
 
-- `T = 6`, `e >= 7`, on the five cores other than 2656416 and 43169;
+- `T = 6`, `e >= 7`, on the four cores other than 2656416, 43169 and 2656528;
 - `T = 5`, `e >= 6`;
 - `T <= 4`, `e >= 5`.
 
