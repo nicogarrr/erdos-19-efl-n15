@@ -4,6 +4,8 @@ Author and contact: **Nicolás Iglesias García** ([nicoiglesiasgarcia10@gmail.c
 
 ## Paper and related work
 
+- [Version 0.18: LaTeX source](releases/v0.18/README.md) · [Zenodo PDF and DOI](https://zenodo.org/records/25547335).
+
 - [Version 0.15: manuscript, source, evidence and scope](releases/v0.15/RELEASE-NOTES.md) · [PDF](releases/v0.15/Erdos-Problem-19-v0.15.pdf) · [SHA-256 manifest](releases/v0.15/MANIFEST.json). This is a partial-results release, not a solution of Problem #19.
 
 - [Recorded version 0.11 on Zenodo](https://zenodo.org/records/25528456) · [version DOI](https://doi.org/10.5281/zenodo.25528456) · [all versions](https://doi.org/10.5281/zenodo.25513084).
