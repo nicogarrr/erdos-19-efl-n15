@@ -1,0 +1,3 @@
+8 allowed triples; compatible two-triple cases by number of low vertices: [(0, 4), (1, 12)]
+quadruple pair-disjoint packings by size: [(0, 1), (1, 126), (2, 2835), (3, 7560)]; no size four
+Hall controls: 336 profiles; negative six lists of size five rejected
