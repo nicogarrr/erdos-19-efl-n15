@@ -1,0 +1,7 @@
+A role merger profiles (labelled,orbits) {0: (466, 43), 1: (466, 75), 2: (466, 32)}
+A literal witnesses by AAW double-end count {0: 43, 1: 75, 2: 32}
+W pure topology 2 orbits 5556 labelled 646646
+W pure topology 3 orbits 15194 labelled 646646
+W roots by palette size {8: 165621, 9: 379} witnesses {8: 907910, 9: 1986}
+W nine-palette roots by required reserve count {0: 313, 1: 66}
+PASS: h=10, k=3, 2221111, p_A/q_W=0/2.

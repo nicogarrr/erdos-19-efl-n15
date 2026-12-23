@@ -1,0 +1,8 @@
+A role merger profiles (labelled,orbits) {0: (466, 43), 1: (466, 75), 2: (466, 32)}
+A literal witnesses by AAW double-end count {0: 13115, 1: 22875, 2: 9760}
+W q 0 orbits 663 labelled 13123110
+W q 1 orbits 6088 labelled 3268760
+W roots by palette size {8: 53930, 9: 78} witnesses {8: 298901, 9: 409}
+W nine-palette roots by required reserve count {0: 61, 1: 17}
+Literal z0 control: all six eligible h=10 cuts verified.
+PASS: h=10, k=3, row multiset 2221111, p/q in {2/0,1/1}.
