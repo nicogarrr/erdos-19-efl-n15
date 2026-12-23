@@ -1,0 +1,14 @@
+# Erdős–Faber–Lovász, 15 points: fixed cut h8/k1 with two AAW triples
+
+Publication-ready packaging for manuscript v0.24; not a new theorem or new data. **Do not present as a proof of all n=15 or #19.** Scope: space with exactly 13 triples, all other lines genuine pairs, fixed A7|W8 cut, r=2 AAW, h=8 AWW, k=1 excess, row profile 2111111. All three topologies (disjoint, A-common, W-common), p+q=3, p0..3. The conditional transport from exact local A/W lemmas was independently accepted by Instinct's auditor E (#1924). Local interfaces regenerated independently there: A211 459 geometry orbits and 1,408,212 patterns, W bank hash prefix 72b9170d. See original PROOF.md; no new local-interface replay in this wrapper.
+
+The original archive has 14 h8 profiles, 168 realizability controls, and 12 complete 15-colour witnesses for k1 (79 lines,105 pair owners,171 colour incidences each). Other 156 controls certify realizability only; they are not a population census or an unsolved-set claim. No claim for k≥2 is made by this package.
+
+## Exact source pin
+`nicogarrr/erdos-19-efl-n15`, commit `f6ad6f7acf121fec4c82ffdbec578eedd42c1291`, path `appendices/n15-m79-fano-and-one-sided/further-slices/r2-low-cut/README.md`, blob `31110691eadf7d72f26b8628d70cde74b9d59b0d`. Use only the local W one-double q≤4 and A211 p≤4, omitted AAW projections, at most four slots/hue. The global v3 theorem does not include h8. Exact pinned link: https://github.com/nicogarrr/erdos-19-efl-n15/blob/f6ad6f7acf121fec4c82ffdbec578eedd42c1291/appendices/n15-m79-fano-and-one-sided/further-slices/r2-low-cut/README.md . The two prerequisite verifiers are separately archived at that pin, not bundled or rerun by this script.
+
+## Reproduction
+Dependencies: Python 3.12 standard library (tested on current Python 3.12), POSIX sh, sha256sum, mktemp, cmp. No network, SAT, external packages, or computation toolchain. Execute `sh replay.sh` in the extracted wrapper directory. Checks outer and original inner manifest, independently validates all 168 literal realizability examples and all 12 k1 colorings, regenerates in a scratch directory with frozen seed, compares complete JSON output byte-for-byte, and reruns the checker. Output includes exactly expected counts; no source files edited. The local A/W exhaustive certificates remain external pinned hypotheses, not claimed executed here. `replay-receipt.txt` captures the packaging validation command on original audit contents; numerical wall times are nonbinding. 
+
+## Packaging changes
+Original `h8-k1-inventory-proof.zip` kept byte-for-byte (SHA-256 `f5cf9d7ec650d0f5a05fba6c1362c580e398d029e748108d9fb574ed697ec56f`). No original proof, input, witness, or checker changed. Only this README, wrapper replay, outer manifest and packaging receipt added. The original inner manifest pins seven audited files; exact original source, control set, proof and verifier unchanged.
