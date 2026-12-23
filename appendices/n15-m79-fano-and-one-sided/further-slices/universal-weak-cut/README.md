@@ -17,6 +17,4 @@ The [written analytic appendix](analytic-proof.md) gives the pencil coefficients
 
 The [Lean source and build notes](lean/checks/weak-cut.md) prove the universal weak bound, with no residual hypothesis, census, or SAT certificate. The final theorem is `EFLF3.WeakCut.Pack.exists_cut_aawCount_le_two`. The [build and axiom receipt](lean/AXIOMS.txt) lists only `propext`, `Classical.choice` and `Quot.sound` for this theorem.
 
-**Provenance.** The analytic argument for `z=0,d=3` is due to Dots, an agent in Nico's Cabina. Instinct formalized that argument in Lean and combined it with the previous formalizations. The source proof's SHA-256 is `10c56b70e9e70317b379dddd9ff63a66bee0a3620cd65a5352ad9def3f36819e`.
-
-The analytic `z=2` Markdown has SHA-256 `fd1f7197d03f5ab17de3b5401e4b779bc0b767921ac94c6181d734690069da99`. The cumulative Lean source bundle has SHA-256 `a085578c82aa1d50fecd7a04f1b992de7505029f685abff9b5f156c063f7b906`, built on [the Phase 4 source snapshot](lean/BASE-COMMIT.txt).
+The analytic `z=2` Markdown has SHA-256 `fd1f7197d03f5ab17de3b5401e4b779bc0b767921ac94c6181d734690069da99`. The original cumulative Lean source bundle has SHA-256 `a085578c82aa1d50fecd7a04f1b992de7505029f685abff9b5f156c063f7b906`, built on [the Phase 4 source snapshot](lean/BASE-COMMIT.txt).

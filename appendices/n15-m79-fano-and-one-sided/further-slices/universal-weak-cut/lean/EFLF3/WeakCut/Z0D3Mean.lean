@@ -116,7 +116,7 @@ private lemma Pack.extMean_gives_cut (P : Pack) (S : Finset Point) (k : ℕ)
   rw [hEq', P.baseHits_weight] at hsum
   omega
 
-/-- Dots condition 1, stated purely in terms of intersections with the base. -/
+/-- Six-point base criterion, stated in terms of intersections with the base. -/
 theorem Pack.cut_of_six_base (P : Pack) (S : Finset Point) (hs : S.card = 6)
     (h0 : 1 ≤ (P.baseHits S 0).card) (h2 : (P.baseHits S 2).card ≤ 1)
     (h3 : 2 ≤ (P.baseHits S 3).card) : ∃ c : Cut, P.aawCount c ≤ 2 := by
@@ -131,7 +131,7 @@ theorem Pack.cut_of_six_base (P : Pack) (S : Finset Point) (hs : S.card = 6)
       show 3 * (15-6:ℕ).choose 1 = 27 from by decide +kernel]
   omega
 
-/-- Dots condition 2, with the bridge and single-hit bounds made explicit. -/
+/-- Five-point base criterion, with explicit bridge and single-hit bounds. -/
 theorem Pack.cut_of_five_base (P : Pack) (S : Finset Point) (hs : S.card = 5)
     (h12 : (P.baseHits S 1).card + 2*(P.baseHits S 2).card ≤ 7)
     (h2 : (P.baseHits S 2).card ≤ 1)
