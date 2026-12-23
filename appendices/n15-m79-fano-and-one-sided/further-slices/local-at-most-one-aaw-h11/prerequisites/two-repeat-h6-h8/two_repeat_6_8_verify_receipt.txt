@@ -1,0 +1,9 @@
+A (0, 0) PASS 78 rooted orbits
+A (2, 2) PASS 278 rooted orbits
+A (0, 1) PASS 88 rooted orbits
+A (0, 2) PASS 301 rooted orbits
+A (2, 3) PASS 1014 rooted orbits
+W 6 PASS 24247 orbits 96619 witnesses 32 no-row-pattern
+W 7 PASS 37857 orbits 151376 witnesses 13 no-row-pattern
+W 8 PASS 50818 orbits 203272 witnesses 0 no-row-pattern
+W totals 112922 451267 45
