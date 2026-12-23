@@ -1,0 +1,13 @@
+61a2957ef921460a71e1429ca93ae1f103d71439c8eea99e2141d616ad9dd52b  ./README.md
+dfb3818111288fe7aefcd7a15d90a288de560a0c9eac73232c47877594a3db82  ./h0-cross/R2-H0-CROSS-TABLES.json
+79bde996817d5c8e979ea2a3cff487d840fb79417f77a68f956626ca649b8067  ./h0-cross/r2-h0-cross-tables.log
+b2818c6e160bd765fd6715ff0ec35575a79f563cfe8c349b71a0037da6272320  ./h0-cross/verify-r2-h0-cross-tables.py
+cf28b75c3ea2de9266b2138a4b67f0d34d957b964d5b4e9ed19790528df83de7  ./reduction-l6/reduction-l6-denominator.log
+b0cb50d269ec9e82529a1e1856c8664329d6a38be94e2773d8ef61f22234d608  ./reduction-l6/reductiontopack-l5-l6-replay.log
+00dd9bc53850830f294d6302ab50158ad75f0bacc778d3f0e02c6b12837096c0  ./reduction-l6/reductiontopack-l5-l6.py
+8949784dd0dedeacdc042f988f30d11270507aaeb68c62413a3e99d8aed0ea4b  ./reduction-l6/verify-reduction-l6-denominator.py
+79b0ac5f5379bf38857b235d2d1247c22ab65c95252bafee51e6ba1ad3b2324f  ./w-g0/W-G0-Q7-Q8-ANALYTIC.md
+8f23f78cedf2e20273a75a22e5dc9145eac21de0a4a5ca7b6b2341d2e012f420  ./w-g0/verify-w-g0-orbits.js
+63c31d4fff5b8115190f49adb0003e65c08c892a023d5bae3e0db1c88163459f  ./w-g0/verify-w-g0-q5-q8.js
+d8144363a0450f97ea5a8cc63ecc9676184a317f26309abca8b581de197220af  ./w-g0/w-g0-orbit-witnesses.json
+739a34de388b7c594f00ee33d1e78418469a7e41f47674528d5701d8d5f0673c  ./w-g0/w-g0-q5-q8.log

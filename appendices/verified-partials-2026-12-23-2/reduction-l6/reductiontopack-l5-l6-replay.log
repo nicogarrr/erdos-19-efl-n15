@@ -1,0 +1,15 @@
+n=0 patterns=1 symmetric=1 explicit=0
+n=1 labelled_coll=1 iso_coll=1 patterns=13 symmetric=13 explicit=0
+n=2 labelled_coll=2 iso_coll=2 patterns=66 symmetric=66 explicit=0
+n=3 labelled_coll=9 iso_coll=5 patterns=282 symmetric=282 explicit=0
+n=4 labelled_coll=97 iso_coll=16 patterns=1425 symmetric=1424 explicit=1
+n=5 labelled_coll=2625 iso_coll=72 patterns=10244 symmetric=10238 explicit=6
+n=6 labelled_coll=185521 iso_coll=592 patterns=103093 symmetric=103073 explicit=20
+TOTAL L<=6 patterns=115124 symmetric=115097 explicit=27
+Fano t=7 symmetric: UNSAT nodes 1467
+Fano complete space lines=91 explicit colouring verified
+shortcut split t=14->13: abc=(0,2,6) blocked colours [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+shortcut split 4-line: quad=(0,2,4,12) blocked colours [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+shortcut add t=12->13: abc=(0,1,14) avail pair colours [[13], [13], [8, 13]] no SDR (first two both {13})
+elapsed 93.0s FAILS 0
+PASS L<=6 closed; Fano symmetric UNSAT + colourable; 3 shortcut counterexamples

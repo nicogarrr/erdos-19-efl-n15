@@ -1,0 +1,6 @@
+aCommon1 PASS 52 genuine cross edges, 35 residual, exact 5 matchings
+aCommon3 PASS 52 genuine cross edges, 35 residual, exact 5 matchings
+wCommon PASS 52 genuine cross edges, 35 residual, exact 5 matchings
+disjoint0 PASS 52 genuine cross edges, 35 residual, exact 5 matchings
+disjoint4 PASS 52 genuine cross edges, 35 residual, exact 5 matchings
+PASS 5/5

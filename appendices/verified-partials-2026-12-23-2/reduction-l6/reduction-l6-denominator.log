@@ -1,0 +1,8 @@
+n=0 labelledC=1 isoC=1 patterns=1
+n=1 labelledC=1 isoC=1 patterns=13
+n=2 labelledC=2 isoC=2 patterns=66
+n=3 labelledC=9 isoC=5 patterns=282
+n=4 labelledC=97 isoC=16 patterns=1425
+n=5 labelledC=2625 isoC=72 patterns=10244
+n=6 labelledC=185521 isoC=592 patterns=103093
+PASS total patterns=115124; denominator only, not colouring

@@ -105,3 +105,5 @@ The following packages contain separate claims, proof notes, checks, and manifes
 ## Verified partial update — 23 December 2026
 
 [Reproduction archive, scoped statements and checksums](appendices/verified-partials-2026-12-23/README.md): disjoint F2 with 19 transversals and R=0/1 (4,080 checked completions), B1 h7–12 finite replay evidence, even-parity free-colour selection, an explicit R2 control and the standalone Lean completion-absorption lemma. These are partial results, not a proof of m79, n=15 or general EFL.
+
+[Second verified partial update, 23 December 2026](appendices/verified-partials-2026-12-23-2/README.md): all 115,124 patterns with at most six long lines positively checked (independent denominator and replay); ordinary W bank q=5–8, 177,480 labelled completions; and five normalized h0 cross-stage witnesses. Neither the general n=15 theorem nor m79 is claimed.
