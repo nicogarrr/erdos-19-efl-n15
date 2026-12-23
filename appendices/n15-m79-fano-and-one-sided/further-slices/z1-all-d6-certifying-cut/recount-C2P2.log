@@ -1,0 +1,4 @@
+Traces depth=5 extensions=128 orbits=21 seconds=0.000451901
+Traces depth=6 extensions=2287 orbits=623 seconds=0.00739416
+Traces depth=7 extensions=57309 orbits=14847 seconds=0.360231
+Exact equality after independently canonicalizing 14847 rooted domain representatives for topology C2P2

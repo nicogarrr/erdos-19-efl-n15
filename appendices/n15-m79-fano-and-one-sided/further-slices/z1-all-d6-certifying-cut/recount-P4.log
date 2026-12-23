@@ -1,0 +1,4 @@
+Traces depth=5 extensions=128 orbits=48 seconds=0.000457897
+Traces depth=6 extensions=5251 orbits=2086 seconds=0.0368899
+Traces depth=7 extensions=192649 orbits=57229 seconds=1.2165
+Exact equality after independently canonicalizing 57229 rooted domain representatives for topology P4
