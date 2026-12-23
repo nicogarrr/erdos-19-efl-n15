@@ -1,0 +1,21 @@
+Lean 4.37.1; pinned registry 4d87811f674125a3c71b9b2605783dcb35f50075
+Mathlib 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+
+lake --wfail build +EFLF3.WeakCut.PureM79WithLiteralExceptions
+✔ [2011/2012] Built EFLF3.WeakCut.PureM79WithLiteralExceptions (474ms)
+Build completed successfully (2012 jobs).
+
+lake env lean checks/PureM79WithLiteralExceptionsAxioms.lean
+EFLF3.WeakCut.Pack.colour_of_high_r2_or_literal_sts9 (P : Pack)
+  (coverage :
+    ∀ (Q : Pack),
+      (∃ c, Q.r c = 2 ∧ 8 ≤ Q.h c) ∨
+        ∃ e,
+          Finset.image (fun T => Finset.map e.toEmbedding T) Q.triples = pendantPack.triples ∨
+            Finset.image (fun T => Finset.map e.toEmbedding T) Q.triples = disjointPack.triples)
+  (highClosures : ∀ (b : R2Band), 8 ≤ b.parameters.h → b.Closure) : EFLF3.Colourable15 P.complete
+'EFLF3.WeakCut.pendantPack_colourable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.disjointPack_colourable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.Pack.mem_complete_map_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.Pack.colourable_of_triple_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.Pack.colour_of_high_r2_or_literal_sts9' depends on axioms: [propext, Classical.choice, Quot.sound]
