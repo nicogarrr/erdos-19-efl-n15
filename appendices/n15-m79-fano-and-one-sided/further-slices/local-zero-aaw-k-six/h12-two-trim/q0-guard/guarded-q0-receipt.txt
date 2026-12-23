@@ -1,0 +1,1 @@
+PASS: 663 distinct orbits, 13123110 labelled marked sets, 287282 row patterns with guard, 5935 literal W palettes

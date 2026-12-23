@@ -1,0 +1,95 @@
+
+== h8-quads ==
+Parity W PASS: 36,540 labelled sets, six disjoint orbits and all literal reserves
+PASS 30 literal 79-line witnesses, number of special matchings {3: 9, 4: 21}
+
+== mid-two-trim ==
+PASS 150 literal 79-line witnesses {9: 57, 10: 45, 11: 48}
+
+== mid-three-defer ==
+PASS 15 literal 79-line witnesses {'three': 15}
+
+== h12-two-trim ==
+PASS 23 literal 79-line colourings; hue8/A9/W9/A10/W10/triangle/low [(1, 1, 0, 1, 2, False, 4), (1, 1, 3, 1, 2, False, 4), (1, 2, 0, 2, 1, False, 4), (1, 2, 1, 2, 1, False, 2), (1, 2, 1, 2, 1, False, 2), (1, 3, 1, 3, 1, False, 4), (1, 3, 1, 3, 1, False, 2), (1, 3, 1, 3, 1, False, 2), (1, 3, 1, 3, 2, False, 2), (1, 3, 1, 3, 1, False, 2), (1, 4, 0, 4, 1, False, 3), (1, 4, 1, 4, 0, False, 3), (1, 4, 1, 4, 1, False, 3), (1, 4, 1, 4, 0, False, 3), (1, 4, 2, 4, 1, False, 3), (1, 4, 1, 4, 1, False, 3), (1, 4, 0, 4, 1, False, 3), (1, 3, 1, 3, 2, False, 3), (1, 3, 0, 3, 1, False, 3), (1, 3, 1, 3, 1, False, 3), (1, 4, 0, 4, 1, False, 2), (1, 4, 0, 4, 1, False, 2), (1, 4, 0, 4, 1, False, 2)]
+PASS 2 literal 79-line colourings; hue8/A9/W9/A10/W10/triangle/low [(1, 1, 1, 1, 1, False, 6), (1, 4, 0, 4, 1, True, 4)]
+PASS: 663 distinct orbits, 13123110 labelled marked sets, 287282 row patterns with guard, 5935 literal W palettes
+(0, 1, 2) templates 18 eligible colors [(8, 18)] guarded [(8, 12)]
+(0, 1, 4) templates 34 eligible colors [(8, 34)] guarded [(8, 25)]
+(0, 1, 6) templates 25 eligible colors [(8, 25)] guarded [(8, 17)]
+(0, 4, 5) templates 18 eligible colors [(8, 18)] guarded [(8, 12)]
+(0, 4, 6) templates 25 eligible colors [(8, 25)] guarded [(8, 18)]
+(4, 5, 6) templates 8 eligible colors [(0, 2), (7, 3), (8, 3)] guarded [(7, 2), (8, 3)]
+A222211 / p=1: each template under the singleton fusion guard has at least 7 eligible reserve hues
+
+== h13-two-trim ==
+PASS 4 literal 79-line colourings; hole/A9/W9/A10/W10 [(0, 1, 2, 1, 2), (0, 2, 2, 2, 2), (0, 3, 2, 3, 1), (0, 3, 0, 3, 2)]
+PASS 4 literal 79-line colourings; hole/A9/W9/A10/W10 [(2, 1, 2, 1, 2), (1, 1, 2, 1, 1), (0, 1, 1, 1, 2), (1, 1, 1, 1, 0)]
+
+== quad-supported ==
+PASS 31 literal 79-line witnesses {'three': 31}
+PASS 4 literal 79-line witnesses {'three': 4}
+
+== quad-unsupported ==
+type=0 b=132 group=96 s=1 orbits=55 labelled=1680
+type=0 b=132 group=96 s=2 orbits=326 labelled=15456
+type=0 b=132 group=96 s=3 orbits=973 labelled=56672
+type=0 b=132 group=96 s=4 orbits=1321 labelled=85008
+type=0 b=132 group=96 s=5 orbits=661 labelled=42504
+type=1 b=136 group=6 s=1 orbits=480 labelled=1680
+type=1 b=136 group=6 s=2 orbits=3567 labelled=15456
+type=1 b=136 group=6 s=3 orbits=11868 labelled=56672
+type=1 b=136 group=6 s=4 orbits=16971 labelled=85008
+type=1 b=136 group=6 s=5 orbits=8262 labelled=42504
+type=2 b=528 group=8 s=1 orbits=322 labelled=1680
+type=2 b=528 group=8 s=2 orbits=2478 labelled=15456
+type=2 b=528 group=8 s=3 orbits=8403 labelled=56672
+type=2 b=528 group=8 s=4 orbits=12164 labelled=85008
+type=2 b=528 group=8 s=5 orbits=6005 labelled=42504
+type=3 b=16400 group=4 s=1 orbits=522 labelled=1680
+type=3 b=16400 group=4 s=2 orbits=4356 labelled=15456
+type=3 b=16400 group=4 s=3 orbits=15424 labelled=56672
+type=3 b=16400 group=4 s=4 orbits=22664 labelled=85008
+type=3 b=16400 group=4 s=5 orbits=11309 labelled=42504
+type=4 b=4194306 group=8 s=1 orbits=322 labelled=1680
+type=4 b=4194306 group=8 s=2 orbits=2478 labelled=15456
+type=4 b=4194306 group=8 s=3 orbits=8403 labelled=56672
+type=4 b=4194306 group=8 s=4 orbits=12164 labelled=85008
+type=4 b=4194306 group=8 s=5 orbits=6005 labelled=42504
+type=5 b=4194336 group=4 s=1 orbits=614 labelled=1680
+type=5 b=4194336 group=4 s=2 orbits=4848 labelled=15456
+type=5 b=4194336 group=4 s=3 orbits=16592 labelled=56672
+type=5 b=4194336 group=4 s=4 orbits=24076 labelled=85008
+type=5 b=4194336 group=4 s=5 orbits=11827 labelled=42504
+type=6 b=50331648 group=64 s=1 orbits=64 labelled=1680
+type=6 b=50331648 group=64 s=2 orbits=410 labelled=15456
+type=6 b=50331648 group=64 s=3 orbits=1277 labelled=56672
+type=6 b=50331648 group=64 s=4 orbits=1782 labelled=85008
+type=6 b=50331648 group=64 s=5 orbits=890 labelled=42504
+PASS 219883 literal crossing schedules, 1409240 labelled (with normalized deferred types), 7 deferred orbit types covering 181 second matching choices
+Q1=297024 group=32 orbits=534 labelled=15504
+Q1=328768 group=8 orbits=1992 labelled=15504
+PASS 2526 literal 8-colour W palettes, 2 deferred-quad types covering 60 choices for second full quad
+PASS 12 literal 79-line witnesses {(9, (5, 5, 5, 4)): 3, (10, (5, 5, 5, 3)): 3, (11, (5, 5, 5, 2)): 3, (12, (5, 5, 4, 2)): 1, (12, (5, 5, 5, 1)): 1, (13, (5, 4, 5, 1)): 1}
+
+== last-h10-h12 ==
+PASS 11 literal 79-line witnesses {'three': 11}
+PASS 1 literal 79-line witnesses {'three': 1}
+
+== last-h13-w8 ==
+PASS band=0 root-stabilizer=96 second=302 labelled-heavy-pairs-at-fixed-root=62816 shape-orbits=681 replayed-shapes=681 W-palettes=2537918 labelled-singleton-mass-over-normalized-shapes=2639556
+PASS band=1 root-stabilizer=384 second=272 labelled-heavy-pairs-at-fixed-root=32640 shape-orbits=102 replayed-shapes=102 W-palettes=330394 labelled-singleton-mass-over-normalized-shapes=395352
+PASS 2 literal 79-line witnesses {'three': 2}
+PASS 1 literal 79-line witnesses {'three': 1}
+
+== aggregate coverage ==
+h8-quads 30
+mid-two-trim 150
+mid-three-defer 15
+h12-two-trim 23
+h13-two-trim 4
+quad-supported 31
+quad-unsupported 12
+last-h10-h12 11
+last-h13-w8 2
+By h: [(8, 30), (9, 71), (10, 78), (11, 60), (12, 32), (13, 7)]
+PASS: 278 new deficit subcells, zero uncovered at k=6 in the baseline map

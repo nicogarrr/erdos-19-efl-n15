@@ -1,0 +1,2 @@
+PASS 31 literal 79-line witnesses {'three': 31}
+PASS 4 literal 79-line witnesses {'three': 4}

@@ -1,0 +1,3 @@
+four-row stabilizer 384 distinct cyclic factors 960
+Q1=297024 group=32 canonical=534 labelled=15504
+Q1=328768 group=8 canonical=1992 labelled=15504

@@ -1,0 +1,1 @@
+PASS 150 literal 79-line witnesses {9: 57, 10: 45, 11: 48}

@@ -1,0 +1,3 @@
+Q1=297024 group=32 orbits=534 labelled=15504
+Q1=328768 group=8 orbits=1992 labelled=15504
+PASS 2526 literal 8-colour W palettes, 2 deferred-quad types covering 60 choices for second full quad
