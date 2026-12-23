@@ -1,0 +1,23 @@
+# F1 with at most one other long line meeting the quintet
+
+Private extension of `isolated-quintet-proof.md`. Let A be the unique quintet in a finite linear space on 15 points with no larger line. Assume exactly one other long line B meets A; all remaining long lines have size 3 or 4 and are disjoint from A. Then the space admits a proper 15-colouring. The previously proved isolated case gives the zero-crossing alternative.
+
+## Projection and desired flow
+
+Write `B={a} ∪ C` where `a` lies in A and `2 <= |C| <= 3`. Replace B temporarily by C and the pairs a*w for w in C. The induced linear space on the ten-point exterior W has maximum line size at most four; the crossing pairs are K(5,10). Use the exterior balancing argument of the isolated-quintet proof, giving W at most 15 colours with at most three lines of any colour. Let beta be the colour of C. We will extend to the crossing pairs while reserving a distinct alpha for A, with beta used on at most four crossing pairs. Since the five anchor stars are independent choices of the left side of K(5,10), pick a star not using beta and place it at a. Now remove C and the temporary pairs between a and C; restore B with colour beta. Colour beta is free at a by its choice, and at each point of C only the removed C used beta, so the restoration is proper.
+
+If W has at least six points on no nonpair line, its nonpair support has size at most four. Two different lines of size at least three would cover at least five points, so W has at most one nonpair line. The original space then has at most the quintet, B, and one more long line (both smaller lines size at most four), hence at least 86 lines. Proposition 9 and Theorem 14 of Kirchweger, Peitl and Szeider give the result in that case. Otherwise W has at most five zero vertices (points incident with nine interior lines). If there are exactly five, reserve a colour alpha other than beta used at some zero, possible because nine colours occur there. If there are fewer, reserve any alpha other than beta. Thus at most four zeros miss alpha.
+
+Use the same integral-flow network as in the isolated proof, except give beta sink capacity four, and the other thirteen available colours capacity five. A flow of value 50 yields a graph on points and colours of degree five at each point and at most five at each colour. Decompose its edges into five matchings as before. Since beta has degree at most four it is absent from at least one matching, as required.
+
+## Verify the stronger cuts
+
+With a fixed source-side S of size s, the old truncated capacity of beta can decrease by at most one, and does decrease only if `d_beta(S)>=5`, or equivalently `h_beta<=s-5`. For s<=4 it does not change. Use the following slack in the original cap-five inequalities:
+
+* s=5. No old colour is truncated. At most four points in S can be zeros missing alpha. Every other point has at least six legal colours: it sees at most eight interior lines, or it already sees alpha. Thus the original cap is at least 26 rather than the 25 needed.
+* s=6. Using p and h from the isolated proof, for p<=12 the deficit is at most 39, a unit below the threshold of 40. For p>=13, at least two of the six points have at most eight occupied nonreserved colours, because at most four zeros miss alpha. Hence sum(h)<=52 and the deficit is at most 39 again.
+* s=7. If beta loses capacity, h_beta<=2 and its deficit `max(0,h_beta-2)` is zero. Unlike a general colour it requires no auxiliary +1 in its bound by f(h)+1. So the total deficit is at most `binom(7,2)+13=34`, one below the usual threshold. If beta does not lose capacity the original bound suffices.
+* s=8 and 9. The original bounds 28 and 24 are already below the thresholds 30 and 25.
+* s=10. In the cap-five proof the total deficit is at most 20. Equality would force equality in the pair budget of 45 and in every pointwise inequality `max(0,h-5) <= 4 f(h)/9`. The only positive pair-charge equality occurs at h=9, where the charge is 9 and the deficit is 4. Thus five colours cover nine points each, using three groups of three to own exactly nine pairs per colour; these groups are complete lines of W because S=W. Their fifteen triples would own all 45 pairs of W. At each of the ten vertices the nine pairs to other vertices would then be partitioned in groups of two, impossible. Since the total deficit is an integer, it is at most 19 and the extra unit is available.
+
+In all cases the new flow meets its cut condition, completing the proof. The Python checker confirms the finite inequalities and the equality case numerically; the parity contradiction and matching/flow argument are in the text. This is a geometric refinement, not any whole frozen arithmetic key.

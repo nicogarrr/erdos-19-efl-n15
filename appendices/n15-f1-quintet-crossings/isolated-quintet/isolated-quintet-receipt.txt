@@ -1,0 +1,2 @@
+PASS balancing groups: cases=271 tight=17
+PASS all finite cut inequalities
