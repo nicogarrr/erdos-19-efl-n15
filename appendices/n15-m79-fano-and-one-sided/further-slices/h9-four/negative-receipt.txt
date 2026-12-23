@@ -1,0 +1,4 @@
+    if __import__('sys').argv[1]=='A':A()
+  File "verify_h9_k4.py", line 38, in A
+    assert not legal
+AssertionError
