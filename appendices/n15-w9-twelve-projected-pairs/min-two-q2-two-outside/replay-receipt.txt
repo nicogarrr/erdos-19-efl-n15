@@ -1,0 +1,5 @@
+orbit ((1, 4, 7), (1, 5, 8), (2, 4, 8), (3, 6, 7)) size 72 partitions 59297
+orbit ((1, 4, 7), (1, 5, 8), (2, 6, 7), (3, 6, 8)) size 36 partitions 58067
+total 108 2 117364
+controls: actual coverage accepted, omissions/duplicates rejected, star-heavy leave fails required fusions
+850669 profiles, all Hall bounds passed; negative all-p2 shared profile rejected
