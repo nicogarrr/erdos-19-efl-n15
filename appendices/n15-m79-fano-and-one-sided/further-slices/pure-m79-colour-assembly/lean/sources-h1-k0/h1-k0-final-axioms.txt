@@ -1,0 +1,18 @@
+'EFLF3.WeakCut.R2GapPilotPack.h1_catalogue_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A111.Two.witnesses_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.actual_marked_A_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.marked_A_bank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.marked_W_bank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.H1Cross.witnesses_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.H1Cross.exact_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.H1Cross.normalized_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.marked_cross_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.EFLF3.WeakCut.H1GapFinal.0.EFLF3.WeakCut.R2GapPilotPack.marked_assembly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h1_all_shores_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h1_indices_pinned' depends on axioms: [propext, Classical.choice]
+'EFLF3.WeakCut.R2GapPilotPack.h1_index_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h1_aCommon_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h1_wCommon_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h1_disjoint_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
