@@ -1,0 +1,3 @@
+# FAV de G, F1 (5,4,4,4,3)
+
+Replay íntegro e independiente del ZIP `240536c76076dbda73ac284ad90f97c99909374eba75ffe770f468b794f441fe`: recibo completo idéntico byte a byte al de productor (`recibo-auditor-G.tsv`, SHA-256 10c9a319…706dc3): 4.919 núcleos, 54.175 grupos completos, 28.201 representantes, 4.550.526.669 pasos de ternas, 5.003 llamadas exactas, 0 fallos. Mismos binario y banco v4. Matchings y órbitas reconstruidos de forma independiente y coincidentes. Alcance firmado: 15 puntos, un quinteto, resto de líneas de tamaño ≤4, perfil por fila exactamente (5,4,4,4,3). No firma otros perfiles. Informado por el coordinador; esta nota no es una reclamación pública.
