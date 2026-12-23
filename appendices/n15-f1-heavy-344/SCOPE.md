@@ -1,0 +1,9 @@
+# Erdős Problem #19: one quintet and three heavy rows of sizes 3, 4 and 4
+
+Let S be a finite linear space on 15 points with exactly one line A of size five, and with all other lines of size at most four. For each point of A, count the other lines of size at least three that contain it. If the resulting counts, in some order, are `(3,4,4,0,0)`, `(3,4,4,1,0)`, or `(3,4,4,1,1)`, then S admits a proper line colouring with at most 15 colours. There is no further restriction on lines disjoint from A. This appendix does not cover other row profiles or settle the order-15 case.
+
+The verifier puts the two interchangeable rows of size four first. Its positive replay covers 4,919 exterior cores, 103,842,555 initial pairs of heavy groups and 31,408,699 orbits of those pairs. It checks 7,029,286,313 remaining triples of heavy groups and 1,397,142,743,631 maximal requests, with zero failures. These are counts for the marked verification, not counts of non-isomorphic linear spaces.
+
+The self-contained reconstruction starts from the published [444 appendix](https://github.com/nicogarrr/erdos-19-efl-n15/tree/52e0a39798996a96b090a92101de72601745e681/appendices/n15-f1-heavy-444) and its nested 522 and 5544 ancestors. It validates 8,308 additional exterior witnesses on 3,006 cores. The final witness bank has SHA-256 `9aa121d0dfed3644d13bb7352e43b08bea08e224049933d6c33f5ffb95c01b88`. The positive replay uses the fixed, verified bank; it does not rerun the search for witnesses.
+
+After extraction, run `sha256sum -c SHA256SUMS` and `bash replay.sh positive`. A half-open range can be checked with `bash replay.sh positive START END`. `bash replay.sh negative` checks 79 directed requests with and without the supplement, and reproduces the 1,584 failures of the earlier bank on the five-core window `[4700,4705)`. Those failures show missing witnesses in the earlier bank. They are not counterexamples to the colouring result.
