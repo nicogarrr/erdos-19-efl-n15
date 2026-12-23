@@ -1,0 +1,4 @@
+[('adjacent', 6)]: 60 leaves
+[('nonadjacent', 30)]: 2 leaves
+TOTAL leaves=296010 orbits=485 decompositions=[('adjacent', 360), ('nonadjacent', 60)]
+controls: 241301 two-column Hall profiles; two positive shapes; absent P7; missing or duplicate blocks rejected
