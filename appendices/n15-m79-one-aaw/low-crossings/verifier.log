@@ -1,0 +1,7 @@
+A templates over 26 forms by k: [(0, 7578), (1, 12630), (2, 24325), (3, 14136)] ; total 58669
+A alternate special-row choices: 384
+W marked orbits by q: {1: 196, 2: 1506, 3: 5024, 4: 8049, 5: 5395, 6: 1327, 7: 122, 8: 5} ; total 21624
+W labelled roots checked on marked representatives: 172992
+W supplementary rooted witnesses: 12293
+Literal z=0: 6435 cuts, none unilateral, 81 exactly one AAW. Both h=5 witnesses pass.
+PASS: 0<=h<=5 with local A load cap; no census of order 15.
