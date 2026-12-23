@@ -1,0 +1,7 @@
+traversal-depth=1 parents=1 canonical-calls=60 rooted-orbits=1 seconds=0.00
+traversal-depth=2 parents=1 canonical-calls=41 rooted-orbits=3 seconds=0.00
+traversal-depth=3 parents=3 canonical-calls=26 rooted-orbits=1 seconds=0.00
+traversal-depth=4 parents=1 canonical-calls=136 rooted-orbits=12 seconds=0.00
+traversal-depth=5 parents=12 canonical-calls=1392 rooted-orbits=262 seconds=0.01
+traversal-depth=6 parents=262 canonical-calls=25738 rooted-orbits=5116 seconds=0.11
+traversal-depth=7 parents=5116 canonical-calls=420663 rooted-orbits=89684 seconds=1.78
