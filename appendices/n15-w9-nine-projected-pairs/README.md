@@ -1,17 +1,20 @@
-# W9 with nine projected pairs: minimum surplus zero or one
+# W9 with nine projected pairs
 
-Let A be the unique sextet in a 15-point finite linear space, with all other lines of size at most four. Project lines meeting the nine-point exterior W in at least two points onto W. Write P for the number of pairs in this projected space and s(w) for the number of projected triples through w plus twice the number of projected quadruples through w.
+Let A be the unique sextet in a 15-point finite linear space, with all other lines of size at most four. Project lines meeting the nine-point exterior W in at least two points onto W. Let P be the number of pairs in this projected space and let s(w) count the projected triples through w plus twice the projected quadruples through w.
 
-For **P = 9**:
+**For P=9, every such space is properly line-colourable with at most 15 colours.** There is no restriction on the assignment of lifts to anchor rows. The proof splits by the minimum of s on W:
 
-- Minimum s = 0 is [impossible](minimum-zero/proof.md), regardless of the lifts to A. This is an analytic exclusion, with an auxiliary replay and positive controls.
-- Minimum s = 1 gives a [proper line colouring with at most 15 colours](minimum-one/proof.md), with no restriction on the number of anchor rows with at least two lifts. The finite step covers only projected pair sets and their decompositions: 2,925 cases, 415 with at least one decomposition and 1,080 decompositions total. The colour-extension argument is independent of a census of lift assignments or colourings of full spaces.
+| Minimum | Conclusion and proof |
+| --- | --- |
+| 0 | [Impossible](minimum-zero/proof.md). |
+| 1 | [Colourable](minimum-one/proof.md). |
+| 2 | [Unique point with s=2, or no empty anchor row](minimum-two-restricted/proof.md); [empty rows and at most two unsaturated points with s=2](minimum-two-at-most-two-active/addendum-active.md); [empty rows and three unsaturated points with s=2](minimum-two-three-active/proof.md). |
+| At least 3 | [Colourable](minimum-at-least-three/proof.md). |
 
-These statements do not settle P=9 with minimum s at least two, other values of P, or all W9 with at least two heavy rows.
+The restricted minimum-two proof verifies that there are at most three points with s=2. If e is the number of empty anchor rows, b(w) counts lifted blocks through w, and a point with s=2 is called saturated when b(w)=6−e. These alternatives account for every minimum-two configuration. The minimum-zero and minimum-one cases were deposited earlier; the new parts are minimum two and higher.
 
-```sh
-(cd minimum-zero && sha256sum -c SHA256SUMS && python3 -I replay.py | diff -u replay-receipt.txt -)
-(cd minimum-one && sha256sum -c SHA256SUMS && python3 -I replay.py | diff -u replay-receipt.txt -)
-```
+Run `sha256sum -c SHA256SUMS` in each subdirectory except `minimum-two-at-most-two-active`, where the manifest is `ACTIVE-SHA256SUMS`. Run `python3 replay.py` with assertions enabled in the five subdirectories with that script and compare with `replay-receipt.txt`. The addendum uses `python3 active-controls.py` and compares with `active-receipt.txt`. The finite replays check projected geometries, pair compatibility, or arithmetic bounds as stated in their notes. They are not a census of lifts or full spaces.
 
-Original reviewed archive SHA-256 values: `9eb083ed3ac221268be82229b69df52209b4be50c11d83dd8fb10e8a8e08efbf` (minimum zero), `936f010b9c1863644ade8b40f995e3ff7718cf83cf7335779ce7e8cd8ab17df7` (minimum one).
+The new minimum-two deposits use original reviewed archive SHA-256 values `8a3f2f78bf28ad580179d345315d33ec4f0f349294c61c50492423a2f25207b5`, `cf3862d909ad30e960a1d1a15927cc670cccefa956439d38596fcfb81d121042`, and `d3b205eaad01a5d362dbaeb357ab1f219a0935f76250934fe8eee9dced3c496b`, in the order shown in the table. The minimum-three-or-higher archive SHA-256 is `6caec1586819d883c11598effb0655c652fad60ca54f1f0c6ae6e13fca3be451`.
+
+No conclusion is claimed for other values of P, general W9, or Erdős #19 as a whole.

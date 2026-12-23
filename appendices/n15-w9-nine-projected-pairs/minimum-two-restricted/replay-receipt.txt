@@ -1,0 +1,29 @@
+orbit fix=((0, 6, 7, 8),) extra=((1, 2), (1, 3), (1, 6), (1, 7)) labels=90 types=[((2, (5, 5), False, False), 2)] root partitions=148
+orbit fix=((0, 6, 7, 8),) extra=((1, 2), (1, 6), (3, 4), (3, 7)) labels=360 types=[((2, (5,), False, False), 1)] root partitions=372
+orbit fix=((0, 6, 7, 8),) extra=((1, 2), (3, 6), (4, 7), (5, 8)) labels=60 types=[((1, (5,), True, True), 2)] root partitions=658
+orbit fix=((0, 6, 7, 8),) extra=((1, 6), (1, 7), (2, 8), (3, 8)) labels=90 types=[((2, (5,), False, False), 2)] root partitions=564
+TOTAL fix=((0, 6, 7, 8),) labeled=12650 orbits=70 realized_orbits=4 realized_labeled=600 root_partitions=1742 decompositions_by_q=[(1, 120), (2, 720)]
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (1, 3), (1, 5), (2, 3), (2, 7)) labels=96 types=[((1, (4, 4, 4), False, False), 1)] root partitions=238
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (1, 3), (1, 5), (2, 4), (2, 5)) labels=48 types=[((0, (4, 4, 4), False, False), 2)] root partitions=237
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (1, 3), (1, 5), (4, 7), (5, 7)) labels=96 types=[((0, (4, 4), False, False), 2)] root partitions=548
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (1, 3), (2, 4), (3, 5), (4, 6)) labels=48 types=[((2, (4,), False, False), 2)] root partitions=463
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (1, 3), (2, 5), (2, 6), (5, 7)) labels=192 types=[((1, (4, 4), True, False), 1)] root partitions=530
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (1, 5), (1, 6), (3, 5), (4, 6)) labels=48 types=[((0, (4, 4), False, False), 2)] root partitions=564
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (1, 5), (1, 7), (2, 5), (3, 6)) labels=192 types=[((1, (4, 4), True, False), 1)] root partitions=530
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (1, 5), (1, 7), (3, 4), (5, 7)) labels=48 types=[((0, (4, 4), False, False), 2)] root partitions=523
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (1, 5), (1, 7), (3, 5), (4, 7)) labels=96 types=[((0, (4, 4), False, False), 2)] root partitions=564
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (1, 5), (2, 7), (3, 4), (6, 8)) labels=48 types=[((2, (4,), True, True), 2)] root partitions=976
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (1, 5), (3, 5), (3, 6), (3, 7)) labels=192 types=[((1, (4, 4), False, False), 1)] root partitions=543
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (1, 5), (3, 5), (3, 6), (6, 7)) labels=192 types=[((1, (4,), True, False), 1)] root partitions=859
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (1, 5), (3, 7), (5, 8), (6, 8)) labels=192 types=[((1, (4,), True, False), 1)] root partitions=1248
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (3, 5), (3, 7), (4, 6), (4, 8)) labels=24 types=[((2, (4,), False, False), 2)] root partitions=1013
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 2), (3, 5), (4, 6), (5, 7), (6, 7)) labels=48 types=[((0, (4,), True, False), 2)] root partitions=1298
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 5), (1, 6), (1, 7), (2, 7), (5, 7)) labels=96 types=[((1, (4, 4), False, False), 2)] root partitions=543
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 5), (1, 6), (2, 7), (5, 7), (6, 7)) labels=48 types=[((1, (4,), False, False), 2)] root partitions=892
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 5), (1, 7), (2, 6), (3, 8), (5, 7)) labels=96 types=[((1, (4,), True, False), 1)] root partitions=1248
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 5), (2, 5), (3, 5), (4, 7), (5, 7)) labels=32 types=[((0, (4, 4), False, False), 6)] root partitions=588
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 5), (2, 5), (3, 6), (4, 7), (6, 7)) labels=96 types=[((0, (4,), True, False), 2)] root partitions=1358
+orbit fix=((0, 5, 6), (0, 7, 8)) extra=((1, 5), (2, 5), (5, 7), (6, 7), (6, 8)) labels=48 types=[((1, (4,), False, False), 2)] root partitions=1308
+TOTAL fix=((0, 5, 6), (0, 7, 8)) labeled=65780 orbits=625 realized_orbits=21 realized_labeled=1976 root_partitions=16071 decompositions_by_q=[(0, 1152), (1, 1536), (2, 240)]
+checked: at most three low points, no two edge-disjoint four-matchings, a four-matching omits a low point only when unique, and no four-matching with three low points
+controls: realizable fixed leave, absent fixed leave, false compatible matchings rejected (7/7), missing/duplicated blocks rejected

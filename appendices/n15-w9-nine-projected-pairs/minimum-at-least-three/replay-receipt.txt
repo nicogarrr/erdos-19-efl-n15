@@ -1,0 +1,8 @@
+2-regular profile (9,): 3425 root partitions; no failures
+2-regular profile (6, 3): 3266 root partitions; no failures
+2-regular profile (5, 4): 3454 root partitions; no failures
+2-regular profile (3, 3, 3): 2971 root partitions; no failures
+2-regular total: 13116 root partitions
+max degree 3, q lower bound 1: 2040 labeled leaves, 7 orbits, 15031 root partitions; no failures
+max degree 3, q lower bound 2: 190166 labeled leaves, 499 orbits, 757606 root partitions; no failures
+controls: K3,3 accepted for q>=2; out-of-scope 8-star+edge rejected (7/7) for the q=0 matching demand
