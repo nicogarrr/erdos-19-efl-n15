@@ -1,0 +1,5 @@
+m<15 18
+m>=15,U<=13 7
+m>=15,U>=14 24
+Arithmetic profiles checked: 49
+No realizability, coloring, or census claim is made by this checker.

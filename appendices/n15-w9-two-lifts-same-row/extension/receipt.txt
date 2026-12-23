@@ -1,0 +1,2 @@
+{'dispersa': 27, 'densa': 111, 'individual': 108}
+Sólo cotas aritméticas; T/Q/r no identifica realizaciones.
