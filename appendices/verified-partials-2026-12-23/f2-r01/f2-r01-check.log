@@ -1,0 +1,104 @@
+OK   R=1 tipos [(0, 1, 2), (1, 3, 0), (2, 1, 1), (4, 1, 0)]
+OK   R=0 tipos [(0, 0, 3), (0, 4, 0), (1, 2, 1), (2, 0, 2), (3, 2, 0), (4, 0, 1), (6, 0, 0)]
+OK   R=11 imposible (2s+3t+4q=1 sin soluciones)
+OK   R=12 <=> sin elevadas
+OK   candidatas {'transversal': 125, 's': 100, 'torso': 15, 'q': 250, 't': 100}
+representantes con rejilla en salida: 11
+OK   parse REP REP R0_s0t0q3 0 orbit=1728 elev=[{0,5,10,11}{3,8,11,14}{2,7,
+OK   R0_s0t0q3 rep0 tipos elevadas {'q': 3} vs s0t0q3
+OK   R0_s0t0q3 rep0 testigo particion 105 pares
+OK   R0_s0t0q3 rep0 testigo colores incidentes distintos
+OK   R0_s0t0q3 rep0 quintetos exactamente A,B
+OK   R0_s0t0q3 rep0 testigo m=19 R=0
+OK   R0_s0t0q3 rep0 elevadas en testigo
+OK   R0_s0t0q3 rep0 recuento rejillas=72 torso=5 comp=360 vs C++ 72/5/360/360
+OK   parse REP REP R0_s0t0q3 5 orbit=864 elev=[{0,5,10,11}{3,9,10,12}{1,7,1
+OK   R0_s0t0q3 rep5 tipos elevadas {'q': 3} vs s0t0q3
+OK   R0_s0t0q3 rep5 testigo particion 105 pares
+OK   R0_s0t0q3 rep5 testigo colores incidentes distintos
+OK   R0_s0t0q3 rep5 quintetos exactamente A,B
+OK   R0_s0t0q3 rep5 testigo m=19 R=0
+OK   R0_s0t0q3 rep5 elevadas en testigo
+OK   R0_s0t0q3 rep5 recuento rejillas=64 torso=6 comp=384 vs C++ 64/6/384/384
+OK   parse REP REP R0_s0t0q3 7 orbit=864 elev=[{0,5,10,11}{2,9,11,12}{1,7,1
+OK   R0_s0t0q3 rep7 tipos elevadas {'q': 3} vs s0t0q3
+OK   R0_s0t0q3 rep7 testigo particion 105 pares
+OK   R0_s0t0q3 rep7 testigo colores incidentes distintos
+OK   R0_s0t0q3 rep7 quintetos exactamente A,B
+OK   R0_s0t0q3 rep7 testigo m=19 R=0
+OK   R0_s0t0q3 rep7 elevadas en testigo
+OK   R0_s0t0q3 rep7 recuento rejillas=72 torso=5 comp=360 vs C++ 72/5/360/360
+OK   parse REP REP R0_s0t0q3 8 orbit=864 elev=[{0,5,10,11}{3,7,12,13}{1,6,1
+OK   R0_s0t0q3 rep8 tipos elevadas {'q': 3} vs s0t0q3
+OK   R0_s0t0q3 rep8 testigo particion 105 pares
+OK   R0_s0t0q3 rep8 testigo colores incidentes distintos
+OK   R0_s0t0q3 rep8 quintetos exactamente A,B
+OK   R0_s0t0q3 rep8 testigo m=19 R=0
+OK   R0_s0t0q3 rep8 elevadas en testigo
+OK   R0_s0t0q3 rep8 recuento rejillas=48 torso=3 comp=144 vs C++ 48/3/144/144
+OK   parse REP REP R0_s0t0q3 10 orbit=432 elev=[{0,5,10,11}{2,7,12,14}{1,9,
+OK   R0_s0t0q3 rep10 tipos elevadas {'q': 3} vs s0t0q3
+OK   R0_s0t0q3 rep10 testigo particion 105 pares
+OK   R0_s0t0q3 rep10 testigo colores incidentes distintos
+OK   R0_s0t0q3 rep10 quintetos exactamente A,B
+OK   R0_s0t0q3 rep10 testigo m=19 R=0
+OK   R0_s0t0q3 rep10 elevadas en testigo
+OK   R0_s0t0q3 rep10 recuento rejillas=48 torso=3 comp=144 vs C++ 48/3/144/144
+OK   parse REP REP R0_s0t0q3 11 orbit=432 elev=[{0,5,10,11}{4,6,10,14}{1,9,
+OK   R0_s0t0q3 rep11 tipos elevadas {'q': 3} vs s0t0q3
+OK   R0_s0t0q3 rep11 testigo particion 105 pares
+OK   R0_s0t0q3 rep11 testigo colores incidentes distintos
+OK   R0_s0t0q3 rep11 quintetos exactamente A,B
+OK   R0_s0t0q3 rep11 testigo m=19 R=0
+OK   R0_s0t0q3 rep11 elevadas en testigo
+OK   R0_s0t0q3 rep11 recuento rejillas=144 torso=4 comp=576 vs C++ 144/4/576/576
+OK   parse REP REP R0_s4t0q1 0 orbit=1728 elev=[{0,5,10,11}{3,10,12}{7,12,1
+OK   R0_s4t0q1 rep0 tipos elevadas {'q': 1, 's': 4} vs s4t0q1
+OK   R0_s4t0q1 rep0 testigo particion 105 pares
+OK   R0_s4t0q1 rep0 testigo colores incidentes distintos
+OK   R0_s4t0q1 rep0 quintetos exactamente A,B
+OK   R0_s4t0q1 rep0 testigo m=19 R=0
+OK   R0_s4t0q1 rep0 elevadas en testigo
+OK   R0_s4t0q1 rep0 recuento rejillas=144 torso=2 comp=288 vs C++ 144/2/288/288
+OK   parse REP REP R0_s4t0q1 3 orbit=864 elev=[{0,5,10,11}{8,10,13}{1,11,13
+OK   R0_s4t0q1 rep3 tipos elevadas {'q': 1, 's': 4} vs s4t0q1
+OK   R0_s4t0q1 rep3 testigo particion 105 pares
+OK   R0_s4t0q1 rep3 testigo colores incidentes distintos
+OK   R0_s4t0q1 rep3 quintetos exactamente A,B
+OK   R0_s4t0q1 rep3 testigo m=19 R=0
+OK   R0_s4t0q1 rep3 elevadas en testigo
+OK   R0_s4t0q1 rep3 recuento rejillas=208 torso=2 comp=416 vs C++ 208/2/416/416
+OK   parse REP REP R0_s6t0q0 3 orbit=4320 elev=[{0,10,11}{9,10,12}{6,10,13}
+OK   R0_s6t0q0 rep3 tipos elevadas {'s': 6} vs s6t0q0
+OK   R0_s6t0q0 rep3 testigo particion 105 pares
+OK   R0_s6t0q0 rep3 testigo colores incidentes distintos
+OK   R0_s6t0q0 rep3 quintetos exactamente A,B
+OK   R0_s6t0q0 rep3 testigo m=19 R=0
+OK   R0_s6t0q0 rep3 elevadas en testigo
+OK   R0_s6t0q0 rep3 recuento rejillas=272 torso=1 comp=272 vs C++ 272/1/272/272
+OK   parse REP REP R0_s6t0q0 8 orbit=2160 elev=[{0,10,11}{6,10,13}{9,11,13}
+OK   R0_s6t0q0 rep8 tipos elevadas {'s': 6} vs s6t0q0
+OK   R0_s6t0q0 rep8 testigo particion 105 pares
+OK   R0_s6t0q0 rep8 testigo colores incidentes distintos
+OK   R0_s6t0q0 rep8 quintetos exactamente A,B
+OK   R0_s6t0q0 rep8 testigo m=19 R=0
+OK   R0_s6t0q0 rep8 elevadas en testigo
+OK   R0_s6t0q0 rep8 recuento rejillas=272 torso=1 comp=272 vs C++ 272/1/272/272
+OK   parse REP REP R1_s4t1q0 0 orbit=1440 elev=[{0,10,11,12}{8,12,13}{7,10,
+OK   R1_s4t1q0 rep0 tipos elevadas {'t': 1, 's': 4} vs s4t1q0
+OK   R1_s4t1q0 rep0 testigo particion 105 pares
+OK   R1_s4t1q0 rep0 testigo colores incidentes distintos
+OK   R1_s4t1q0 rep0 quintetos exactamente A,B
+OK   R1_s4t1q0 rep0 testigo m=19 R=1
+OK   R1_s4t1q0 rep0 elevadas en testigo
+OK   R1_s4t1q0 rep0 recuento rejillas=864 torso=1 comp=864 vs C++ 864/1/864/864
+OK   linea TOTAL presente
+OK   TOTAL ('4080', '4080', '4080', '0', '0', '0')
+OK   11 tipos RESULT (7 R0 + 4 R1) got 11: ['R0_s0t0q3', 'R0_s0t4q0', 'R0_s1t2q1', 'R0_s2t0q2', 'R0_s3t2q0', 'R0_s4t0q1', 'R0_s6t0q0', 'R1_s0t1q2', 'R1_s1t3q0', 'R1_s2t1q1', 'R1_s4t1q0']
+OK   suma completions por tipo = TOTAL
+OK   R0_s1t2q1 cap0: enumerados 33600 (raw 33600), pasan capacidad 0
+OK   R0_s2t0q2 cap0: enumerados 233424 (raw 233424), pasan capacidad 0
+OK   R0_s3t2q0 cap0: enumerados 42336 (raw 42336), pasan capacidad 0
+OK   R1_s0t1q2 cap0: enumerados 6360 (raw 6360), pasan capacidad 0
+OK   R1_s2t1q1 cap0: enumerados 118560 (raw 118560), pasan capacidad 0
+FAILS 0

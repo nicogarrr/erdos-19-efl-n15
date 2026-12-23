@@ -101,3 +101,7 @@ The following packages contain separate claims, proof notes, checks, and manifes
 [Canonical files and exclusion checks](appendices/n15-register-v31/README.md): 2,167 input keys, 76 audited promotions, 76 separate impossibility exclusions, and 2,015 residual arithmetic keys.
 
 [Additional analytic F2 bands](appendices/n15-f2-disjoint-analytic/README.md): the high-defect m=16 no-lift case and the separate one-lift m=18–23 case.
+
+## Verified partial update — 23 December 2026
+
+[Reproduction archive, scoped statements and checksums](appendices/verified-partials-2026-12-23/README.md): disjoint F2 with 19 transversals and R=0/1 (4,080 checked completions), B1 h7–12 finite replay evidence, even-parity free-colour selection, an explicit R2 control and the standalone Lean completion-absorption lemma. These are partial results, not a proof of m79, n=15 or general EFL.
