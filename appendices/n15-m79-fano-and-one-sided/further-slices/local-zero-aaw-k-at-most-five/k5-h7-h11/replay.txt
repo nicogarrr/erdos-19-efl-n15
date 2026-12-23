@@ -1,0 +1,4 @@
+raw union 36540 orbits 6
+Parity W PASS: 36,540 labelled sets, six disjoint orbits and all literal reserves
+PASS 213 literal 79-line witnesses {'three': 6, 'ordinary': 197, 'parity': 1, 'helpers': 9}
+PASS 3 literal 79-line witnesses {'three': 3}

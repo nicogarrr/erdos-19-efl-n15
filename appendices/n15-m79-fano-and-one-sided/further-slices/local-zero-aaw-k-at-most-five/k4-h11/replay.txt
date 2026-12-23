@@ -1,0 +1,6 @@
+{"comparisons": 125, "eligible": 16128, "histogram": {"2688": 45, "3360": 48, "4032": 32}, "max_conflicts": 4032}
+A plan PASS 1263
+Full line PASS 18 demand signatures {(0, 3, 0): 1, (0, 3, 1): 1, (0, 3, 2): 1, (0, 4, 0): 5, (0, 4, 1): 10}
+A plan PASS 1263
+Full line PASS 6 demand signatures {(2, 1, 2): 6}
+A plan PASS 6
