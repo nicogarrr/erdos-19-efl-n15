@@ -1,0 +1,8 @@
+labeled leaves: 2925; realized: 415; unrealized: 2510
+fiber (q, decompositions)=((0, 8),): 15 leaves
+fiber (q, decompositions)=((1, 2),): 360 leaves
+fiber (q, decompositions)=((1, 6),): 40 leaves
+decompositions by q: [(0, 120), (1, 960)]
+checked: s(0)=1; every other s>=3; q<=1; no matching of four projected pairs
+checked: q=0 implies nonstar pairs match all six neighbors; q=1 implies nonstar pairs are not a matching
+controls: three positive leaves; one absent leaf; deleted/duplicated blocks rejected
