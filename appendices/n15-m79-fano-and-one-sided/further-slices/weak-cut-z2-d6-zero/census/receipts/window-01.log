@@ -1,0 +1,5 @@
+range=35:70 seeds=420 depth4=35 depth5=391 depth6=806 depth7=4595 min0=4595 min1=0 min2=0
+
+real	0m0.417s
+user	0m0.404s
+sys	0m0.008s
