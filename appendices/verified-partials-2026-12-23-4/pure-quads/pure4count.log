@@ -1,0 +1,16 @@
+Q=0 classes=1
+Q=1 augmented 1 classes 1 support 4:1
+Q=2 augmented 2 classes 2 support 7:1 8:1
+Q=3 augmented 9 classes 5 support 9:1 10:2 11:1 12:1
+Q=4 augmented 52 classes 15 support 10:1 11:2 12:3 13:5 14:3 15:1
+Q=5 augmented 308 classes 47 support 10:1 11:2 12:5 13:10 14:15 15:14
+Q=6 augmented 1715 classes 181 support 11:1 12:7 13:25 14:57 15:91
+Q=7 augmented 9031 classes 842 support 12:2 13:33 14:201 15:606
+Q=8 augmented 36705 classes 3679 support 12:1 13:21 14:409 15:3248
+Q=9 augmented 107058 classes 10990 support 12:1 13:9 14:410 15:10570
+Q=10 augmented 170246 classes 16522 support 13:4 14:182 15:16336
+Q=11 augmented 125222 classes 11301 support 13:1 14:46 15:11254
+Q=12 augmented 42216 classes 3549 support 13:1 14:11 15:3537
+Q=13 augmented 6956 classes 581 support 13:1 14:5 15:575
+Q=14 augmented 418 classes 42 support 14:1 15:41
+Q=15 augmented 5 classes 4 support 15:4

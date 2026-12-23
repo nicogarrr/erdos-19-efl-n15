@@ -1,0 +1,6 @@
+progress 10000 ok=10000 bad=0
+progress 20000 ok=20000 bad=0
+progress 30000 ok=30000 bad=0
+progress 40000 ok=40000 bad=0
+total=47761 ok=47761 bad=0
+0:47760 5:1 

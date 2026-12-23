@@ -1,0 +1,42 @@
+C level 1 augmented 1 canon orbits 1
+C level 2 augmented 2 canon orbits 2
+C level 3 augmented 9 canon orbits 5
+C level 4 augmented 53 canon orbits 16
+C level 5 augmented 431 canon orbits 72
+C level 6 augmented 4442 canon orbits 520
+C level 7 augmented 68674 canon orbits 6840
+N=7 max4 mixed total=191363
+1 11 1478
+1 12 2813
+1 13 3096
+1 14 2325
+1 15 1296
+2 11 1940
+2 12 6084
+2 13 9825
+2 14 9762
+2 15 6783
+3 11 976
+3 12 5596
+3 13 13832
+3 14 19315
+3 15 17564
+4 11 206
+4 12 2272
+4 13 9228
+4 14 18607
+4 15 22947
+5 11 17
+5 12 435
+5 13 2969
+5 14 8915
+5 15 15033
+6 11 1
+6 12 35
+6 13 446
+6 14 2012
+6 15 4713
+7 12 2
+7 13 33
+7 14 201
+7 15 606
