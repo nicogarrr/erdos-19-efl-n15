@@ -1,0 +1,9 @@
+# Erdős #19: one quintet, profile (3,2,2,1,0)
+
+[Proof](f1_32210_proof.md) · [Build and replay](README.md) · [Full receipt](f1_32210_receipt.txt) · [Four changed cores](f1_32210_replayed_cores.txt)
+
+Let a 15-point finite linear space have exactly one quintet and all other lines of size at most four. At each quintet point, count the other lines of size at least three through it. If these five counts are a permutation of `(3,2,2,1,0)`, the lines admit a proper colouring with at most 15 colours. Lines wholly outside the quintet have no further restriction. The claim includes exactly one singleton row, not two.
+
+The independent full replay reproduced the six receipt lines byte for byte: 4,919 exterior cores, 64,639,649 initial pairs, 41,991,807 representatives of those pairs, 28,327 exact calls, 4,436 expansions and zero failures. These are not counts of complete spaces. The `REQUESTS` total of 958,657,111 is a counter of candidate singleton requests (`E−4` per representative), not a count of compatible triples. The four controls at cores 1878, 2565, 3283 and 4478 each have one uncovered case with the previous bank and zero with the final bank. An uncovered case with a smaller bank is not a counterexample.
+
+The supplied compressed 523 v2 bank is a pinned input; this appendix does not regenerate its historical chain. Its uncompressed SHA-256 is `a2d7b0aec5d16166562188302c547235279afb4cdde135b11aa44aaf868bc3fc`. The supplied verifier checks 128 new variants and reproduces the final bank with SHA-256 `de99d9406c8b5056e7f9125fe91792e19f7ab9880a92d808689179d17be9d059`. The independent audit directly checked all 183,651 variants of the final witness bank, including the exterior colourings and their free selections. It also rechecked 50,380 exterior-coverage maps and 3,466 automorphisms.
