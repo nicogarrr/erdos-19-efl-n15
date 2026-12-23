@@ -1,0 +1,1 @@
+PASS coverage t=5 q=10 window=[4800,5021) packs=392374 found=282258
