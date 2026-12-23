@@ -1,0 +1,8 @@
+'EFLF3.WeakCut.R2GapPilotPack.h3k1_indices_pinned' depends on axioms: [propext, Classical.choice]
+'EFLF3.WeakCut.R2GapPilotPack.a211_bank_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h3k1_q2_guard_mutation_fails' depends on axioms: [propext]
+'EFLF3.WeakCut.R2GapPilotPack.h3k1_literal_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h3k1_all_shores_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h3k1_aCommon_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h3k1_wCommon_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h3k1_disjoint_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
