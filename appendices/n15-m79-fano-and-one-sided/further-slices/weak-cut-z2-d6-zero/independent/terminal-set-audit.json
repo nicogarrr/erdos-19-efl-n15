@@ -1,0 +1,35 @@
+{
+  "result": "PASS EXACT SET EQUALITY",
+  "bfs_unique": 359114,
+  "witness_unique": 359114,
+  "bfs_minus_witness": 0,
+  "witness_minus_bfs": 0,
+  "bfs_sha256": "68ce377f800385dc11bb3642d19c6845d77e8ce138d95ab561d3ccee22a830cc",
+  "bfs_stderr_sha256": "3a9e75f69373fbc1bd8c715054dbf7076f1b862b10b1e88c012627829dfae638",
+  "receipt_sha256": "5ef210d8152c14fc26cb7de1f4d106778ad1db212551d980065093bd08945de7",
+  "decoded_witness_sha256": {
+    "0": "0016bdc15b122084b9858b20f10f6e7326233c8db1b417cee24af05bbb020bf3",
+    "1": "da0c4cb83774922111ebaae4b64325265622c658699c4feca2c52320db7292ce",
+    "2": "81e2d3f1dc42807b65b7b500dc4479d79af493b40fa11e3769a15b679ba8bba2",
+    "3": "4e626e083a8a85b563bf642f7f754ea3d4aab3cc9ff07c84ec056b065b2f7c9e",
+    "4": "76f9b2f01cd1ee45962e03cac15a3c1f389e8177fc2c0505d7f1aa4fbe79c05f",
+    "5": "bbb01e275cac1da31d04cdabcc742c7bab54191617b09e71bcf97868a36d0694",
+    "6": "786ae67b1a310b50428f17de1faa4e9b87630babfaa20b5841c352020c161438",
+    "7": "19b31df0d7b02070214fb9456245fc30b37e9bbac7fb7c6252559b9a84d617ce",
+    "8": "d18026daebf9254d1118c5a7fc6e36008c4dc1505bc628c6d3c034b0cefe8fd1",
+    "9": "0c998cf940bad8b5d84661acbcfbeeacc25dd902e238bd21a0ba4af041da043f",
+    "10": "2f678ac624f6f74e8cea747dc077f01e33a024bea1d3800316fcdda8e4ec578b",
+    "11": "e714f071bd81e054bb2fbf1a27f3b340dfa6d06e5b2ae1fdf793759573d197d3"
+  },
+  "dfs_declared_depth_counts": [
+    1,
+    1,
+    7,
+    39,
+    420,
+    4613,
+    46901,
+    359114
+  ],
+  "interpretation": "Depth0..4 selfcheck, depth5..7 aggregate supplied DFS logs; terminal BFS exact set independently compared. Not independently re-executed intermediate BFS counts."
+}

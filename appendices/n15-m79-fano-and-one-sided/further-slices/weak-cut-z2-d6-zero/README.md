@@ -16,3 +16,9 @@ Run `sha256sum -c SHA256SUMS` in `census` or `traces` to check the corresponding
 | Alternative Traces traversal | `5467c6eb1d510bb89894dd6897a334805992b69f5c6fadb52dffe86457b08968` |
 | Independent replay archive, windows 00–05 | `31f45d14b9bf51f30c3e806d5e648441d50b9e993d3829ef3452796166de1f30` |
 | Independent 12-window comparison | `72dae43e1327fe712b03459536f2f58ce31f0f0e89163d4ba333886c7beabf48` |
+
+## Follow-up: independent global terminal-set comparison
+
+After the initial supplement, an external run repeated the unpruned global breadth-first traversal using the same fixed nauty version. It found 359,114 distinct marked terminal keys. Exact comparison against the union of the 12 witness windows found zero keys missing in either direction; the sorted TSV also matched the original SHA-256, `68ce377f800385dc11bb3642d19c6845d77e8ce138d95ab561d3ccee22a830cc`. The separately executed kit checker returned exit code zero and its [receipt](independent/terminal-check-receipt.txt) matches the producer's receipt byte for byte. See the [technical set-audit record](independent/terminal-set-audit.json).
+
+This checks the coverage of the partitioned traversal without relying on its canonical-parent pruning. It uses the same nauty canonicalizer and does not add a colouring result or a count of unmarked geometries. The private source archive has SHA-256 `e2dcd0e59aaef73188b51bba21b0d7c05199ca1e2d32984aa23e3b1d1598bf1c`; only technical results without host metadata are included here.
