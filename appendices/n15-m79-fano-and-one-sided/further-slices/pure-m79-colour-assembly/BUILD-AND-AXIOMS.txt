@@ -1,0 +1,30 @@
+✔ [1356/1364] Built EFLF3.Model (885ms)
+✔ [1572/1840] Built EFLF3.WeakCut.ColourMatrixV3 (1.2s)
+✔ [1983/2006] Built EFLF3.WeakCut.Model (481ms)
+✔ [1985/2006] Built EFLF3.WeakCut.Isolated (973ms)
+✔ [1987/2006] Built EFLF3.WeakCut.Pencil (1.0s)
+✔ [1989/2006] Built EFLF3.WeakCut.Z0D3Profiles (1.0s)
+✔ [1991/2006] Built EFLF3.WeakCut.OrbitCounts (1.2s)
+✔ [1993/2006] Built EFLF3.WeakCut.Z0D3Mean (888ms)
+✔ [1995/2006] Built EFLF3.WeakCut.Z0D3IGraph (1.0s)
+✔ [1997/2006] Built EFLF3.WeakCut.PencilBands (1.9s)
+✔ [1999/2006] Built EFLF3.WeakCut.Z0D3PairCuts (1.7s)
+✔ [2001/2006] Built EFLF3.WeakCut.PencilZTwo (1.7s)
+✔ [2003/2006] Built EFLF3.WeakCut.Z0D3Analytic (995ms)
+✔ [2005/2006] Built EFLF3.WeakCut.ColourAssembly (2.0s)
+Build completed successfully (2006 jobs).
+'EFLF3.WeakCut.Pack.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.Pack.tally' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.Pack.k_eq_h_sub_occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.Pack.exists_pairType' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.Pack.exists_cut_aawCount_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+EFLF3.WeakCut.Pack.exists_weak_cut_and_colour (P : Pack) (localClosures : LocalClosures) :
+  ∃ c, P.r c ≤ 2 ∧ EFLF3.Colourable15 P.complete
+'EFLF3.WeakCut.Pack.exists_weak_cut_and_colour' depends on axioms: [propext, Classical.choice, Quot.sound]
+EFLF3.WeakCut.Pack.exists_weak_cut_and_colour_of_coverage (P : Pack) (coverage : RegisteredCutCoverage)
+  (localClosures : RegisteredClosures) : ∃ c, P.r c ≤ 2 ∧ EFLF3.Colourable15 P.complete
+'EFLF3.WeakCut.Pack.exists_weak_cut_and_colour_of_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.Pack.row_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.Pack.r2_classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.Pack.r2_high_registered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.gap_counts' does not depend on any axioms

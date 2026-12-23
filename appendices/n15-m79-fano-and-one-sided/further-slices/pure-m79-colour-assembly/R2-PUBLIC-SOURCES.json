@@ -1,0 +1,92 @@
+{
+  "inventory_sha256": "dc3b57ec5ea6a7b7456370f1d2a0f97b1fc6817cabc08d988e3b6feb66afb0f1",
+  "public_pins": {
+    "h7k0": [],
+    "h7k1": [],
+    "h8k1": [],
+    "h8k2": [],
+    "h8k3": [],
+    "h8k4": [],
+    "h8k5": [],
+    "h8k6": [],
+    "h9k2": [
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/6a176b3ab0edd54de5bce722c633a9f02935119f/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-disjoint-aaw-h9h10/README.md",
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/9d079f24ac0c95125a421580156dd3fd6919fef4/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-intersecting-aaw-h9h10/README.md"
+    ],
+    "h9k3": [],
+    "h9k4": [],
+    "h9k5": [],
+    "h9k6": [],
+    "h10k3": [
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/6a176b3ab0edd54de5bce722c633a9f02935119f/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-disjoint-aaw-h9h10/README.md",
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/9d079f24ac0c95125a421580156dd3fd6919fef4/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-intersecting-aaw-h9h10/README.md"
+    ],
+    "h10k4": [],
+    "h10k5": [],
+    "h10k6": [],
+    "h10k7": [],
+    "h11k4": [
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/d4085deb9905cc9c3002bf15737dc7004bb35120/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k4/SCOPE.md",
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/6a176b3ab0edd54de5bce722c633a9f02935119f/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-disjoint-aaw-h9h10/README.md",
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/9d079f24ac0c95125a421580156dd3fd6919fef4/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-intersecting-aaw-h9h10/README.md"
+    ],
+    "h11k5": [
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/85200dd1cc2d490579102c27c01bf37075b81bac/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k5/VERIFICATION.md",
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/6a176b3ab0edd54de5bce722c633a9f02935119f/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-disjoint-aaw-h9h10/README.md",
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/9d079f24ac0c95125a421580156dd3fd6919fef4/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-intersecting-aaw-h9h10/README.md"
+    ],
+    "h11k6": [
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/a6412d2ea2fe400eefb1156634d41c7c532b04e0/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k6/SCOPE.md",
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/6a176b3ab0edd54de5bce722c633a9f02935119f/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-disjoint-aaw-h9h10/README.md",
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/9d079f24ac0c95125a421580156dd3fd6919fef4/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-intersecting-aaw-h9h10/README.md"
+    ],
+    "h11k7": [
+      "https://github.com/nicogarrr/erdos-19-efl-n15/blob/52e0a39798996a96b090a92101de72601745e681/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k7/SCOPE.md"
+    ],
+    "h11k8": []
+  },
+  "pin_verification": {
+    "https://github.com/nicogarrr/erdos-19-efl-n15/blob/52e0a39798996a96b090a92101de72601745e681/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k7/SCOPE.md": {
+      "commit_sha": "52e0a39798996a96b090a92101de72601745e681",
+      "path": "appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k7/SCOPE.md",
+      "blob_oid": "3a9ed71a95d9283fbe8b2d3b4f92dfa039e8c4bf",
+      "blob_sha256": "85280fe6af1da32d58ad3c619358a92dd375a7c19854aa4d51aef950474538a2",
+      "raw_url_verified": "https://raw.githubusercontent.com/nicogarrr/erdos-19-efl-n15/52e0a39798996a96b090a92101de72601745e681/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k7/SCOPE.md"
+    },
+    "https://github.com/nicogarrr/erdos-19-efl-n15/blob/6a176b3ab0edd54de5bce722c633a9f02935119f/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-disjoint-aaw-h9h10/README.md": {
+      "commit_sha": "6a176b3ab0edd54de5bce722c633a9f02935119f",
+      "path": "appendices/n15-m79-fano-and-one-sided/further-slices/local-two-disjoint-aaw-h9h10/README.md",
+      "blob_oid": "983795520897a581c5fddc04e7ab9b68fed86a37",
+      "blob_sha256": "c29a60a933b843c77d2ac3825c55962515c60e7fa7ff3fdef4b538d74ada4dad",
+      "raw_url_verified": "https://raw.githubusercontent.com/nicogarrr/erdos-19-efl-n15/6a176b3ab0edd54de5bce722c633a9f02935119f/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-disjoint-aaw-h9h10/README.md"
+    },
+    "https://github.com/nicogarrr/erdos-19-efl-n15/blob/85200dd1cc2d490579102c27c01bf37075b81bac/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k5/VERIFICATION.md": {
+      "commit_sha": "85200dd1cc2d490579102c27c01bf37075b81bac",
+      "path": "appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k5/VERIFICATION.md",
+      "blob_oid": "d4c6af7b7dff982911175cc24ca9914e7931f75e",
+      "blob_sha256": "52d320be6ef2396611b66634a208b905eecc58e29b383d13cf0818c0ac12d135",
+      "raw_url_verified": "https://raw.githubusercontent.com/nicogarrr/erdos-19-efl-n15/85200dd1cc2d490579102c27c01bf37075b81bac/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k5/VERIFICATION.md"
+    },
+    "https://github.com/nicogarrr/erdos-19-efl-n15/blob/9d079f24ac0c95125a421580156dd3fd6919fef4/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-intersecting-aaw-h9h10/README.md": {
+      "commit_sha": "9d079f24ac0c95125a421580156dd3fd6919fef4",
+      "path": "appendices/n15-m79-fano-and-one-sided/further-slices/local-two-intersecting-aaw-h9h10/README.md",
+      "blob_oid": "5e2ae7294cd53b55c5bd2afae49b6b92703d4be1",
+      "blob_sha256": "6e450b613f619a799d53248de268df6ff60526c4b6b8bee5e44b66036d65be73",
+      "raw_url_verified": "https://raw.githubusercontent.com/nicogarrr/erdos-19-efl-n15/9d079f24ac0c95125a421580156dd3fd6919fef4/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-intersecting-aaw-h9h10/README.md"
+    },
+    "https://github.com/nicogarrr/erdos-19-efl-n15/blob/a6412d2ea2fe400eefb1156634d41c7c532b04e0/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k6/SCOPE.md": {
+      "commit_sha": "a6412d2ea2fe400eefb1156634d41c7c532b04e0",
+      "path": "appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k6/SCOPE.md",
+      "blob_oid": "d9480a0986091deb380f95adb7fba4e97211c8d2",
+      "blob_sha256": "c92dd8a6b0c03925c8711803786246d95acf39b147db974a6e4cb46a2a5f3074",
+      "raw_url_verified": "https://raw.githubusercontent.com/nicogarrr/erdos-19-efl-n15/a6412d2ea2fe400eefb1156634d41c7c532b04e0/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k6/SCOPE.md"
+    },
+    "https://github.com/nicogarrr/erdos-19-efl-n15/blob/d4085deb9905cc9c3002bf15737dc7004bb35120/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k4/SCOPE.md": {
+      "commit_sha": "d4085deb9905cc9c3002bf15737dc7004bb35120",
+      "path": "appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k4/SCOPE.md",
+      "blob_oid": "ca6b60577059c1fb5b499df33d5f9d858fa15d9a",
+      "blob_sha256": "f8379043072cd352241399b81d64845b20347ceacc671afa793020b29133cf44",
+      "raw_url_verified": "https://raw.githubusercontent.com/nicogarrr/erdos-19-efl-n15/d4085deb9905cc9c3002bf15737dc7004bb35120/appendices/n15-m79-fano-and-one-sided/further-slices/local-two-aaw-h11k4/SCOPE.md"
+    }
+  }
+}
