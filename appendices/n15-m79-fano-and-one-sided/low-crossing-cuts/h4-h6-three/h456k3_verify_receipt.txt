@@ -1,0 +1,5 @@
+A 2221111 PASS 13 templates 8574 rooted orbits
+A 3211111 PASS 14 templates 8675 rooted orbits
+A 4111111 PASS 5 templates 910 rooted orbits
+A totals 18159
+W PASS {4: 45, 5: 13127, 6: 24247} 37419 colour witnesses

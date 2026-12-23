@@ -1,0 +1,4 @@
+    verify()
+  File "verify_h456_k3.py", line 42, in verify
+    else:assert len(seen)==comb(28-3*q,h)
+AssertionError

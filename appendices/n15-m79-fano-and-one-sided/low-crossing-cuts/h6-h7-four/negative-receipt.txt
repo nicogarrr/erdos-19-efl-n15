@@ -1,0 +1,4 @@
+    A();W()
+  File "verify_h67_k4.py", line 37, in A
+    assert not legal
+AssertionError

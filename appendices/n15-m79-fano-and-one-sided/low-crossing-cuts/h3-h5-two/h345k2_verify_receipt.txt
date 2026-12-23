@@ -1,0 +1,5 @@
+A (0, 0) PASS 78 rooted orbits
+A (2, 2) PASS 278 rooted orbits
+A (0, 2) PASS 301 rooted orbits
+A (2, 3) PASS 1014 rooted orbits
+W PASS {3: 260, 4: 5863, 5: 13127} 19250 colour witnesses

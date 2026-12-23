@@ -1,0 +1,5 @@
+A PASS (3, 2, 2, 1, 1, 1, 1) 37 templates 57727
+A PASS (3, 3, 1, 1, 1, 1, 1) 12 templates 8587
+A PASS (4, 2, 1, 1, 1, 1, 1) 15 templates 10010
+A totals 76324
+W PASS {6: 24191, 7: 37851} base colourings 6 repaired topologies
