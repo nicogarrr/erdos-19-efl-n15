@@ -1,0 +1,8 @@
+A (0, 0) PASS 78 rooted orbits
+A (2, 2) PASS 278 rooted orbits
+A (0, 1) PASS 88 rooted orbits
+A (0, 2) PASS 301 rooted orbits
+A (2, 3) PASS 1014 rooted orbits
+A extra-ninth (inside) PASS {0: 1, 1: 8, 2: 37, 3: 90, 4: 103, 5: 49, 6: 11, 7: 2}
+A extra-ninth (outside) PASS {0: 1, 1: 8, 2: 37, 3: 90, 4: 103, 5: 49, 6: 11, 7: 2}
+W PASS 58205 {0: 402, 1: 3994, 2: 16191, 3: 24845, 4: 12773} orbits 232736 base colourings 21 without a base colouring 1638 repaired row patterns

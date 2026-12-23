@@ -1,0 +1,9 @@
+q  labelled pure   pure orbits   marked orbits   conditional labelled
+0 1 1 56 376740
+1 56 1 196 53130
+2 1120 2 383 14630
+3 10080 4 361 3876
+4 42840 6 178 720
+5 84000 7 41 91
+6 70560 6 6 6
+PASS 1221 literal rainbow colourings and full orbit coverage

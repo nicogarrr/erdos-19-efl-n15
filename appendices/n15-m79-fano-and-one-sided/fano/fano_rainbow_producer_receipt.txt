@@ -1,0 +1,7 @@
+0 pure-packs=1 marked-orbits=56 conditional-labelled=376740 fail=0
+1 pure-packs=1 marked-orbits=196 conditional-labelled=53130 fail=0
+2 pure-packs=2 marked-orbits=383 conditional-labelled=14630 fail=0
+3 pure-packs=4 marked-orbits=361 conditional-labelled=3876 fail=0
+4 pure-packs=6 marked-orbits=178 conditional-labelled=720 fail=0
+5 pure-packs=7 marked-orbits=41 conditional-labelled=91 fail=0
+6 pure-packs=6 marked-orbits=6 conditional-labelled=6 fail=0

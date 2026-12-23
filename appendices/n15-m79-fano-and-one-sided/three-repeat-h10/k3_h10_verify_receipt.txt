@@ -1,0 +1,5 @@
+A 2221111 PASS 13 templates 8574 rooted orbits
+A 3211111 PASS 14 templates 8675 rooted orbits
+A 4111111 PASS 5 templates 910 rooted orbits
+A totals 18159
+W PASS 52346 {0: 663, 1: 6088, 2: 20750, 3: 24845} orbits 329707 base witnesses 7 no-base colouring records 2240 repairs

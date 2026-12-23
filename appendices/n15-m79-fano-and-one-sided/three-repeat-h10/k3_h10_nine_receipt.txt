@@ -1,0 +1,11 @@
+0 h=10 pure-packs=1 marked-orbits=663 conditional-labelled=13123110 repaired=0 fail=0
+UNRESOLVED 1 10 1 6393048 320
+1 h=10 pure-packs=1 marked-orbits=6088 conditional-labelled=3268760 repaired=0 fail=1
+UNRESOLVED 2 10 20 25572116 320
+UNRESOLVED 2 10 1536 6389982 320
+2 h=10 pure-packs=2 marked-orbits=20750 conditional-labelled=1293292 repaired=0 fail=2
+UNRESOLVED 3 10 1050752 51143088 320
+UNRESOLVED 3 10 1050880 51143016 320
+UNRESOLVED 3 10 34362359808 144511268 320
+UNRESOLVED 3 10 34362359808 51118584 320
+3 h=10 pure-packs=4 marked-orbits=24845 conditional-labelled=369512 repaired=0 fail=4
