@@ -1,0 +1,1 @@
+PASS literal t=3 q=10 shards=23 orbits=2208399 pair_owners=231881895 colour_incidences=234090294
