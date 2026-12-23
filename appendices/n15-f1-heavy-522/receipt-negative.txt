@@ -1,0 +1,11 @@
+Banco 5544, sin suplemento. Alcance completo por tramos.
+[0,1) 1 945 1 0
+[1,150) 149 14252 1565 2
+[150,431) 281 9462 3799 9
+[431,800) 369 6992 4494 5
+[800,1350) 550 8194 6218 6
+[1350,2000) 650 4110 3462 8
+[2000,4919) 2919 10473 8850 17
+ALL 4919 54428 28389 47
+Columnas: núcleos, grupos iniciales, representantes, huecos.
+El tramo [150,431) se certifica por las 281 líneas TRACE ya completadas en una ejecución interrumpida al pasar al siguiente núcleo; no se cuenta el núcleo interrumpido.
