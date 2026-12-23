@@ -1,0 +1,60 @@
+from itertools import combinations
+
+E=[sum(1<<i for i in s) for s in combinations(range(7),2)]
+T=[sum(1<<i for i in s) for s in combinations(range(7),3) if not {0,1}<=set(s)]
+OWN=[sum(1<<i for i,e in enumerate(E) if t&e==e) for t in T]
+
+def packings(k,j=0,owned=0,state=()):
+    if not k:
+        yield state,owned
+        return
+    for i in range(j,len(T)-k+1):
+        if not (OWN[i]&owned):
+            yield from packings(k-1,i+1,owned|OWN[i],state+(i,))
+
+def solve(L,active_double,merges):
+    C=[-1]*len(L);use=[0]*7;j=2
+    for v in (1,2,3,4,5,6):
+        times=1+(v in active_double)
+        for k,M in enumerate(merges):
+            if v in M:use[v]|=1<<k;times-=1
+        assert times>=0
+        for _ in range(times):use[v]|=1<<j;j+=1
+    assert j==7
+    V=[tuple(i for i in range(7) if b>>i&1) for b in L]
+    B=[tuple(j for j,e in enumerate(L) if j!=i and b&e) for i,b in enumerate(L)]
+    def flip(i,bit):
+        for v in V[i]:use[v]^=bit
+    def go(left):
+        if not left:return True
+        select=-1; hi=-1; F=0
+        for i,c in enumerate(C):
+            if c>=0:continue
+            f=0
+            for v in V[i]:f|=use[v]
+            if f==255:return False
+            x=32*f.bit_count()+len(B[i]);
+            if x>hi:hi=x;select=i;F=f
+        av=255^F
+        while av:
+            bit=av&-av; av^=bit; C[select]=bit.bit_length()-1; flip(select,bit)
+            if go(left-1):return True
+            C[select]=-1;flip(select,bit)
+        return False
+    assert L[0]==3
+    C[0]=7;flip(0,128)
+    return ''.join(map(str,C)) if go(len(L)-1) else '-'
+
+if __name__=='__main__':
+ for high,roots in [(0,(3,4,5)),(1,(1,3,4))]:
+    pairs=list(combinations((1,3,4,5,6),2))
+    for i,p in enumerate(pairs):
+     for q in pairs[i:]:
+      if any(v not in roots for v in set(p)&set(q)):continue
+      n=f=0
+      for P,own in packings(3):
+        L=[3]+[T[i] for i in P]+[a for i,a in enumerate(E) if i and not own>>i&1]
+        c=solve(L,roots,(p,q));f+=c=='-';n+=1
+        print(high,*p,*q,sum(1<<i for i in P),c)
+      import sys
+      print(high,*p,*q,n,f,file=sys.stderr)
