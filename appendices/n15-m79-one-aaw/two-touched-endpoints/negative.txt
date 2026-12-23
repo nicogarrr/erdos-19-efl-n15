@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/m79-audit/near_bridge/verify_controls.py", line 43, in <module>
+    main()
+  File "/workspace/m79-audit/near_bridge/verify_controls.py", line 26, in main
+    assert len(set(flat))==len(flat) and set(m)<=G and not M&set(flat)
+AssertionError

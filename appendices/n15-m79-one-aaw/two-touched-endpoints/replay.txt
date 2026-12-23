@@ -1,0 +1,2 @@
+PASS z0-no-cut z 0 79 literal lines; exactly one AAW in the minimizing cut; bridge witness with 5 matching edges
+PASS z1-no-cut z 1 79 literal lines; exactly one AAW in the minimizing cut; bridge witness with 5 matching edges
