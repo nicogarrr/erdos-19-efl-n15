@@ -1,0 +1,5 @@
+# F1 (5,4,4,4,3): cinco filas pesadas, una completa
+
+Mismo modelo y certificado que `(5,4,4,4,4)`: cuatro matchings genuinos en las cuatro filas activas, sin Hall residual. Se enumera el representante de la fila de cinco bajo un subgrupo comprobado del estabilizador; el rol de tamaño 3 se distingue del de tamaño 4, y entre las tres filas de tamaño 4 se usan claves de órbita mínimas bajo estabilizadores sucesivos (reducción local por estabilizador de b). Toda coloración se transporta completa; el banco no es invariante. Catálogo de 4.919 núcleos y 50.380 mapas, verificados por `f1_isolated_verify.py`; `verify_bank.py` valida cada variante del banco final de forma independiente (309.936+ variantes con extensión de rango cuatro) y los automorfismos.
+
+`bash replay.sh` verifica el banco (SHA fcb49bfa…a3a9) y recorre todo el dominio; los núcleos densos 11, 12, 32, 41, 51 y 162 se parten en ventanas disjuntas y exhaustivas del índice del representante completo. Resultado esperado: 4.919 núcleos, 54.175 grupos completos, 28.201 representantes, 163.561.385 pasos de pares, 4.550.526.669 de ternas, 5.003 llamadas exactas, 0 fallos. No es un censo de espacios.
