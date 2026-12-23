@@ -1,0 +1,7 @@
+'EFLF3.WeakCut.R2GapPilotPack.h3k0_indices_pinned' depends on axioms: [propext, Classical.choice]
+'EFLF3.WeakCut.R2GapPilotPack.h3k0_all_shores_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h3k0_aCommon_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h3k0_wCommon_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h3k0_disjoint_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h3k0_weak_repeated_hue_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EFLF3.WeakCut.R2GapPilotPack.h3k0_incident_mutation_fails' does not depend on any axioms
