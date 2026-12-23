@@ -1,0 +1,11 @@
+0 h=8 pure-packs=1 marked-orbits=221 conditional-labelled=3108105 repaired=0 fail=0
+0 h=9 pure-packs=1 marked-orbits=402 conditional-labelled=6906900 repaired=0 fail=0
+1 h=8 pure-packs=1 marked-orbits=2277 conditional-labelled=1081575 repaired=0 fail=0
+1 h=9 pure-packs=1 marked-orbits=3994 conditional-labelled=2042975 repaired=0 fail=0
+2 h=8 pure-packs=2 marked-orbits=10692 conditional-labelled=639540 repaired=0 fail=0
+2 h=9 pure-packs=2 marked-orbits=16191 conditional-labelled=994840 repaired=0 fail=0
+3 h=8 pure-packs=4 marked-orbits=20443 conditional-labelled=302328 repaired=0 fail=0
+3 h=9 pure-packs=4 marked-orbits=24845 conditional-labelled=369512 repaired=0 fail=0
+4 h=8 pure-packs=6 marked-orbits=14326 conditional-labelled=77220 repaired=0 fail=0
+4 h=9 pure-packs=6 marked-orbits=12773 conditional-labelled=68640 repaired=0 fail=0
+5 h=8 pure-packs=7 marked-orbits=2859 conditional-labelled=9009 repaired=0 fail=0

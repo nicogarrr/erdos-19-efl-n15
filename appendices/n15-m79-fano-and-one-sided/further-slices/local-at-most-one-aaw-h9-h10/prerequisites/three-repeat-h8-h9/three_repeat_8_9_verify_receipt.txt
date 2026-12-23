@@ -1,0 +1,7 @@
+A 2221111 PASS 13 templates 8574 rooted orbits
+A 3211111 PASS 14 templates 8675 rooted orbits
+A 4111111 PASS 5 templates 910 rooted orbits
+A totals 18159
+W 8 PASS 50818 316593 521
+W 9 PASS 58205 368776 90
+W totals 109023 685369 611

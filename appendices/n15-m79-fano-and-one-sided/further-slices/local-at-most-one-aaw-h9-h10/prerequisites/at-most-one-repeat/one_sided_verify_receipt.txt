@@ -1,0 +1,14 @@
+A unmerged PASS {0: 1, 1: 2, 2: 5, 3: 8, 4: 8, 5: 5, 6: 2, 7: 1}
+A merged root inside PASS {0: 1, 1: 8, 2: 37, 3: 90, 4: 103, 5: 49, 6: 11, 7: 2}
+A merged root outside PASS {0: 1, 1: 8, 2: 37, 3: 90, 4: 103, 5: 49, 6: 11, 7: 2}
+q  pure orbits  marked orbits  repaired orbits
+0 1 392 6
+1 1 4113 66
+2 2 20984 369
+3 4 46925 916
+4 6 44164 826
+5 7 15822 235
+6 6 2113 13
+7 4 136 0
+8 1 5 0
+W PASS 134654 orbits 137085 witnesses
