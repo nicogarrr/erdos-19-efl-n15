@@ -1,0 +1,3 @@
+>A /tmp/m79-nauty/pkg/usr/bin/nauty-genbg n=15+13 e=39:39 d=1:3 D=3:3 Z1 class=10/64
+>Z 274451 graphs generated in 11.36 sec
+seen=274451 checked=274451 min0=274284 min1=167
