@@ -1,0 +1,1 @@
+PASS receipt metadata only: 221 + 83 complete windows; 4137860 orbits, 434475300 pairs, 426199580 point-colour incidences

@@ -1,0 +1,7 @@
+# F1 with one quintet, four triples and ten quadruples
+
+Every 15-point finite linear space with one quintet, four triples, ten quadruples and all other lines of size two admits a proper line colouring with at most 15 colours. This covers all **4,137,860** isomorphism classes in the profile: 4,137,839 at `z=0` and 21 at `z=1`, where `z` counts the points on no line of size at least three. The two frozen-v31 keys are `038/00/4.10.1.0.0.0.0.0.0.0.0.0.0` and `038/01/4.10.1.0.0.0.0.0.0.0.0.0.0`. No other profile is claimed here.
+
+The [proof package](README.md) gives the exact scope, completeness argument and data hashes. The [independent audit](auditor-G-independent-replay-receipt.md) regenerated the entire domain with a separate enumeration, matched all 221 coverage windows, regenerated all 83 witness windows, and independently checked every witness. It checked 434,475,300 pair owners and 426,199,580 point-colour incidences with no failures.
+
+The [replay instructions](REPLAY.md) explain both verification paths. The raw target TSVs are regenerated, not included. Use the [pinned exact parent](https://raw.githubusercontent.com/nicogarrr/erdos-19-efl-n15/2592673c4e9feb38401a349cadd10708168d8c9b/appendices/n15-f1-three-triples-q10/README.md), reassemble its six parts, and keep the original order. `sha256sum -c SHA256SUMS` checks the unedited evidence package before running the replay. The small receipt cross-check verifies metadata only; it is not a substitute for replaying the geometry and colour tests.

@@ -1,0 +1,13 @@
+285c51f0f5ed46ab5dc8df56cd8582294b4405642a1ea67677bb02075e202486  ./README.md
+1835d43d4ce11070c26b0f9786d4cd740b85cd4c4a999a31265e4f63f9f57c19  ./REPLAY.md
+b3d442ac7019c67921c17116890f75b4ecffaafda34bb4ef1c223525b0036377  ./auditor-G-independent-replay-receipt.md
+a3f213c9ed21742571800fa1178a95382135dcde610f57544064404cf4ee5e82  ./auditor-G-sources/audit_cover.cpp
+a41d482d732fe5cadbbae0d52198d200b2162a2c885bb90b295685ae0a454cfa  ./auditor-G-sources/literal.cpp
+f0c9f5a3bbd090af9e715af16e55a0cd43a51e32c08d657cfeec6d8f8629c4a9  ./auditor-G-sources/literals.py
+f04711be2b4705e2b723976354c17910d9caa4e53d17fbeedcd21a963d613047  ./auditor-G-sources/merge.cpp
+905d12479e84f5eff4cc208af2594f66da6da4ea9359a01d7befd803f9572025  ./auditor-G-sources/reproduce.py
+822080c477131b0c7282dfa21790a8ff28d5dc910321e865df13bfef1f63c79b  ./auditor-G-sources/windows.py
+0f4f563088a601063c48a2f1f1f699b6911eeb641976d35e899661dd78162687  ./f1-q10-t4-audit-receipts.tar.gz
+08f8cb3a2970dc5b8bd65332d4f7f92d63d576bd04f1049ec0ade0df9e4a1b6a  ./f1-q10-t4-oracle-private.tar.xz
+89d01a9a88c8c83878837034407a87dd588b5ce43786ca2100c69e79ee57b167  ./receipt-crosscheck.txt
+04fa46965123ef068aa7b070da9b420b9a4e67d9ad543090f52587518123e6ce  ./verify_claim_receipts.py
