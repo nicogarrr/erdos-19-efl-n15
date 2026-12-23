@@ -1,0 +1,6 @@
+Delta=6 count=382033
+Delta=7 count=91
+PASS 382124
+REJECT triple colour conflict
+REJECT truncated matching
+REJECT trailing bytes

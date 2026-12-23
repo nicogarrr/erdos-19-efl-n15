@@ -1,0 +1,8 @@
+Traces depth=1 extensions=60 orbits=1 seconds=0.000178027
+Traces depth=2 extensions=41 orbits=3 seconds=0.000156371
+Traces depth=3 extensions=432 orbits=26 seconds=0.00134702
+Traces depth=4 extensions=3210 orbits=547 seconds=0.0108107
+Traces depth=5 extensions=57318 orbits=11009 seconds=0.188295
+Traces depth=6 extensions=539045 orbits=468594 seconds=1.96135
+Traces depth=7 extensions=15568727 orbits=7226393 seconds=57.4967
+Exact equality after independently canonicalizing 7226393 ordered-root representatives
