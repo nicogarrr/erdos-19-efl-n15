@@ -1,0 +1,7 @@
+source w-portfolio.jsonl SHA256 72b9170df85bca704430247b216d5f7a781bad142e851138f7e92e0fa4500541
+q=1 exact source rows: 1
+q=1 canonical WWW triple: (0,1,2)
+q=1 lines per palette: 26 (1 WWW + 25 genuine W pairs)
+q=1 labelled geometries by W permutations: 56
+q=1 proper palettes checked: 14
+q=1 coverage and incidence failures: 0
