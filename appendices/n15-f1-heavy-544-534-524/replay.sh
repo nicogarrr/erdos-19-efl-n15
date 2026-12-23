@@ -1,6 +1,12 @@
 #!/usr/bin/env bash
 set -euo pipefail
+if (( $# < 1 || $# > 2 )); then
+  printf 'Usage: bash replay.sh bank-5533.txt [new-bank-524-path]\n' >&2
+  exit 2
+fi
 here=$(cd -- "$(dirname -- "$0")" && pwd)
+output=
+if (( $# == 2 )); then output=$(realpath -m -- "$2"); fi
 work=$(mktemp -d)
 trap 'rm -rf -- "$work"' EXIT
 export PYTHONDONTWRITEBYTECODE=1
@@ -23,6 +29,10 @@ python3 f1_verify_534_extra_v1.py < bank-544-v2.txt > bank-534.txt
 check 3544fe1b5226b5f0d31c88057239c9e6211320dd747c7ae1b5fb8153e9146af2 bank-534.txt
 python3 f1_verify_524_extra_v1.py < bank-534.txt > bank-524.txt
 check 54c1a3e71bd469746794928eaf8693a26a220ed699a4c0b8f5a98ded38951f90 bank-524.txt
+if [[ -n $output ]]; then
+  (set -o noclobber; cat bank-524.txt > "$output")
+  exit 0
+fi
 for k in 544 534 524; do
   "${CXX:-g++}" -O3 -Wall -Wextra -std=c++17 "f1_$k.cpp" -o "f1-$k"
 done
