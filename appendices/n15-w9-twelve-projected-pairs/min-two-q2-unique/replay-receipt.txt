@@ -1,0 +1,3 @@
+disjoint quadruples: [((3, 0), 24)]
+intersecting quadruples: [((1, 0), 84), ((2, 1), 180), ((2, 2), 396), ((2, 3), 144), ((2, 4), 18)]
+controls: 406 Hall profiles; witness accepts all pairs and rejects a missing or duplicated block
