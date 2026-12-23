@@ -1,0 +1,102 @@
+README.md: OK
+domain-provenance.md: OK
+counts.tsv: OK
+shapes.txt: OK
+geometry.SHA256: OK
+witnesses.SHA256: OK
+geometry.tar.xz: OK
+z1d6-r2-witnesses.zip: OK
+find-r2-z1d6.cpp: OK
+verify.cpp: OK
+verify_topologies.py: OK
+pilot_marked.cpp: OK
+recount_marked.cpp: OK
+replay.sh: OK
+regenerate-geometry.sh: OK
+m79-u1-P1.tsv: OK
+m79-u2-C2.tsv: OK
+m79-u2-P1P1.tsv: OK
+m79-u2-P2.tsv: OK
+m79-u3-C2P1.tsv: OK
+m79-u3-C3.tsv: OK
+m79-u3-P1P1P1.tsv: OK
+m79-u3-P1P2.tsv: OK
+m79-u3-P3.tsv: OK
+m79-u4-C2C2.tsv: OK
+m79-u4-C2P1P1.tsv: OK
+m79-u4-C2P2.tsv: OK
+m79-u4-C3P1.tsv: OK
+m79-u4-C4.tsv: OK
+m79-u4-P1P3.tsv: OK
+m79-u4-P2P2.tsv: OK
+m79-u4-P4.tsv: OK
+m79-u5-C2C2P1.tsv: OK
+m79-u5-C2C3.tsv: OK
+m79-u5-C2P3.tsv: OK
+m79-u5-C3P2.tsv: OK
+m79-u5-C4P1.tsv: OK
+m79-u5-C5.tsv: OK
+m79-u5-P5.tsv: OK
+m79-u6-C2C2C2.tsv: OK
+m79-u6-C2C4.tsv: OK
+m79-u6-C3C3.tsv: OK
+m79-u6-C6.tsv: OK
+wit-C2.txt: OK
+wit-C2C2.txt: OK
+wit-C2C2C2.txt: OK
+wit-C2C2P1.txt: OK
+wit-C2C3.txt: OK
+wit-C2C4.txt: OK
+wit-C2P1.txt: OK
+wit-C2P1P1.txt: OK
+wit-C2P2.txt: OK
+wit-C2P3.txt: OK
+wit-C3.txt: OK
+wit-C3C3.txt: OK
+wit-C3P1.txt: OK
+wit-C3P2.txt: OK
+wit-C4.txt: OK
+wit-C4P1.txt: OK
+wit-C5.txt: OK
+wit-C6.txt: OK
+wit-P1.txt: OK
+wit-P1P1.txt: OK
+wit-P1P1P1.txt: OK
+wit-P1P2.txt: OK
+wit-P1P3.txt: OK
+wit-P2.txt: OK
+wit-P2P2.txt: OK
+wit-P3.txt: OK
+wit-P4.txt: OK
+wit-P5.txt: OK
+verified all 28 alternating-component multisets
+1 P1 OK 1902706 cuts with r=2, h>=8
+2 C2 OK 69007 cuts with r=2, h>=8
+2 P2 OK 1074459 cuts with r=2, h>=8
+2 P1P1 OK 1588306 cuts with r=2, h>=8
+3 C3 OK 20736 cuts with r=2, h>=8
+3 P3 OK 353640 cuts with r=2, h>=8
+3 C2P1 OK 89743 cuts with r=2, h>=8
+3 P1P2 OK 685995 cuts with r=2, h>=8
+3 P1P1P1 OK 112372 cuts with r=2, h>=8
+4 C4 OK 3957 cuts with r=2, h>=8
+4 P4 OK 57229 cuts with r=2, h>=8
+4 C2C2 OK 1101 cuts with r=2, h>=8
+4 C2P2 OK 14847 cuts with r=2, h>=8
+4 C3P1 OK 9694 cuts with r=2, h>=8
+4 P1P3 OK 54208 cuts with r=2, h>=8
+4 P2P2 OK 26979 cuts with r=2, h>=8
+4 C2P1P1 OK 7125 cuts with r=2, h>=8
+5 C5 OK 384 cuts with r=2, h>=8
+5 P5 OK 3088 cuts with r=2, h>=8
+5 C2C3 OK 197 cuts with r=2, h>=8
+5 C2P3 OK 894 cuts with r=2, h>=8
+5 C3P2 OK 546 cuts with r=2, h>=8
+5 C4P1 OK 437 cuts with r=2, h>=8
+5 C2C2P1 OK 157 cuts with r=2, h>=8
+6 C6 OK 10 cuts with r=2, h>=8
+6 C2C4 OK 7 cuts with r=2, h>=8
+6 C3C3 OK 3 cuts with r=2, h>=8
+6 C2C2C2 OK 2 cuts with r=2, h>=8
+row 1: invalid shore mask
+OK 6077829 rooted rows in 28 domains

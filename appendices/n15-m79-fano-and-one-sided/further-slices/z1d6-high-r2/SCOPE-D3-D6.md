@@ -1,0 +1,8 @@
+# Erdős #19: high two-AAW cuts with one off-support point at maximum degree three or six
+
+Let a 15-point finite linear space have exactly 13 triples and no larger line. Suppose exactly one point is not on a triple and the largest number of triples through a point is either three or six. Then there is a 7|8 partition `A|W` with exactly two triples having two points in `A`, and at least eight triples having one point in `A`. This is a cut-existence claim. It does not cover maximum triple degree four or five.
+
+- **Maximum degree three:** the [pinned proof and replay](https://github.com/nicogarrr/erdos-19-efl-n15/blob/448f18819c0aae6afa9385f625d1f6e7e3b382b2/appendices/n15-m79-fano-and-one-sided/further-slices/z1d3-high-r2/README.md) give 729,322 cuts, one per class in the exhaustive ordered incidence census. The separate domain replay and literal witness verifier have distinct roles.
+- **Maximum degree six:** the [proof and replay here](README.md) give 6,077,829 cuts in 28 rooted geometry streams, one per marked representative. A degree-six point is distinguished in this census. A geometry can occur under more than one marking, so this is not an unmarked count. Every target geometry can be marked, and the witness transports through relabelling.
+
+Both literal verifiers check the displayed cut counts from the triples and reject a deliberately invalid witness. The separate [registration lemma](https://raw.githubusercontent.com/nicogarrr/erdos-19-efl-n15/4d87811f674125a3c71b9b2605783dcb35f50075/appendices/n15-m79-fano-and-one-sided/further-slices/pure-m79-colour-assembly/lean/EFLF3/WeakCut/ColourAssembly.lean), `Pack.r2_high_registered`, places these cuts in the pinned registered-cut predicate.
