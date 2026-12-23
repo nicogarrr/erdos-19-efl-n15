@@ -1,0 +1,27 @@
+# EFL(15), one quintet: small long-line families
+
+Private producer evidence. These certificates concern finite linear spaces on 15 points with exactly one quintet, no larger line, t triples and q quadruples. A proper line colouring has different colours on any two intersecting lines. No claim is made about the remaining F1 families or a solution of Erdős #19.
+
+Let z be the number of points on no long line. There are `m = 96 - 2t - 5q` lines. Every profile with at most six long lines and m < 84 is checked for **all z** by `r6-witnesses.tsv`. The nine profiles `(t,q)` are `(0,3), (0,4), (0,5), (1,3), (1,4), (2,2), (2,3), (3,2), (4,1)`. The other profiles with at most six long lines have m ≥ 84, so Proposition 9 and Theorem 14 of [Kirchweger, Peitl and Szeider](https://drops.dagstuhl.de/storage/00lipics/lipics-vol271-sat2023/LIPIcs.SAT.2023.13/LIPIcs.SAT.2023.13.pdf) apply: an ordinary 15-point counterexample with m ≥ 84 would yield a reduced one with m′ ≥ m, and the entire reduced band [84,105] was checked. The file `r7-t5q1-witnesses.tsv` is a separate certificate for `(t,q)=(5,1)`, all z. It does not cover the other seven-long-line profiles.
+
+## Why the enumeration covers the declared cases
+
+Label the long lines in order `(5, 4^q, 3^t)`. Encode a shared point by the bitmask of its incident long lines. A family of masks is feasible exactly when each unordered line-label pair occurs in at most one mask, each line appears in at most its size many masks, and constructing the long-line support takes no more than 15 points. The construction takes one point for each mask and adds enough private points to fill each line. Thus its support has size `5+4q+3t - sum(popcount(mask)-1)`, and completing to order 15 uses exactly z exterior points. Fill every point pair not owned by a long line by a pair line. Conversely the shared points of any target space give a feasible family and reconstruct it up to point relabelling. Only permutations of same-size line labels can change its signature under an isomorphism, and every such signature permutation gives an isomorphic reconstruction. Therefore the canonical signature is the lexicographic minimum of its sorted-mask orbit under `S_q × S_t`.
+
+The producer `domain.py` chooses signatures with at least three labels first, then selects a subset of still available pairs as the two-label signatures. Pruning uses a support bound (each prospective pair contributes one; any prospective larger mask contributes no more than the still-available pairs it uses). The checker `verify.py` does not import the producer. It reconstructs each witness from its signature, checks all 105 pair owners and colour incidence, expands its orbit, and independently enumerates every labelled signature by branching on the least unresolved line pair: skip it, or use its unique owner signature and resolve all pairs in that signature together. In each branch it enforces the incidence capacity of each long line; a signature increment is at most the number of line pairs it resolves. It requires exact equality of the expanded witness orbits and this independently enumerated domain, with no duplicate or extra witness classes.
+
+A witness row contains `t q z mask.mask... colour-string`. A dash encodes the empty signature. Points are numbered first by ascending shared-point mask, then by private points added in ascending line order, then by unused exterior points. The colour string lists long lines in label order, then residual pair lines in lexicographic order. Colours are `a` to `o`.
+
+## Replay
+
+Requires standard Python 3.10 or newer (no packages). Do not use `-O`; the verifier exits if assertions are disabled. The verification is independent of the C++ search and does not require any executable supplied with the archive.
+
+```sh
+sha256sum -c SHA256SUMS
+python3 verify.py --limit 6 r6-witnesses.tsv
+python3 verify.py --profile 5 1 r7-t5q1-witnesses.tsv
+```
+
+The last command took about 63 seconds on the production machine. The checker rejected both a mutation giving a shared colour to two incident lines and a run with assertions disabled. The separate published v0.13 package already covered 5,592 orbits for `(2,3,z=0/1)`; the small-family check reproduces the geometry counts of those cells and provides independently generated colours. It adds 18,797 orbits outside that earlier exact predicate. The seven-line slice adds 57,053 orbits outside it. In the supplied frozen-v31 crosswalk, the new certificates account for six additional listed keys out of 374 screened F1 keys: m=71,74,76 at z=0 and z=1. The two m=77 keys overlap the public v0.13 result; the seven-line `(5,1)` profile is outside the supplied crosswalk. The crosswalk is not an exhaustive list of unresolved spaces or a percentage calculation.
+
+To regenerate producer colours (not necessary to verify): compile `colour.cpp` with `g++ -O3 -std=c++17 colour.cpp -o colour`; run `python3 domain.py --limit 6 --input /tmp/r6.in > /tmp/r6.domain`, then `./colour </tmp/r6.in >/tmp/r6.colours`, then `paste /tmp/r6.domain /tmp/r6.colours >/tmp/r6-witnesses.tsv`. For the other file substitute `--profile 5 1`. `colour.cpp` is adapted from the public [v0.13 F1 data package](https://github.com/nicogarrr/erdos-19-efl-n15/blob/3192570ed1f6666321bf3acc694e447b31b8aa55/appendices/n15-v013/finite/f1-m77-orbits-and-witnesses.zip); the independent checker does not assume that any heuristic is complete. This work used public repo HEAD `40cc4556dffb614424bf3be5d169d00de42425f2`.
