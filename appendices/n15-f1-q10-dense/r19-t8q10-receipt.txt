@@ -1,0 +1,1 @@
+PASS t=8 q=10 parents=5021 packs=79773 orbits={0: 69147} pair_owners=7260435 colour_incidences=6292377

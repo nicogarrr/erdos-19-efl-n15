@@ -1,0 +1,1 @@
+PASS t=11 q=10 parents=5021 packs=0 orbits={} pair_owners=0 colour_incidences=0
