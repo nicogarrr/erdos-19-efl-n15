@@ -1,0 +1,18 @@
+c finished parsing, read 40985078 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 10686 of 23129 clauses in core                            
+
+c 194911 of 198251 lemmas in core using 22709125 resolution steps
+
+c 0 RAT lemmas in core; 17473 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 12.522 seconds
+c parsed a formula with 9484 variables and 23129 clauses
+c VERIFIED
+c allocated 1024 526905 94840
+c Added clauses = 218040.  Deleted clauses = 217788.  Max live clauses = 23129
+c verification time = 2.20 secs
