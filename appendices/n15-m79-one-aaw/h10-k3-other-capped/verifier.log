@@ -1,0 +1,7 @@
+A literal witnesses {'321': 32890, '411': 624} ninth-colour repairs 8
+W q 0 orbits 663 labelled 13123110
+W q 1 orbits 6088 labelled 3268760
+W roots by profile and palette {(321, 8): 53930, (321, 9): 78, (411, 9): 5304} witnesses {(321, 8): 1072730, (321, 9): 1560, (411, 9): 84951}
+W nine-palette roots by profile and required reserve count {(321, 0): 61, (321, 1): 17, (411, 0): 4253, (411, 1): 959, (411, 2): 87, (411, 3): 5}
+Literal z0 control: the single eligible h=10 cut of these profiles verified.
+PASS: h=10, k=3, row multisets 3211111 and 4111111, local load cap.
