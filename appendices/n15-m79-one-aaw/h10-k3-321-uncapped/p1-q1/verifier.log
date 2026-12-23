@@ -1,0 +1,5 @@
+A literal witnesses by triple-row-at-AAW flag {False: 1600, True: 1080}
+W q 1 orbits 6088 labelled 3268760
+W roots 48704 validated witnesses 611963 roots by required reserve count {0: 38268, 1: 9850, 2: 576, 3: 10}
+Literal z0 control: unique qualifying cut (1, 6, 7, 10, 11, 13, 14)
+PASS: h=10, 3211111, p_A/q_W=1/1, triple row has no pure AAA.
