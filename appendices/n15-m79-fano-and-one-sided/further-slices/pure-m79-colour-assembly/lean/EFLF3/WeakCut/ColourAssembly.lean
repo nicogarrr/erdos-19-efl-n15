@@ -2,6 +2,7 @@ module
 
 public import EFLF3.Model
 public import EFLF3.WeakCut.ColourMatrixV3
+public import EFLF3.WeakCut.ColourBandsR1
 public import EFLF3.WeakCut.Z0D3Analytic
 
 @[expose] public section
@@ -396,6 +397,59 @@ theorem Pack.r2_high_registered (P : Pack) (c : Cut) (hr : P.r c = 2)
     have he := hgcut.2.1
     omega
 
+/-- A full r=1 block applies to a given cut. Extra endpoint conditions in
+    component proofs are not assumptions of the two full h=7 blocks. -/
+def R1Band.Applies (b : R1Band) (P : Pack) (c : Cut) : Prop :=
+  let d := b.parameters
+  P.r c = 1 ∧ P.h c = d.h ∧ P.k c = d.k ∧ P.p c + P.q c = d.pureSum ∧
+  (P.p c, P.q c) ∈ d.allocations ∧
+  (c.A.filter (fun a => P.row c a = 0)).card = d.emptyRows ∧
+  (∃ xs ∈ d.rowProfiles, P.hasRows c xs)
+
+def R1Band.Closure (b : R1Band) : Prop :=
+  ∀ (P : Pack) (c : Cut), b.Applies P c → EFLF3.Colourable15 P.complete
+
+private def oneBandMatches (b : R1Band) (xs : List ℕ) : Prop :=
+  let d := b.parameters
+  d.h = xs.sum ∧ d.k = xs.sum - (7 - xs.count 0) ∧
+  d.pureSum = 12 - xs.sum ∧ d.emptyRows = xs.count 0 ∧
+  d.allocations = (List.range (13 - xs.sum)).map (fun p => (p, 12 - xs.sum - p)) ∧
+  xs ∈ d.rowProfiles
+
+private instance (b : R1Band) (xs : List ℕ) : Decidable (oneBandMatches b xs) := by
+  unfold oneBandMatches
+  infer_instance
+
+private def checkH7One (xs : List ℕ) : Bool :=
+  if xs.sum = 7 ∧ xs.sum - (7 - xs.count 0) ≤ 1 then
+    R1Band.all.any (fun b => decide (oneBandMatches b xs)) else true
+
+private theorem oneH7ProfilesChecked : (descendingProfiles 7 4).all checkH7One = true := by
+  decide +kernel
+
+/-- Both full r=1 h=7 bands are dispatched by the kernel, not residual.
+    The endpoint case split used to prove colourability is internal to the
+    local hypotheses, not a condition of this geometric classification. -/
+theorem Pack.r1_h7_classify (P : Pack) (c : Cut) (hr : P.r c = 1)
+    (hh : P.h c = 7) (hk₀ : P.k c ≤ 1) : ∃ b : R1Band, b.Applies P c := by
+  let xs := P.sortedRows c
+  have hsum : xs.sum = P.h c := P.sortedRows_sum c
+  have hk : xs.sum - (7 - xs.count 0) = P.k c := P.sortedRows_k c
+  have hrows : P.hasRows c xs := (P.sortedRows_coe c).symm
+  have hp : P.p c + P.q c = 12 - xs.sum := by
+    rw [hsum]
+    exact P.pure_sum c 1 (P.h c) hr rfl
+  have hv := List.all_eq_true.mp oneH7ProfilesChecked xs (P.sortedRows_enum c)
+  have shape : xs.sum = 7 ∧ xs.sum - (7 - xs.count 0) ≤ 1 := by exact ⟨hsum.trans hh, hk ▸ hk₀⟩
+  simp only [checkH7One, ite_eq_left shape] at hv
+  obtain ⟨b, _, hb⟩ := List.any_eq_true.mp hv
+  obtain ⟨bh, bk, bp, bz, ba, br⟩ := of_decide_eq_true hb
+  refine ⟨b, hr, hsum.symm.trans bh.symm, hk.symm.trans bk.symm, hp.trans bp.symm,
+    ?_, (P.sortedRows_zeros c).symm.trans bz.symm, ⟨xs, br, hrows⟩⟩
+  rw [ba]
+  apply List.mem_map.mpr
+  exact ⟨P.p c, List.mem_range.mpr (by omega), by congr 1; omega⟩
+
 /-- Independent r=0/1 review candidates, not part of the r=2 inventory. -/
 inductive LocalKey where
   | r0k_le_one
@@ -444,7 +498,12 @@ def LocalKey.Closure (key : LocalKey) : Prop :=
   ∀ P c, key.Applies P c → EFLF3.Colourable15 P.complete
 
 def Pack.Registered (P : Pack) (c : Cut) : Prop :=
-  (∃ b : R2Band, b.Applies P c) ∨ (∃ key : LocalKey, key.Applies P c)
+  (∃ b : R2Band, b.Applies P c) ∨
+  (∃ b : R1Band, b.Applies P c) ∨ (∃ key : LocalKey, key.Applies P c)
+
+theorem Pack.r1_h7_registered (P : Pack) (c : Cut) (hr : P.r c = 1)
+    (hh : P.h c = 7) (hk : P.k c ≤ 1) : P.Registered c :=
+  Or.inr (Or.inl (P.r1_h7_classify c hr hh hk))
 
 /-- A residual world identifies the exact count of exceptions and, for two,
     their intersection type. -/
@@ -477,6 +536,7 @@ def ResidualClosure (world : World) (sig : CutSignature) : Prop :=
 
 structure RegisteredClosures : Prop where
   r2 : ∀ band, R2Band.Closure band
+  r1 : ∀ band, R1Band.Closure band
   r01 : ∀ key, LocalKey.Closure key
 
 structure LocalClosures : Prop extends RegisteredClosures where
@@ -486,26 +546,19 @@ structure LocalClosures : Prop extends RegisteredClosures where
 
 theorem Pack.registered_is_weak (P : Pack) (c : Cut) (hc : P.Registered c) :
     P.r c ≤ 2 := by
-  rcases hc with ⟨b, hb⟩ | ⟨key, hk⟩
+  rcases hc with ⟨b, hb⟩ | ⟨b, hb⟩ | ⟨key, hk⟩
   · exact (show P.r c = 2 from hb.1).le
+  · have hr : P.r c = 1 := hb.1
+    omega
   · cases key <;> simp only [LocalKey.Applies, Pack.HK] at hk <;> omega
 
 theorem Pack.colour_of_registered (P : Pack) (c : Cut)
     (localClosures : RegisteredClosures) (hc : P.Registered c) :
     EFLF3.Colourable15 P.complete := by
-  rcases hc with ⟨band, hb⟩ | ⟨key, hk⟩
+  rcases hc with ⟨band, hb⟩ | ⟨band, hb⟩ | ⟨key, hk⟩
   · exact localClosures.r2 band P c hb
+  · exact localClosures.r1 band P c hb
   · exact localClosures.r01 key P c hk
-
-/-- Independent route for an atlas: it must find a registered cut for each
-    pack. Numerical weak cut existence alone does not establish this premise. -/
-def RegisteredCutCoverage : Prop := ∀ P : Pack, ∃ c : Cut, P.Registered c
-
-theorem Pack.exists_weak_cut_and_colour_of_coverage (P : Pack)
-    (coverage : RegisteredCutCoverage) (localClosures : RegisteredClosures) :
-    ∃ c : Cut, P.r c ≤ 2 ∧ EFLF3.Colourable15 P.complete := by
-  obtain ⟨c, hc⟩ := coverage P
-  exact ⟨c, P.registered_is_weak c hc, P.colour_of_registered c localClosures hc⟩
 
 theorem Pack.world_of_weak (P : Pack) (c : Cut) (hc : P.r c ≤ 2) :
     ∃ world : World, world.Holds P c := by

@@ -1,6 +1,6 @@
 name = "EFLF3"
 version = "0.1.0"
-defaultTargets = ["+EFLF3.WeakCut.ColourAssembly"]
+defaultTargets = ["+EFLF3.RegisteredColourAssembly"]
 
 [[require]]
 name = "mathlib"
