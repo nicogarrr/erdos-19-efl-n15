@@ -14,7 +14,7 @@ Proved:
 
 The external census for `z=0,d=3` is not used. Its stronger bound of one AAW is not claimed here. External stronger bounds of one AAW at `z=1,d=6` and `z=0,d=7` are not needed for weak coverage of those bands: the bound of two is already kernel-checked in both. No census or SAT is used by this package. There is no claim about the disjointness of two AAWs, signed profiles, or any colouring theorem.
 
-From the root of the pinned Lean 4.37.1 Lake project:
+From this supplement’s `lean/` directory (Lean 4.37.1 and Mathlib `58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf` are pinned in the project files):
 
 ```sh
 lake exe cache get
@@ -24,4 +24,4 @@ lake env lean checks/WeakCutAxioms.lean
 
 Written source controls (SHA-256): analytic `z≥3` Markdown, `c2e7c46986e7263cd2a3a27ccaa8dbfc53f5c1007acc158c0eb648b978dddcc9`; `m79-two-aaw-v1.tar.xz`, `4c01a2f97f553578eead8728ff7a6ba1700580802dbd3b3df60bc752f3c04190`, section 1 of its README. No certificate archives are needed for this build. The additional two-isolate pencil argument and degree-seven observation are in the Markdown with SHA-256 `fd1f7197d03f5ab17de3b5401e4b779bc0b767921ac94c6181d734690069da99`.
 
-The source base is the Phase 4 snapshot. The new analytic modules import no `Z0D3Certificate`, `Z0D3Orbit` residual theorem, census, or SAT checker.
+The first public formal supplement is pinned in `BASE-COMMIT.txt`; `SOURCE-COMMIT.txt` pins the exact public Lean sources reviewed before these packaging-only changes. The earlier Phase 4 development snapshot was private and is not a build dependency. The new analytic modules import no `Z0D3Certificate`, `Z0D3Orbit` residual theorem, census, or SAT checker.
