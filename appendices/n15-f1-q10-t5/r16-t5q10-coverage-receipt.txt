@@ -1,0 +1,1 @@
+PASS full coverage t=5 q=10 windows=13 parents=5021 packs=4535784 orbits={0: 4111032, 1: 2} witness_sha=fb33868bcdb686a4bc663b8abac4000d7f369bcaa539569915594832c6a1d30b
