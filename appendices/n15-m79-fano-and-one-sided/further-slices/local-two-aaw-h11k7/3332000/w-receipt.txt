@@ -1,0 +1,2 @@
+2222: 601114 normalized states; 0 failures; min 6 factorizations
+3222: 470432 normalized states; 0 failures; min 2 factorizations
