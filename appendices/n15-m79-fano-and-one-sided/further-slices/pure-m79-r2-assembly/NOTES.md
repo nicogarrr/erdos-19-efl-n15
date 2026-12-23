@@ -1,0 +1,7 @@
+# Notas de verificación de los kits locales r=2
+
+23 de diciembre de 2026. Estas notas acompañan al ensamblaje y no modifican su alcance ni los archivos recibidos. El roster de referencia fija el árbol local en `4d2f98b1518f2c7aabf0a23d74fa5793b7fcb388`.
+
+- **h8k5: versión exacta pendiente de auditoría.** El [directorio público h8k5](../local-two-aaw-h-at-least-eight/m79-r2-local-bands/h8k5) es un derivado y no es idéntico byte por byte al ZIP completo `h8/k5 v2` citado en `h9k6-333` y `h9k6-432`. El derivado no incluye `atlas-original.jsonl` ni `verify_atlas.py`, usa enlaces relativos en lugar de referencias por SHA y añade una frase en `PROOF.md`. Los manifiestos corresponden a contenidos distintos. El ZIP completo no se incorpora aquí. No se atribuye una firma de auditoría a ninguna de las dos variantes; falta confirmar y auditar la versión exacta utilizada.
+- **h9k2: salida de replay omitida.** `a-universal-compact.zip` no contiene `a-witnesses.tsv.gz`, aunque `A-UNIVERSAL-SHA256SUMS` lo lista con SHA-256 que empieza por `5054d3b8`. El paquete trae la receta y las fuentes para regenerar y validar los testigos. Esto permite comprobar una salida nueva; no confirma el SHA histórico del gzip omitido.
+- **h10k3: rama estructural fuera de la tabla.** La tabla de 82 órbitas cubre los perfiles `2221111` y `3211111`. El perfil `4111111` no aparece en esa tabla y se cubre con el argumento estructural descrito en la prueba. No se le atribuye cobertura por las 82 órbitas.
