@@ -1,0 +1,6 @@
+extra=((1, 2), (1, 3), (1, 4), (1, 5)) labeled_leaves=280 result=(1, (2, 3, 3, 3, 3, 4, 4, 4), False, 6)
+extra=((1, 2), (1, 3), (4, 5), (4, 6)) labeled_leaves=2520 result=(1, (3, 3, 3, 3, 3, 3, 4, 4), False, 2)
+extra=((1, 2), (3, 4), (5, 6), (7, 8)) labeled_leaves=105 result=(0, (3, 3, 3, 3, 3, 3, 3, 3), True, 8)
+TOTAL leaves=20475, orbits=11, realized_orbits=3
+local Hall: 453 size profiles; 1 needs forced alpha-independent overlap
+controls: affine raised leave accepted; C4 extras absent; missing/duplicate blocks rejected; unboosted all-five Hall profile fails

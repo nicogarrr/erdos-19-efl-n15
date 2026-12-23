@@ -1,0 +1,8 @@
+3 numerical subcubic degree profiles sum to 24; none have 0 or 4 odd degrees
+t=4 q=2, alpha blocks=1: required fusions=3; degree lower bound=3
+t=4 q=2, alpha blocks=2: required fusions=2; degree lower bound=2
+t=2 q=3, alpha blocks=1: required fusions=2; degree lower bound=3
+t=2 q=3, alpha blocks=2: required fusions=1; degree lower bound=2
+t=0 q=4, alpha blocks=1: required fusions=1; degree lower bound=3
+t=0 q=4, alpha blocks=2: required fusions=0; degree lower bound=2
+matching controls: sharp positive K_{k,n-k}; lowering degree by one fails the target
