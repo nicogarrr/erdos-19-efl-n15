@@ -1,0 +1,4 @@
+joint 2222111-A-common-11 W7 [14] W6 preabsorption [7] matching8 [[3, 7], [2, 12], [4, 9], [5, 14]] PASS
+one 3311111-A-common-15 W7 [] W6 preabsorption [] matching8 [] PASS
+pre 2222111-A-common-425 W7 [] W6 preabsorption [11] matching8 [[2, 11]] PASS
+w7 2222111-A-common-61 W7 [13] W6 preabsorption [] matching8 [[2, 8], [3, 10], [5, 11], [4, 13]] PASS

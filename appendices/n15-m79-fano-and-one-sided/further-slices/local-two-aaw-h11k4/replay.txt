@@ -1,0 +1,1 @@
+PASS, 12 literal proper 79-line witnesses, all four profiles and three exception intersection types
