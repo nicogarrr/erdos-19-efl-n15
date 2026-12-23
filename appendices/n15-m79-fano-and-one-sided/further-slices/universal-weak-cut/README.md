@@ -13,6 +13,8 @@ Write `z` for the number of points on no triple and `d` for the maximum triple d
 | `z=0`, `d=7` | 2 | [Lean degree-seven argument](lean/EFLF3/WeakCut/PencilZTwo.lean), with pencil average `72/35` |
 | `z=0`, `d=3` | 1 | External [canonical census and literal cut check](../weak-cut-z0-d3/README.md): 17,512,121 classes, 64 shards, plus the [third execution and separate receipt comparison](../../../n15-independent-replay-follow-up/README.md). Exhaustiveness still relies on canonical generation by `genbg`. |
 
+The [complete written analytic appendix](analytic-proof.md) gives the pencil coefficients, case inequalities and shadow-graph argument. Its SHA-256 is `d4560f0f280f42fc5ad12f30b2afdec5b07ba08c4b908230b5451b4532fc8ad2`.
+
 The [Lean source and build notes](lean/checks/weak-cut.md) prove the weak bound in every band except `z=0,d=3`. The assembly theorem `weakUniversal_of_z_zero_d_three` takes that exact residual theorem as an explicit argument. It does not add an axiom for the external census. The combined proof uses the external census for the argument, so the universal statement is not presented as an unconditional Lean theorem here. The [build and axiom receipt](lean/AXIOMS.txt) lists only `propext`, `Classical.choice` and `Quot.sound` for the formalized theorems.
 
 Separate stronger certificates include [SAT/RUP at z=0,d=7](../weak-cut/weak-cut-d7/README.md) and the [certifying-cut census at z=1,d=6](../z1-all-d6-certifying-cut/README.md), the latter covering 6,077,829 marked representatives. Neither is needed for the weak bound in those bands. The earlier [z=2,d=3 census](../weak-cut-z2-d3/README.md) is complementary evidence, not required by the analytic argument.
