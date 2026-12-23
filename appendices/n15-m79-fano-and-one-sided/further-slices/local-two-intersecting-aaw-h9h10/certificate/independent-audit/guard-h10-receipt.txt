@@ -1,0 +1,1 @@
+PASS h10 actual guard exactly {5: 87, 58: 87} heavy4 relaxed negatives 208; 113 actual orbits 4830 labelled

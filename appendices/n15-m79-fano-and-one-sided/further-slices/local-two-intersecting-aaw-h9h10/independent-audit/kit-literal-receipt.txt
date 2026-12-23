@@ -1,0 +1,1 @@
+PASS independent all ten immutable kit controls; full 79 lines, pair owners1050, incidences1710, matching colours and Δ residual checked {('A', 9): 2, ('A', 10): 3, ('W', 9): 2, ('W', 10): 3}
