@@ -1,0 +1,10 @@
+/tmp/tmp.3cTb0zyxVh/domain.tsv.gz: OK
+README.md: OK
+find-r2-g6.cpp: OK
+replay.sh: OK
+verify.cpp: OK
+z1d3-r2-masks.txt.gz: OK
+/tmp/tmp.3cTb0zyxVh/masks.txt: OK
+OK 729322 cuts with r=2, h>=8
+row 1: invalid shore mask
+OK regenerated witness bytes
