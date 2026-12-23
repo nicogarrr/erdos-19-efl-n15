@@ -1,0 +1,3 @@
+A PASS (2, 2, 2, 2, 1, 1, 1) mark configurations 91 rooted templates 26 legal A packs 1996 one-triple eligible stats {8: 3115, 0: 16, 7: 54}
+A PASS (3, 2, 2, 1, 1, 1, 1) mark configurations 78 rooted templates 63 legal A packs 1755 one-triple eligible stats {}
+A verified required rooted witness records 52497

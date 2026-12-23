@@ -1,0 +1,7 @@
+PASS 68841 histogram {(True, 7): 68156, (False, 7): 685}
+REJECT truncated matching
+REJECT record length
+REJECT overlapping triples in occupied colour
+REJECT truncated matching
+REJECT record length
+REJECT repair palette

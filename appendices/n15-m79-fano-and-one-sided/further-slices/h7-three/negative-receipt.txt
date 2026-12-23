@@ -1,0 +1,4 @@
+    if len(set(a+b+c))==6:check({a,b,c})
+  File "verify_h7_k3.py", line 50, in check
+    if all(F&i for i in r):assert cures.pop((q,s,m,frozenset(F)))
+KeyError: (0, 0, 127, frozenset({(2, 3), (1, 4), (0, 5)}))

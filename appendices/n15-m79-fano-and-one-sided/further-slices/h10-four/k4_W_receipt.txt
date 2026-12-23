@@ -1,0 +1,4 @@
+W PASS q= 0 orbits 663 witnesses 3039 row patterns 602088 repairs 0
+W PASS q= 1 orbits 6088 witnesses 26268 row patterns 5402473 repairs 265
+W PASS q= 2 orbits 20750 witnesses 174895 row patterns 18101238 repairs 530
+W PASS q= 3 orbits 24845 witnesses 106766 row patterns 21173887 repairs 1060

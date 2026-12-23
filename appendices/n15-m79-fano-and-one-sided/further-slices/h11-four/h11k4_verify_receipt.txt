@@ -1,0 +1,6 @@
+A PASS (2, 2, 2, 2, 1, 1, 1) 18 templates
+A PASS (3, 2, 2, 1, 1, 1, 1) 37 templates
+A totals 6575
+W PASS 0 980 orbits 7644 witnesses 2867266 row patterns
+W PASS 1 8064 orbits 155498 witnesses 23004726 row patterns
+W PASS 2 22538 orbits 159225 witnesses 62892882 row patterns

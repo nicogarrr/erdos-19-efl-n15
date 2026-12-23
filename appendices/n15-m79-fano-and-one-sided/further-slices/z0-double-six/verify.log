@@ -1,0 +1,5 @@
+PASS branch 0 {6: 1315, 7: 56}
+PASS branch 1 {6: 279754, 7: 4790}
+REJECT truncated
+REJECT palette
+REJECT trailing data

@@ -1,0 +1,9 @@
+NEGATIVE REJECTED A
+    assert not use[v]>>c&1
+AssertionError
+NEGATIVE REJECTED 0
+    assert not used[v]>>c&1
+AssertionError
+NEGATIVE REJECTED 1
+    eq,fu=fixes.pop((s,m,F));needed+=1
+KeyError: (1, 6393048, 17213489280)

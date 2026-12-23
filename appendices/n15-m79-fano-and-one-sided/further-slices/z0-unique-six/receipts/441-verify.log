@@ -1,0 +1,4 @@
+PASS 7072 histogram {6: 7072}
+REJECT truncated matching
+REJECT record length
+REJECT repair palette

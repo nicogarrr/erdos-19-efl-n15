@@ -1,0 +1,7 @@
+nauty depth=1 calls=12 orbits=1 sec=0.00
+nauty depth=2 calls=50 orbits=2 sec=0.00
+nauty depth=3 calls=65 orbits=5 sec=0.00
+nauty depth=4 calls=94 orbits=9 sec=0.00
+nauty depth=5 calls=80 orbits=12 sec=0.00
+nauty depth=6 calls=1536 orbits=546 sec=0.00
+nauty depth=7 calls=59594 orbits=23781 sec=0.13

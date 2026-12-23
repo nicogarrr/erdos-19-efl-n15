@@ -1,0 +1,4 @@
+    if sys.argv[1]=='A':left()
+  File "verify_h11_k4.py", line 41, in left
+    assert not legal
+AssertionError

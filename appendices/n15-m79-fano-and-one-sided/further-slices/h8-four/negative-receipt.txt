@@ -1,0 +1,4 @@
+    if sys.argv[1] in ('A','all'):left()
+  File "verify_h8_k4.py", line 37, in left
+    assert not rem
+AssertionError

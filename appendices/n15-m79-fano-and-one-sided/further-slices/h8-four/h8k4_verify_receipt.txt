@@ -1,0 +1,2 @@
+A PASS 70 templates 100968 rooted witness records
+W PASS 50818 {0: 221, 1: 2277, 2: 10692, 3: 20443, 4: 14326, 5: 2859} orbits 178127 colourings 1489321 row patterns {2: 178127} fusion-count breakdown

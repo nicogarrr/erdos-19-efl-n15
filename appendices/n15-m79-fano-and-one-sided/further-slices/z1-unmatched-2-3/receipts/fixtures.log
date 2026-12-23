@@ -1,0 +1,9 @@
+fixture 1528 pencil:127 degree 2 type P1P1 sorted catalogue row 198928
+fixture 1524 pencil:123 degree 2 type P1P1 sorted catalogue row 1106363
+fixture 1587 pencil:186 degree 2 type P1P1 sorted catalogue row 1259288
+fixture 1495 pencil:94 degree 2 type P1P1 sorted catalogue row 1273042
+fixture 1578 pencil:177 degree 3 type C3 sorted catalogue row 3449
+fixture 1531 pencil:130 degree 3 type P1P2 sorted catalogue row 196596
+fixture 1526 pencil:125 degree 3 type P1P2 sorted catalogue row 327096
+fixture 1497 pencil:96 degree 3 type P1P2 sorted catalogue row 477655
+controls outside this theorem: {(0, 4): 2, (0, 5): 1, (1, 4): 4, (1, 5): 4}

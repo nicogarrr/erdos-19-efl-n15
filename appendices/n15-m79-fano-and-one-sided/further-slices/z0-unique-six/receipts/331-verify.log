@@ -1,0 +1,4 @@
+PASS 1307634 histogram {5: 93, 6: 1305325, 7: 2216}
+REJECT truncated matching
+REJECT record length
+REJECT repair palette

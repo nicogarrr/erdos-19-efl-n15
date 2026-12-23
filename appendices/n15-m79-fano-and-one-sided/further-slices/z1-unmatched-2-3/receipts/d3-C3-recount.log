@@ -1,0 +1,5 @@
+Traces depth=4 extensions=136 orbits=5 seconds=0.000447578
+Traces depth=5 extensions=582 orbits=77 seconds=0.0025233
+Traces depth=6 extensions=7585 orbits=1248 seconds=0.0237778
+Traces depth=7 extensions=102998 orbits=20721 seconds=0.305216
+Exact equality after independently canonicalizing 20721 rooted domain representatives for topology C3
