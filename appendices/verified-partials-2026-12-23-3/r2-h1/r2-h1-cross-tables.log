@@ -1,0 +1,5 @@
+normalized labelled cases 14850 orbits 77 orbit sum 14850
+aCommon orbits 35 labelled 6750
+disjoint orbits 32 labelled 6750
+wCommon orbits 10 labelled 1350
+PASS every representative: 50 genuine cross edges = 6 reserves + 10 special matches + 34 residual edges, proper 5 hues

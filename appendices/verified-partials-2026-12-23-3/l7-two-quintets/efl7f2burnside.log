@@ -1,0 +1,13 @@
+level 1 augmentation 1 distinct augmented 1 orbits 1
+level 2 augmentation 2 distinct augmented 2 orbits 2
+level 3 augmentation 9 distinct augmented 9 orbits 5
+level 4 augmentation 53 distinct augmented 53 orbits 16
+level 5 augmentation 431 distinct augmented 431 orbits 72
+level 6 augmentation 5110 distinct augmented 5110 orbits 592
+level 7 augmentation 114642 distinct augmented 114642 orbits 10808
+PASS Burnside private-vector orbit count: 240337
+(2, 11) 34
+(2, 12) 917
+(2, 13) 10555
+(2, 14) 56851
+(2, 15) 171980

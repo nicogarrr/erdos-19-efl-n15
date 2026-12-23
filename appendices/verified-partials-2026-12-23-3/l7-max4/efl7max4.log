@@ -1,0 +1,21 @@
+progress 10000 ok=10000 bad=0
+progress 20000 ok=20000 bad=0
+progress 30000 ok=30000 bad=0
+progress 40000 ok=40000 bad=0
+progress 50000 ok=50000 bad=0
+progress 60000 ok=60000 bad=0
+progress 70000 ok=70000 bad=0
+progress 80000 ok=80000 bad=0
+progress 90000 ok=90000 bad=0
+progress 100000 ok=100000 bad=0
+progress 110000 ok=110000 bad=0
+progress 120000 ok=120000 bad=0
+progress 130000 ok=130000 bad=0
+progress 140000 ok=140000 bad=0
+progress 150000 ok=150000 bad=0
+progress 160000 ok=160000 bad=0
+progress 170000 ok=170000 bad=0
+progress 180000 ok=180000 bad=0
+progress 190000 ok=190000 bad=0
+total=191363 ok=191363 bad=0
+0:191288 1:75 

@@ -1,0 +1,5 @@
+labelled pack counts: 1,56,1120,10080,42840,84000,70560,22080,840
+q=0 checked=1 max_hues=7 witnesses_sha256=da07b76789471d82c8a299b59eb724e47e464f7c7dcdb73a818c8b8953c0c17a
+q=1 checked=56 max_hues=8 witnesses_sha256=c18cb9af9c4147e9c66b023331e6df36227147b6b55979b95c62b1ad6b1647c1
+q=2 checked=1120 max_hues=8 witnesses_sha256=1656db96c10abfe2bacbef141d1fca9202606b69e35a330321385d392e636d89
+PASS labelled completions=1177
