@@ -1,0 +1,3 @@
+P7+isolated: 720 leaves; 1 decomposition per leave
+TOTAL leaves=296010 orbits=485 target decompositions=720
+controls: 179 Hall-size profiles; positive P7; C6 absent in target; missing or duplicate blocks rejected

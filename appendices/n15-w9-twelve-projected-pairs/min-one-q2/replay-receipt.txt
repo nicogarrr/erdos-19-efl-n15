@@ -1,0 +1,4 @@
+P6+K2: 360 leaves; 2 decompositions per leave; pairs-excluded and four-matching checks passed
+C6: 60 leaves; 2 decompositions per leave; pairs-excluded and four-matching checks passed
+TOTAL leaves=296010 orbits=485 decompositions=[('C6', 120), ('P6+K2', 720)]
+controls: 210 Hall-size profiles; two positive leaves; extra-K4 rejected; missing or duplicate blocks rejected
