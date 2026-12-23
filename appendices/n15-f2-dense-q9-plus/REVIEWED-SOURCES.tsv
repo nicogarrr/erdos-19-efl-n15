@@ -1,0 +1,9 @@
+File	Reviewed bytes SHA-256	Editorial changes
+q9-full.md	832a3c43969390f7c3c339febac3fffb3a049fcbe458dc7dc108a63cf3068567	none
+q10-ordinary.md	c696fd4d0bf17773c6bb1d94288aa1e2c6f6faa05b668b92b460c9dfdf3bb99f	none
+q10-zero-five.md	659791ecb636ddd14fba0768fcb0a4baa4a917568928dd4926d8edd11cd48929	none
+q10-six-triples.md	48bd88d4eb3aebd22f906f1ebff40c8f72cb880411e5081b032949d5b2ea8400	none
+proof.md	4fb4d73d40ec4efa80aa8654326f588230d5110e50eb29d66f7abaac3fb327e1	none
+q11-u9.md	b063691e01aaddb0bf40d3a99e7bba2c85707d829478b3e996943e0e94027e06	removed draft label and updated closing status with links to reviewed companion branches
+q11-u10.md	f337d2460795087831586e86114a3f8cb4b42aa5fe13c023729dc39ea5482749	removed draft and private labels only
+q11-u11.md	c427f5906631e4eb0b30b9941c110604becb2e5c6acb91eeac4b5ef489136d95	removed pre-review wording only

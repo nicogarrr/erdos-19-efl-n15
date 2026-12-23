@@ -1,0 +1,96 @@
+labelled W shape count 0 3760
+checked 0 961
+labelled W shape count 1 7800
+checked 1 4769
+labelled W shape count 2 3060
+checked 2 8432
+labelled W shape count 3 120
+checked 3 24134
+labelled W shape count 4 135
+checked 4 79
+0 T=0 14
+0 T=1 140
+0 T=2 140
+0 T=3 140
+0 T=4 140
+0 T=5 140
+0 T=6 140
+0 T=7 90
+0 T=8 17
+0 directed residual checks 28354
+0 host lifts sampled 14
+0 quad matching 5 140
+0 quad matching 6 141
+0 quad matching 7 89
+0 quad matching 8 17
+0 second star 1
+0 small residual 8
+0 spaces verified 961
+0 star 788
+1 T=0 75
+1 T=1 748
+1 T=2 750
+1 T=3 750
+1 T=4 750
+1 T=5 750
+1 T=6 684
+1 T=7 261
+1 T=8 1
+1 directed residual checks 163900
+1 host lifts sampled 75
+1 quad matching 4 2
+1 quad matching 5 753
+1 quad matching 6 687
+1 quad matching 7 253
+1 quad matching 8 1
+1 spaces verified 4769
+1 star 2500
+2 T=0 148
+2 T=1 1465
+2 T=2 1480
+2 T=3 1480
+2 T=4 1480
+2 T=5 1433
+2 T=6 730
+2 T=7 202
+2 T=8 14
+2 directed residual checks 323096
+2 host lifts sampled 148
+2 quad matching 5 1435
+2 quad matching 6 728
+2 quad matching 7 202
+2 quad matching 8 14
+2 spaces verified 8432
+2 star 2949
+3 T=0 480
+3 T=1 4524
+3 T=2 4800
+3 T=3 4800
+3 T=4 4618
+3 T=5 2982
+3 T=6 1770
+3 T=7 160
+3 directed residual checks 1046528
+3 host lifts sampled 480
+3 quad matching 5 2982
+3 quad matching 6 1770
+3 quad matching 7 160
+3 small residual 40
+3 spaces verified 24134
+3 star 491
+4 T=0 1
+4 T=1 9
+4 T=2 10
+4 T=3 10
+4 T=4 10
+4 T=5 10
+4 T=6 10
+4 T=7 10
+4 T=8 9
+4 directed residual checks 2792
+4 host lifts sampled 1
+4 quad matching 5 10
+4 quad matching 6 10
+4 quad matching 7 10
+4 quad matching 8 9
+4 spaces verified 79

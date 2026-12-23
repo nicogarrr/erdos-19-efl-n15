@@ -1,0 +1,42 @@
+labelled W shape count 0 1581
+checked 0 8908
+labelled W shape count 1 2360
+checked 1 11260
+labelled W shape count 2 540
+checked 2 17883
+labelled W shape count 3 15
+checked 3 0
+0 T=0 32
+0 T=1 415
+0 T=2 1825
+0 T=3 3324
+0 T=4 2552
+0 T=5 716
+0 T=6 44
+0 directed residual checks 225402
+0 host lifts sampled 32
+0 spaces verified 8908
+0 star 5930
+1 T=0 139
+1 T=1 1213
+1 T=2 3488
+1 T=3 4120
+1 T=4 1971
+1 T=5 317
+1 T=6 12
+1 directed residual checks 360860
+1 host lifts sampled 139
+1 small residual 8
+1 spaces verified 11260
+1 star 2174
+2 T=0 393
+2 T=1 2827
+2 T=2 6241
+2 T=3 5681
+2 T=4 2212
+2 T=5 479
+2 T=6 50
+2 directed residual checks 628692
+2 host lifts sampled 393
+2 spaces verified 17883
+2 star 140
