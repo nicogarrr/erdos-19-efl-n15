@@ -1,0 +1,34 @@
+Literal plan stream matches generation
+PASS 840 plans (45 three deferrals)
+PASS 90 literal 79-line 15-colourings (9450 unique pair owners)
+b [(5, 4), (6, 53), (7, 26), (8, 7)]
+YW [(0, 65), (1, 23), (2, 2)]
+YA [(1, 4), (2, 86)]
+XW [(0, 23), (1, 39), (2, 28)]
+XA [(0, 3), (1, 9), (2, 52), (3, 22), (4, 4)]
+W7 [(0, 84), (1, 5), (2, 1)]
+liftW6 [(0, 70), (1, 20)]
+empty7 [(0, 15), (1, 15), (2, 60)]
+empty6_second [(0, 60), (1, 20), (2, 10)]
+singles3 [(False, 89), (True, 1)]
+three_def [(False, 90)]
+A_one_neighbor [(0, 90)]
+PASS 840 plans (45 three deferrals)
+PASS 6 literal 79-line 15-colourings (630 unique pair owners)
+b [(7, 6)]
+YW [(0, 6)]
+YA [(1, 2), (2, 4)]
+XW [(0, 5), (1, 1)]
+XA [(1, 4), (2, 2)]
+W7 [(0, 6)]
+liftW6 [(0, 6)]
+empty7 [(0, 6)]
+empty6_second [(1, 2), (2, 4)]
+singles3 [(False, 6)]
+three_def [(True, 6)]
+A_one_neighbor [(0, 2), (1, 2), (2, 2)]
+REJECTED reservation at declared contact: reserve validity
+REJECTED missing genuine line: complete lines and palette
+REJECTED same hue at point: point/hue incidence collision
+REJECTED missing M8 saturation: matching saturation
+REJECTED barred deferral: barred lift row

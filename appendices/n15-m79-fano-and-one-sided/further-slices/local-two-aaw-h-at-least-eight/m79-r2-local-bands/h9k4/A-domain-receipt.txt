@@ -1,0 +1,2 @@
+disjoint labelled=522 orbits=18 automorphisms=72
+meet labelled=530 orbits=55 automorphisms=16

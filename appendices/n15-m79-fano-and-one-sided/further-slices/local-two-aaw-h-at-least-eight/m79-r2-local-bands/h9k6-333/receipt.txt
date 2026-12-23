@@ -1,0 +1,44 @@
+Core plan counts: Counter({(2, 2, 2): 162614, (1, 2, 3): 10872, None: 295}) normalized fallbacks in this window: 63
+Fallback verified: {0: 2962, 1: 3911, 2: 1419}
+Star/K4 verified: {0: 36, 1: 325, 2: 186}
+{"comparisons": 125, "eligible": 16128, "histogram": {"2688": 45, "3360": 48, "4032": 32}, "max_conflicts": 4032}
+PASS labels=16128 guards=16716 min=4704 max=8400 failures=0
+PASS 20 literal 79-line 15-colourings (2100 unique pair owners)
+b [(5, 1), (6, 1), (7, 16), (8, 2)]
+YW [(0, 20)]
+YA [(2, 5), (3, 15)]
+XW [(0, 18), (1, 2)]
+XA [(2, 3), (3, 2), (4, 15)]
+W7 [(0, 20)]
+liftW6 [(0, 20)]
+empty7 [(0, 2), (1, 3), (3, 15)]
+empty6_second [(0, 15), (1, 3), (2, 2)]
+singles3 [(False, 20)]
+one_def [(False, 20)]
+target_low [(0, 20)]
+p3 [(False, 20)]
+q3 [(False, 20)]
+three_def [(True, 20)]
+A_one_neighbor [(0, 20)]
+PASS 15 literal 79-line 15-colourings (1575 unique pair owners)
+b [(5, 9), (6, 3), (7, 3)]
+YW [(0, 9), (1, 3), (2, 3)]
+YA [(2, 6), (3, 9)]
+XW [(0, 6), (1, 6), (2, 3)]
+XA [(2, 6), (3, 3), (4, 6)]
+W7 [(0, 12), (2, 3)]
+liftW6 [(0, 12), (1, 3)]
+empty7 [(1, 6), (2, 3), (3, 6)]
+empty6_second [(0, 9), (1, 3), (2, 3)]
+singles3 [(False, 15)]
+one_def [(False, 15)]
+target_low [(0, 15)]
+p3 [(False, 15)]
+q3 [(False, 15)]
+three_def [(True, 15)]
+A_one_neighbor [(0, 15)]
+REJECTED reservation at declared contact: reserve validity
+REJECTED missing genuine line: complete lines and palette
+REJECTED same hue at point: point/hue incidence collision
+REJECTED missing M8 saturation: matching saturation
+REJECTED barred deferral: special lift

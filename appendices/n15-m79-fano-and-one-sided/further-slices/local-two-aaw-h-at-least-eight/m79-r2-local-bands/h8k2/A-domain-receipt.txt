@@ -1,0 +1,3 @@
+path: automorphisms=8, labelled=1848
+fork: automorphisms=48, labelled=1848
+cycle: automorphisms=6, labelled=1833

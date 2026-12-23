@@ -1,0 +1,49 @@
+Literal plan stream matches generation
+{"comparisons": 125, "eligible": 16128, "histogram": {"2688": 45, "3360": 48, "4032": 32}, "max_conflicts": 4032}
+one palettes=8 single comparisons=98 pair guards=3835 triple guards=138
+path palettes=7 single comparisons=94 pair guards=3517 triple guards=122
+fork palettes=8 single comparisons=90 pair guards=3231 triple guards=98
+cycle palettes=6 single comparisons=90 pair guards=3219 triple guards=103
+PASS 525 plans (420 one deferral)
+PASS 108 literal 79-line 15-colourings (11340 unique pair owners)
+b [(3, 20), (4, 41), (5, 39), (6, 8)]
+YW [(0, 54), (1, 53), (2, 1)]
+YA [(0, 2), (1, 8), (2, 98)]
+XW [(1, 10), (2, 52), (3, 33), (4, 13)]
+XA [(0, 2), (1, 4), (2, 50), (3, 34), (4, 18)]
+W7 [(0, 86), (1, 21), (2, 1)]
+liftW6 [(0, 76), (1, 32)]
+empty7 [(0, 9), (1, 9), (2, 90)]
+empty6_second [(0, 100), (1, 6), (2, 2)]
+singles3 [(False, 103), (True, 5)]
+one_def [(False, 36), (True, 72)]
+target_low [(False, 108)]
+p3 [(False, 81), (True, 27)]
+q3 [(False, 81), (True, 27)]
+A_one_neighbor [(0, 108)]
+PASS 525 plans (420 one deferral)
+PASS 8 literal 79-line 15-colourings (840 unique pair owners)
+b [(3, 8)]
+YW [(0, 8)]
+YA [(1, 8)]
+XW [(3, 5), (4, 3)]
+XA [(2, 8)]
+W7 [(0, 8)]
+liftW6 [(0, 8)]
+empty7 [(1, 8)]
+empty6_second [(0, 8)]
+singles3 [(False, 8)]
+one_def [(True, 8)]
+target_low [(True, 8)]
+p3 [(False, 6), (True, 2)]
+q3 [(False, 6), (True, 2)]
+A_one_neighbor [(0, 8)]
+REJECTED reservation at declared contact: reserve validity
+REJECTED missing genuine line: complete lines and palette
+REJECTED same hue at point: point/hue incidence collision
+REJECTED missing M8 saturation: matching saturation
+REJECTED barred deferral: barred lift row
+path: automorphisms=8, labelled=1848
+fork: automorphisms=48, labelled=1848
+cycle: automorphisms=6, labelled=1833
+PASS 688 A orbits, 2197947 literal palettes, 28 row templates

@@ -1,0 +1,50 @@
+Literal plan stream matches generation
+{"comparisons": 125, "eligible": 16128, "histogram": {"2688": 45, "3360": 48, "4032": 32}, "max_conflicts": 4032}
+PASS labels=16128 guards=16716 min=4704 max=8400 failures=0
+one palettes=13 single comparisons=98 pair guards=3835 triple guards=138 four comps=9618 three doubles=77576
+path palettes=11 single comparisons=94 pair guards=3517 triple guards=122 four comps=8066 three doubles=67784
+fork palettes=12 single comparisons=90 pair guards=3231 triple guards=98 four comps=6234 three doubles=59904
+cycle palettes=13 single comparisons=90 pair guards=3219 triple guards=103 four comps=6465 three doubles=59223
+PASS 735 plans (40 one deferral)
+PASS 144 literal 79-line 15-colourings (15120 unique pair owners)
+b [(4, 11), (5, 70), (6, 53), (7, 10)]
+YW [(0, 72), (1, 59), (2, 13)]
+YA [(1, 6), (2, 12), (3, 126)]
+XW [(0, 10), (1, 80), (2, 52), (3, 2)]
+XA [(1, 11), (2, 27), (3, 82), (4, 22), (5, 2)]
+W7 [(0, 129), (1, 5), (2, 10)]
+liftW6 [(0, 84), (1, 60)]
+empty7 [(0, 12), (1, 12), (2, 20), (3, 100)]
+empty6_second [(0, 102), (1, 28), (2, 14)]
+singles3 [(False, 144)]
+one_def [(False, 111), (True, 33)]
+target_low [(0, 142), (1, 2)]
+p3 [(False, 108), (True, 36)]
+q3 [(False, 108), (True, 36)]
+A_one_neighbor [(0, 144)]
+PASS 735 plans (40 one deferral)
+PASS 8 literal 79-line 15-colourings (840 unique pair owners)
+b [(3, 8)]
+YW [(0, 4), (1, 4)]
+YA [(1, 8)]
+XW [(1, 4), (2, 4)]
+XA [(1, 8)]
+W7 [(0, 8)]
+liftW6 [(0, 4), (1, 4)]
+empty7 [(0, 8)]
+empty6_second [(1, 8)]
+singles3 [(False, 8)]
+one_def [(False, 8)]
+target_low [(2, 8)]
+p3 [(False, 6), (True, 2)]
+q3 [(False, 6), (True, 2)]
+A_one_neighbor [(0, 8)]
+REJECTED reservation at declared contact: reserve validity
+REJECTED missing genuine line: complete lines and palette
+REJECTED same hue at point: point/hue incidence collision
+REJECTED missing M8 saturation: matching saturation
+REJECTED barred deferral: barred lift row
+path labelled=328 orbits=52 automorphisms=8
+fork labelled=336 orbits=11 automorphisms=48
+cycle labelled=336 orbits=65 automorphisms=6
+PASS 128 A orbits, 652288 literal palettes, 37 row templates

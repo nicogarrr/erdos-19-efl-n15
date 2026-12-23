@@ -1,0 +1,16 @@
+from copy import deepcopy
+from verify_ordinary import stream, witness
+
+F=stream('fixtures.jsonl');O=stream('witnesses.jsonl')
+rec=F[0];fixed=O[0]
+
+def check(label,fn):
+    try:fn()
+    except ValueError as e:print(f'REJECTED {label}: {str(e)}')
+    else:raise RuntimeError(f'accepted {label}')
+
+x=deepcopy(fixed);x['reserve'][0][1]=x['exceptions'][1][2];check('reservation at declared contact',lambda:witness(rec,x))
+x=deepcopy(fixed);x['colours'].pop();check('missing genuine line',lambda:witness(rec,x))
+x=deepcopy(fixed);x['colours'][0][1]=x['colours'][1][1];check('same hue at point',lambda:witness(rec,x))
+x=deepcopy(fixed);x['matching8']=[];check('missing M8 saturation',lambda:witness(rec,x))
+x=deepcopy(fixed);x['lifts'][0][0]=x['exceptions'][0];check('barred deferral',lambda:witness(rec,x))

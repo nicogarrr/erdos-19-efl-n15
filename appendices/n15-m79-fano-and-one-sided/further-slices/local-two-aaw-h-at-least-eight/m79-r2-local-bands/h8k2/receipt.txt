@@ -1,0 +1,43 @@
+Literal plan stream matches generation
+{"comparisons": 125, "eligible": 16128, "histogram": {"2688": 45, "3360": 48, "4032": 32}, "max_conflicts": 4032}
+one palettes=8 single comparisons=98 pair guards=3835 triple guards=138
+path palettes=7 single comparisons=94 pair guards=3517 triple guards=122
+fork palettes=8 single comparisons=90 pair guards=3231 triple guards=98
+cycle palettes=6 single comparisons=90 pair guards=3219 triple guards=103
+PASS 420 plans (105 one deferral)
+PASS 72 literal 79-line 15-colourings (7560 unique pair owners)
+b [(4, 16), (5, 46), (6, 10)]
+YW [(0, 21), (1, 35), (2, 15), (3, 1)]
+YA [(1, 70), (2, 2)]
+XW [(2, 14), (3, 50), (4, 8)]
+XA [(0, 5), (1, 44), (3, 11), (4, 12)]
+W7 [(0, 21), (1, 35), (2, 15), (3, 1)]
+liftW6 [(0, 72)]
+empty7 [(False, 6), (True, 66)]
+empty6_second [(False, 66), (True, 6)]
+singles4 [(False, 70), (True, 2)]
+reserve_non7 [(False, 63), (True, 9)]
+pure_W_meeting [(False, 60), (True, 12)]
+PASS 420 plans (105 one deferral)
+PASS 6 literal 79-line 15-colourings (630 unique pair owners)
+b [(3, 6)]
+YW [(0, 6)]
+YA [(0, 6)]
+XW [(5, 6)]
+XA [(2, 3), (3, 3)]
+W7 [(0, 6)]
+liftW6 [(0, 6)]
+empty7 [(False, 6)]
+empty6_second [(False, 6)]
+singles4 [(False, 6)]
+reserve_non7 [(False, 6)]
+pure_W_meeting [(False, 4), (True, 2)]
+REJECTED reservation at declared contact: reserve validity
+REJECTED missing genuine line: complete lines and palette
+REJECTED same hue at point: point/hue incidence collision
+REJECTED missing M8 saturation: matching saturation
+REJECTED barred deferral: barred lift row
+path: automorphisms=8, labelled=1848
+fork: automorphisms=48, labelled=1848
+cycle: automorphisms=6, labelled=1833
+PASS 688 A orbits, 2197947 literal palettes, 28 row templates

@@ -1,0 +1,4 @@
+one palettes=8 single comparisons=98 pair guards=3835 triple guards=138
+path palettes=7 single comparisons=94 pair guards=3517 triple guards=122
+fork palettes=8 single comparisons=90 pair guards=3231 triple guards=98
+cycle palettes=6 single comparisons=90 pair guards=3219 triple guards=103

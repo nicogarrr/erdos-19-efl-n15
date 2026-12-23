@@ -1,0 +1,3 @@
+path labelled=328 orbits=52 automorphisms=8
+fork labelled=336 orbits=11 automorphisms=48
+cycle labelled=336 orbits=65 automorphisms=6

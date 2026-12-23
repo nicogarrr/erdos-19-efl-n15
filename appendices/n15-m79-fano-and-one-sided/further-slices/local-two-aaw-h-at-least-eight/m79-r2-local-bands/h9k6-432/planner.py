@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+from itertools import combinations, permutations
+import argparse
+import json
+A=tuple(range(7));PROFILES=((4,3,2,0,0,0,0),)
+
+def plan(P,E):
+    if all(1 in e for e in E):
+        i=next(j for j in (0,1) if 2 not in E[j]);return (i,1-i),((0,2),(0,)),(2,3,1,1,1,1,1)
+    i=next(j for j in (0,1) if 1 not in E[j]);return (i,1-i),((0,1),(0,)),(2,2,2,1,1,1,1)
+
+def plans():
+    i=0
+    for p in PROFILES:
+        for E in combinations(combinations(A,2),2):
+            if any(p[a]==4 for e in E for a in e):continue
+            order,S,R=plan(p,E);yield dict(id=i,profile=p,exceptions=E,order=order,special_rows=S,ordinary=R);i+=1
+    assert i==105
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser();p.add_argument('--start',type=int,default=0);p.add_argument('--stop',type=int);a=p.parse_args()
+    for r in plans():
+        if r['id']>=a.start and (a.stop is None or r['id']<a.stop):print(json.dumps(r,sort_keys=True,separators=(',',':')))

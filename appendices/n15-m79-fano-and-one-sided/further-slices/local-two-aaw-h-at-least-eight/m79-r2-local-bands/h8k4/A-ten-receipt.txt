@@ -1,0 +1,1 @@
+orbits=128 palettes=652288 negatives=0

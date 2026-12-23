@@ -1,0 +1,5 @@
+2dis labelled=3675 orbits=94 maps=72
+2meet labelled=3675 orbits=319 maps=16
+3path labelled=2310 orbits=336 maps=8
+3fork labelled=2310 orbits=68 maps=48
+3cycle labelled=2310 orbits=420 maps=6

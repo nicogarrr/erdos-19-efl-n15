@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""Independent literal checking of planning windows and whole 79-line controls."""
+from itertools import combinations, product
+from collections import Counter
+from pathlib import Path
+import argparse
+import json
+from core import A,W,V,geo,deg,require
+
+def stream(path): return tuple(map(json.loads,Path(path).read_text().splitlines()))
+
+def all_hall(G,S,side,ban):
+    for n in range(1,len(S)+1):
+        for R in map(set,combinations(sorted(S),n)):
+            N={e[1-side] for e in G if e[side] in R and not (set(e)&ban)}
+            require(len(N)>=len(R),f'Hall {side}, {sorted(R)}, {sorted(N)}')
+
+def plancheck(rec,start,stop):
+    ee=list(combinations(sorted(A),2))
+    expected=[]
+    for p in ((2,2,2,2,2,0,0),(3,2,2,2,1,0,0),(3,3,2,1,1,0,0),(4,2,2,1,1,0,0),(4,3,1,1,1,0,0)):
+        expected.extend((p,(e,f)) for e,f in combinations(ee,2) if 4 not in [p[a] for a in e+f])
+    require(len(rec)==len(expected[start:stop]),'plan window length')
+    for i,r in enumerate(rec,start):
+        p,ex=expected[i];require(r['id']==i and tuple(r['profile'])==p and tuple(map(tuple,r['exceptions']))==ex,'plan target')
+        rr=[x or 1 for x in p];special=r['special_rows']
+        require(len(special)==2 and len(special[1])==1 and 1<=len(special[0])<=2,'plan lift count')
+        for E,rs in zip(ex,special):
+            require(len(set(rs))==len(rs),'same hue row reuse')
+            for x in rs:
+                require(x in A and p[x]>=2 and rr[x]>=2 and x not in E,'barred lift row');rr[x]-=1
+        if len(special[0])==2: require(p[:2]==(4,3) and set(special[0])=={0,1} and special[1]==[0] and all(1 not in e for e in ex),'three deferral branch')
+        require(p[0]!=4 or special[1]==[0],'second hue must erase quadruple row')
+        require(rr==r['ordinary'] and sorted(rr) in ([1]*4+[2]*3,[1]*5+[2,3],[1]*5+[2,2]),'effective profile')
+        require(all(rr[a]<=2+sum(a in e for e in ex) for a in A),'A degree guard')
+
+def witness(r,o):
+    X,P,L,G=geo(r)
+    Z=set(map(tuple,o['reserve'])); E=list(map(tuple,o['exceptions']));d=[[tuple(t) for t in l] for l in o['lifts']]
+    pr=r['profile'];empty={a for a in A if pr[a]==0}
+    require(r['id']==o['id'] and sorted(E)==X[2] and len(d)==2 and len(d[1])==1 and 1<=len(d[0])<=2,'stage meta')
+    require(len(Z)==2 and Z<=G and {a for a,w in Z}==empty and len({w for a,w in Z})==2 and all(w not in t for _,w in Z for t in X[0]+E),'reserve validity')
+    marks=set(X[1]); S=[]
+    for e,ts in zip(E,d):
+        require(all(t in marks and not (set(t)&set(e)) and pr[t[0]]>=2 for t in ts),'special lift')
+        require(len(set().union(*map(set,ts)))==3*len(ts),'special lifts overlap')
+        marks-=set(ts); S.append({e,*ts})
+    U=[set().union(*map(set,g)) for g in S]
+    R=list(o['W_labels']);require(sorted(R)==list(range(8)),'XOR permutation')
+    C={tuple(e):c for e,c in o['colours']}
+    require(len(o['colours'])==len(C)==79 and set(C)==L and all(type(c) is int and 0<=c<15 for c in C.values()),'complete lines and palette')
+    seen=set()
+    for line,c in C.items():
+        for v in line:
+            require((v,c) not in seen,'point/hue incidence collision');seen.add((v,c))
+    for t in marks|{t for t in L if len(t)==2 and set(t)<=W}:
+        require(C[t]==(R[t[-2]-7]^R[t[-1]-7])-1,'XOR hue')
+    require(all(C[z]==7 for z in Z) and all(C[t]==7 for t in X[0]),'reserved hue')
+    M0=Counter(t[0] for t in marks);S0=Counter(C[t] for t in marks|Z);require(max(S0.values())<=4,'ordinary hue size')
+    if sorted([M0[a]+(a in empty) for a in A])==[1]*4+[2]*3:
+        require(len({C[t] for t in marks|Z if M0[t[0]]+(t[0] in empty)==1})>=2,'four singleton guard')
+    require(all(C[t]<8 for t in L if set(t)<=A),'A palette')
+    G=G-Z;D=deg(G);W7={w for w in W if D[w]==7};blocked_W6={w for t in d[1] for w in t if w in W and D[w]==6};YW=W7|blocked_W6
+    singleton={a for a in A if r['profile'][a]==1 and all(a not in e for e in E)}
+    YA={u for u in empty if D[u]==7 or (D[u]==6 and u in E[1])}|({min(singleton)} if len(singleton)==3 else set())
+    lists={a:{w for b,w in G if b==a and w not in U[0]} for a in YA}
+    def validate_matching(key,G,X1,X2,U0,S0,c):
+        M=set(map(tuple,o[key]));require(len(M)==len(o[key]) and M<=G,'genuine matching')
+        div=deg(M);require(set(div.values())<={1} and not (set(div)&U0) and X1|X2<=set(div),'matching saturation')
+        all_hall(G,X1,0,U0);all_hall(G,X2,1,U0)
+        require({t for t,c0 in C.items() if c0==c}==S0|M,'special hue assignment')
+        return G-M
+    G1=validate_matching('matching8',G,YA,YW,U[0],S[0],8);D1=deg(G1)
+    require(max(D1.values())<=6,'degree after M8');need={v for v in V if D1[v]==6}
+    G2=validate_matching('matching9',G1,need&A,need&W,U[1],S[1],9)
+    require(max(deg(G2).values())<=5 and all(C[t]>=10 for t in G2),'five fresh hues')
+    b0=sum(x>=2 for x in deg([t[1:] for t in X[1]]).values())
+    return dict(b=b0,YW=len(YW),YA=len(YA),XW=len(need&W),XA=len(need&A),W7=len(W7),liftW6=len(blocked_W6),
+                empty7=sum(D[a]==7 for a in empty),empty6_second=sum(D[a]==6 and a in E[1] for a in empty),
+                singles3=len(singleton)==3,three_def=len(d[0])==2,A_one_neighbor=sum(len(v)==1 for v in lists.values()))
+
+def fixturecheck(F,O):
+    require(len(F)==len(O) and len(set(r['id'] for r in F))==len(F),'fixture count/uniqueness')
+    return [witness(r,o) for r,o in zip(F,O)]
+
+if __name__=='__main__':
+    ap=argparse.ArgumentParser();ap.add_argument('--plans',default='plans.jsonl');ap.add_argument('--start',type=int,default=0);ap.add_argument('--stop',type=int);ap.add_argument('--fixtures');ap.add_argument('--witnesses');p=ap.parse_args()
+    plans=stream(p.plans);plancheck(plans,p.start,p.stop)
+    print(f'PASS {len(plans)} plans ({sum(len(r["special_rows"][0])==2 for r in plans)} three deferrals)')
+    if p.fixtures:
+        F=stream(p.fixtures);O=stream(p.witnesses);R=fixturecheck(F,O)
+        print(f'PASS {len(R)} literal 79-line 15-colourings ({len(R)*105} unique pair owners)')
+        for key in R[0]:print(f'{key} {sorted(Counter(r[key] for r in R).items())}')

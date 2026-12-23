@@ -1,0 +1,23 @@
+Literal plan stream matches generation
+{"comparisons": 125, "eligible": 16128, "histogram": {"2688": 45, "3360": 48, "4032": 32}, "max_conflicts": 4032}
+one palettes=13 single comparisons=98 pair guards=3835 triple guards=138 four comps=9618 three doubles=77576
+path palettes=11 single comparisons=94 pair guards=3517 triple guards=122 four comps=8066 three doubles=67784
+fork palettes=12 single comparisons=90 pair guards=3231 triple guards=98 four comps=6234 three doubles=59904
+cycle palettes=13 single comparisons=90 pair guards=3219 triple guards=103 four comps=6465 three doubles=59223
+PASS 45 plans
+PASS 32 literal 79-line 15-colourings (3360 unique pair owners)
+legalpure [(0, 9), (1, 6), (2, 3), (3, 6), (4, 3), (5, 3), (6, 2)]
+palette [(2, 27), (3, 5)]
+Aoverlap [(1, 22), (2, 10)]
+both_contacts_pure [(False, 9), (True, 23)]
+PASS 45 plans
+PASS 3 literal 79-line 15-colourings (315 unique pair owners)
+legalpure [(3, 2), (4, 1)]
+palette [(2, 2), (3, 1)]
+Aoverlap [(1, 2), (2, 1)]
+both_contacts_pure [(True, 3)]
+REJECTED reused compatibility pair: deferrals not two disjoint compatibility pairs
+REJECTED missing special match edge: required A/W matchings
+REJECTED reservation at contact: reserve geometry
+REJECTED omitted pair: complete lines and palette
+REJECTED bad A slot count: plan slots

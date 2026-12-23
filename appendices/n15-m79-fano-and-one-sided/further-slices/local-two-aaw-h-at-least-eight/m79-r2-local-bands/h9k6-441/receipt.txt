@@ -1,0 +1,4 @@
+Literal plan stream matches generation
+{"comparisons": 125, "eligible": 16128, "histogram": {"2688": 45, "3360": 48, "4032": 32}, "max_conflicts": 4032}
+PASS 26 literal 79-line 15-colourings, 1 forced cross-contact deferral controls
+PASS 3 literal 79-line 15-colourings, 3 forced cross-contact deferral controls

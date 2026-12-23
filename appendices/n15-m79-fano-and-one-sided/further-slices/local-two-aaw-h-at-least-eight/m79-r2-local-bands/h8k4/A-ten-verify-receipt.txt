@@ -1,0 +1,1 @@
+PASS 128 A orbits, 652288 literal palettes, 37 row templates
