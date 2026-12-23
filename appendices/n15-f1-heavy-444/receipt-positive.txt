@@ -1,0 +1,31 @@
+Fuente: checker de banco fijo; cada bloque de banco por núcleo coincide con el banco final.
+124 46 [0,46)
+0 50 [46,96)
+124 18 [96,114)
+124 108 [180,288)
+124 45 [300,345)
+124 245 [800,1045)
+124 191 [1045,1236)
+0 364 [1236,1600)
+0 300 [1600,1900)
+124 431 [1900,2331)
+0 69 [2331,2400)
+124 953 [2400,3353)
+0 47 [3353,3400)
+0 900 [3400,4300)
+0 300 [4300,4600)
+0 100 [4600,4700)
+0 100 [4700,4800)
+0 119 [4800,4919)
+124 41 [114,155)
+0 12 [288,300)
+124 62 [345,407)
+124 250 [478,728)
+0 25 [155,180)
+124 63 [407,470)
+0 72 [728,800)
+0 8 [470,478)
+COVERED 4919 MISSING 0 []
+TOTAL 4919 103842555 31408699 1064639052 206338064717 14296326 0
+Columnas TOTAL: núcleos, pares iniciales, órbitas de pares, triples comprobados, pedidos maximales, llamadas exactas, fallos.
+En las filas de intervalos: código de salida del proceso, núcleos íntegros, intervalo efectivamente acreditado; 124 = timeout fuera de esos núcleos completos.
