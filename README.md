@@ -4,6 +4,10 @@ Author and contact: **Nicolás Iglesias García** ([nicoiglesiasgarcia10@gmail.c
 
 ## Paper and related work
 
+- [Version 0.29 on Zenodo](https://zenodo.org/records/25584985) · DOI `10.5281/zenodo.25584985`. The deposit contains the manuscript, its source and the analytic B0 supplement. The B0 result is a cut transition, not a full colouring theorem.
+
+- [Version 0.29 reproducibility packages](https://github.com/nicogarrr/erdos-19-efl-n15/releases) (`repro-v0.29`, MIT): **q7** checks in Lean a 15-colouring given the specified exact-two W-common cut with `(p,r,h,q)=(4,2,0,7)`; it does not prove that the cut exists. **F2** independently replays the order-15 case of two intersecting quintets, maximum line size five, with all sixteen opposite-side pairs on exact three-point ABW lines. Neither package settles the full 15-point case or Problem #19.
+
 - [Version 0.18: LaTeX source](releases/v0.18/README.md) · [Zenodo PDF and DOI](https://zenodo.org/records/25547335).
 
 - [Version 0.15: manuscript, source, evidence and scope](releases/v0.15/RELEASE-NOTES.md) · [PDF](releases/v0.15/Erdos-Problem-19-v0.15.pdf) · [SHA-256 manifest](releases/v0.15/MANIFEST.json). This is a partial-results release, not a solution of Problem #19.
@@ -61,7 +65,7 @@ For each line of the z-star, further forbid the colours of earlier coloured line
 
 From the root of this repository run `python3 verify_examples.py`. It checks all 105 point pairs, line uniqueness through a pair, colour ranges, no repeated colour at a point, and the stated structural hypothesis for each of five JSON examples. The examples cover both branches of the isolated-7 proof, the 15-colour disjoint-sixes case, and both pure and mixed 14-colour cases. They are not a census or the basis of either proof.
 
-AI tools assisted research, exposition and checking; the arguments were independently cross-checked. No prize claim or formal proof-assistant certification is made.
+AI tools assisted research, exposition and checking; the arguments were independently cross-checked. No prize claim is made. The two structural proofs above are not claimed as proof-assistant certified; the separate q7 Lean result has the scope stated under Paper and related work.
 
 ## Computational appendix on 13 points
 
